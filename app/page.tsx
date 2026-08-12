@@ -5,14 +5,14 @@ import { FormEvent, KeyboardEvent, useEffect, useRef, useState } from "react";
 type Message = { role: "user" | "assistant"; content: string };
 
 const prompts = [
-  { eyebrow: "QUICK RECAP", title: "Summarize the key lessons", text: "Summarize the most important lessons from the three-day OutSkill bootcamp." },
-  { eyebrow: "GO DEEPER", title: "Explain a concept simply", text: "What were the most important AI concepts covered? Explain them in simple language." },
-  { eyebrow: "TAKE ACTION", title: "Build my 30-day plan", text: "Create a practical 30-day action plan based on the bootcamp lessons." },
-  { eyebrow: "TEST MYSELF", title: "Quiz me on the material", text: "Quiz me on the bootcamp material with 5 questions, one at a time." },
+  { icon: "✦", title: "Key takeaways", text: "What were the most important takeaways from the three-day OutSkill bootcamp?" },
+  { icon: "⌁", title: "Action plan", text: "Turn the bootcamp lessons into a practical 7-day action plan for me." },
+  { icon: "▣", title: "Concept review", text: "Quiz me on the core concepts covered in the OutSkill bootcamp." },
+  { icon: "ϟ", title: "Build an idea", text: "Based on the bootcamp, help me choose and shape a project idea I can build." },
 ];
 
 function LogoMark({ small = false }: { small?: boolean }) {
-  return <span className={small ? "logo-mark small" : "logo-mark"} aria-hidden="true"><i /><i /><i /></span>;
+  return <span className={small ? "logo-mark small" : "logo-mark"} aria-hidden="true"><i>×</i></span>;
 }
 
 function ArrowIcon() {
@@ -90,25 +90,25 @@ export default function Home() {
       <div className="noise" />
       {sidebarOpen && <button className="scrim" aria-label="Close menu" onClick={() => setSidebarOpen(false)} />}
       <aside className={sidebarOpen ? "sidebar open" : "sidebar"}>
-        <div className="brand"><LogoMark /><div><strong>OUTSKILL</strong><span>A MENTOR</span></div></div>
-        <button className="new-chat" onClick={newChat}><span>＋</span> New conversation</button>
+        <div className="brand"><LogoMark /><div><strong>Bootcamp</strong><span>KNOWLEDGE MENTOR</span></div></div>
+        <button className="new-chat" onClick={newChat}><span>＋</span> New conversation <kbd>⌘ K</kbd></button>
         <div className="side-section"><p>YOUR MENTOR</p><div className="mentor-card"><div className="mentor-icon"><SparkIcon /></div><div><strong>Bootcamp Mentor</strong><span><i /> Knowledge ready</span></div></div></div>
-        <div className="side-section recent"><p>RECENT</p>{messages.length ? <button>Current bootcamp conversation</button> : <span>Your conversations will appear here.</span>}</div>
-        <div className="source-card"><div className="source-top"><span>◈</span><div><strong>Source-grounded</strong><p>Answers are generated from your OutSkill bootcamp material.</p></div></div><div className="source-stat"><span><i /> MATERIAL CONNECTED</span><b>3 DAYS</b></div></div>
+        <div className="side-section recent"><p>YOUR CONVERSATIONS</p>{messages.length ? <button>Current bootcamp conversation <small>Today</small></button> : <span>Your conversations will appear here.</span>}</div>
+        <div className="source-card"><div className="source-top"><span>●</span><div><strong>Bootcamp knowledge</strong><p>3 sessions connected</p></div></div></div>
         <div className="profile"><span>SM</span><div><strong>Sasikala M.</strong><small>AI learner</small></div><button aria-label="More options">•••</button></div>
       </aside>
 
       <section className="main-panel">
-        <header><button className="menu" aria-label="Open menu" onClick={() => setSidebarOpen(true)}>☰</button><div><span className="status-dot" />BOOTCAMP KNOWLEDGE ACTIVE</div><button className="new-mobile" onClick={newChat}>＋ New chat</button></header>
+        <header><button className="menu" aria-label="Open menu" onClick={() => setSidebarOpen(true)}>☰</button><div>Bootcamp Knowledge Mentor <b><span className="status-dot" /> LIVE</b></div><button className="new-mobile" onClick={newChat}>＋ New chat</button></header>
 
         <div className={messages.length ? "conversation has-messages" : "conversation"}>
           {messages.length === 0 ? (
             <div className="welcome">
               <div className="hero-mark"><LogoMark /><span className="orbit one" /><span className="orbit two" /></div>
-              <p className="kicker"><span /> YOUR PERSONAL BOOTCAMP MENTOR</p>
-              <h1>Turn learning into<br /><em>real progress.</em></h1>
-              <p className="intro">Ask anything about your three-day OutSkill bootcamp. Get clear explanations, useful summaries, and practical next steps—grounded in the material.</p>
-              <div className="prompt-grid">{prompts.map((prompt, index) => <button key={prompt.title} onClick={() => void sendMessage(prompt.text)}><span className="prompt-number">0{index + 1}</span><div><small>{prompt.eyebrow}</small><strong>{prompt.title}</strong></div><b>↗</b></button>)}</div>
+              <p className="kicker"><span /> YOUR BOOTCAMP, ON DEMAND</p>
+              <h1>What do you want to<br /><em>master today?</em></h1>
+              <p className="intro">Ask anything from your OutSkill sessions. I&apos;ll turn three days of learning into clear answers, practical steps, and momentum.</p>
+              <div className="prompt-grid">{prompts.map((prompt) => <button key={prompt.title} onClick={() => void sendMessage(prompt.text)}><span className="prompt-icon">{prompt.icon}</span><div><strong>{prompt.title}</strong><small>{prompt.text}</small></div><b>↗</b></button>)}</div>
             </div>
           ) : (
             <div className="messages">{messages.map((message, index) => <div className={`message ${message.role}`} key={`${message.role}-${index}`}><div className="avatar">{message.role === "assistant" ? <LogoMark small /> : "SM"}</div><div className="bubble"><span>{message.role === "assistant" ? "OUTSKILL MENTOR" : "YOU"}</span><p>{message.content}</p></div></div>)}{loading && <div className="message assistant"><div className="avatar"><LogoMark small /></div><div className="bubble"><span>OUTSKILL MENTOR</span><div className="typing"><i /><i /><i /></div></div></div>}<div ref={endRef} /></div>
@@ -117,11 +117,10 @@ export default function Home() {
 
         <div className="composer-wrap">
           <form className="composer" onSubmit={submit}>
-            <div className="composer-label"><SparkIcon /> ASK YOUR MENTOR</div>
-            <textarea value={input} onChange={(event) => setInput(event.target.value)} onKeyDown={handleKey} rows={1} placeholder="What would you like to understand?" aria-label="Message your mentor" />
+            <textarea value={input} onChange={(event) => setInput(event.target.value)} onKeyDown={handleKey} rows={1} placeholder="Ask your Bootcamp Knowledge Mentor..." aria-label="Message Bootcamp Knowledge Mentor" />
             <button type="submit" disabled={!input.trim() || loading} aria-label="Send message"><ArrowIcon /></button>
           </form>
-          <p className="disclaimer">OutSkill a Mentor answers from the connected bootcamp material. Verify important information.</p>
+          <p className="disclaimer"><span>↵ Send</span><span>⇧ ↵ New line</span><b><i /> Answers grounded in your bootcamp sources</b></p>
         </div>
       </section>
     </main>
