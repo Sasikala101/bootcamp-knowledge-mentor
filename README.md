@@ -1,6 +1,6 @@
-# OutSkill a Mentor
+# Bootcamp Knowledge Mentor
 
-OutSkill a Mentor is a source-grounded AI chat application for exploring material from a three-day OutSkill bootcamp. It provides summaries, concept reviews, action plans, project ideas, and open-ended Q&A through a responsive ChatGPT-style interface.
+Bootcamp Knowledge Mentor is a source-grounded AI chat application for exploring material from a three-day OutSkill bootcamp. It provides summaries, concept reviews, action plans, project ideas, and open-ended Q&A through a responsive ChatGPT-style interface.
 
 ## Features
 

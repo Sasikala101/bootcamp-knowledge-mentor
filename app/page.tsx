@@ -38,13 +38,15 @@ export default function Home() {
     setSessionId(next);
   }, []);
 
-  useEffect(() => endRef.current?.scrollIntoView({ behavior: "smooth" }), [messages, loading]);
+  useEffect(() => {
+    endRef.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages, loading]);
 
   async function sendMessage(text = input) {
     const clean = text.trim();
     if (!clean || loading) return;
-    const nextMessages: Message[] = [...messages, { role: "user", content: clean }];
-    setMessages(nextMessages);
+    const userMessage: Message = { role: "user", content: clean };
+    setMessages((current) => [...current, userMessage]);
     setInput("");
     setLoading(true);
 
@@ -56,9 +58,11 @@ export default function Home() {
       });
       const data = await response.json() as { answer?: string; error?: string };
       if (!response.ok) throw new Error(data.error || "The mentor could not respond.");
-      setMessages([...nextMessages, { role: "assistant", content: data.answer || "I couldn't find an answer in the bootcamp material." }]);
+      const answer = data.answer || "I couldn't find an answer in the bootcamp material.";
+      setMessages((current) => [...current, { role: "assistant", content: answer }]);
     } catch (error) {
-      setMessages([...nextMessages, { role: "assistant", content: error instanceof Error ? error.message : "Something went wrong. Please try again." }]);
+      const content = error instanceof Error ? error.message : "Something went wrong. Please try again.";
+      setMessages((current) => [...current, { role: "assistant", content }]);
     } finally {
       setLoading(false);
     }
@@ -111,7 +115,7 @@ export default function Home() {
               <div className="prompt-grid">{prompts.map((prompt) => <button key={prompt.title} onClick={() => void sendMessage(prompt.text)}><span className="prompt-icon">{prompt.icon}</span><div><strong>{prompt.title}</strong><small>{prompt.text}</small></div><b>↗</b></button>)}</div>
             </div>
           ) : (
-            <div className="messages">{messages.map((message, index) => <div className={`message ${message.role}`} key={`${message.role}-${index}`}><div className="avatar">{message.role === "assistant" ? <LogoMark small /> : "SM"}</div><div className="bubble"><span>{message.role === "assistant" ? "OUTSKILL MENTOR" : "YOU"}</span><p>{message.content}</p></div></div>)}{loading && <div className="message assistant"><div className="avatar"><LogoMark small /></div><div className="bubble"><span>OUTSKILL MENTOR</span><div className="typing"><i /><i /><i /></div></div></div>}<div ref={endRef} /></div>
+            <div className="messages">{messages.map((message, index) => <div className={`message ${message.role}`} key={`${message.role}-${index}`}><div className="avatar">{message.role === "assistant" ? <LogoMark small /> : "SM"}</div><div className="bubble"><span>{message.role === "assistant" ? "BOOTCAMP KNOWLEDGE MENTOR" : "YOU"}</span><p>{message.content}</p></div></div>)}{loading && <div className="message assistant"><div className="avatar"><LogoMark small /></div><div className="bubble"><span>BOOTCAMP KNOWLEDGE MENTOR</span><div className="typing"><i /><i /><i /></div></div></div>}<div ref={endRef} /></div>
           )}
         </div>
 

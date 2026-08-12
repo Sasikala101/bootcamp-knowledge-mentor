@@ -10,15 +10,15 @@ export async function generateMetadata(): Promise<Metadata> {
   const requestHeaders = await headers();
   const host = requestHeaders.get("x-forwarded-host") || requestHeaders.get("host") || "localhost:3000";
   const protocol = requestHeaders.get("x-forwarded-proto") || (host.includes("localhost") ? "http" : "https");
-  const image = `${protocol}://${host}/og.png`;
-  const title = "OutSkill a Mentor — Your Bootcamp, On Demand";
+  const image = `${protocol}://${host}/favicon.svg`;
+  const title = "Bootcamp Knowledge Mentor — Your Bootcamp, On Demand";
   const description = "An AI mentor grounded in your three-day OutSkill bootcamp material.";
   return {
     title,
     description,
     icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
-    openGraph: { title, description, images: [{ url: image, width: 1792, height: 933, alt: "OutSkill a Mentor — Turn learning into real progress" }] },
-    twitter: { card: "summary_large_image", title, description, images: [image] },
+    openGraph: { title, description },
+    twitter: { card: "summary", title, description, images: [image] },
   };
 }
 
