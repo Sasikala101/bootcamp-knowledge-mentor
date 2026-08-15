@@ -47,8 +47,8 @@ export async function POST(request: Request) {
           }],
         }],
         generationConfig: {
-          temperature: 0.4,
-          maxOutputTokens: 900,
+          thinkingConfig: { thinkingLevel: "low" },
+          maxOutputTokens: 2200,
         },
       }),
     });
