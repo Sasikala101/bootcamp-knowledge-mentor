@@ -21,10 +21,10 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Add your Lyzr API key to `.env.local`:
+Add your Gemini API key to `.env.local`:
 
 ```env
-LYZR_API_KEY=your_lyzr_api_key
+GEMINI_API_KEY=your_gemini_api_key
 ```
 
 Open `http://localhost:3000`.
@@ -35,7 +35,7 @@ Open `http://localhost:3000`.
 npm run build
 ```
 
-Configure `LYZR_API_KEY` as a secret environment variable in your hosting provider. Never commit `.env.local` or a real API key.
+Configure `GEMINI_API_KEY` as a secret environment variable in your hosting provider. Never commit `.env.local` or a real API key.
 
 ## Technology
 
@@ -43,8 +43,8 @@ Configure `LYZR_API_KEY` as a secret environment variable in your hosting provid
 - TypeScript
 - Vinext / Vite
 - Cloudflare Workers-compatible server output
-- Lyzr Agent inference API
+- Gemini API
 
 ## Security
 
-The browser calls `/api/chat`. The server route adds the API key before forwarding the request to Lyzr, preventing the credential from appearing in the client bundle.
+The browser calls `/api/chat`. The server route adds the API key before forwarding the request to Gemini, preventing the credential from appearing in the client bundle.

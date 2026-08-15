@@ -1,50 +1,71 @@
-const ENDPOINT = "https://agent-prod.studio.lyzr.ai/v3/inference/chat/";
-const AGENT_ID = "6a7a091f9551b4349b615e17";
+const MODEL = "gemini-3.6-flash";
+const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
 
-function extractAnswer(payload: unknown): string | null {
-  if (typeof payload === "string") return payload;
-  if (!payload || typeof payload !== "object") return null;
-  const data = payload as Record<string, unknown>;
-  for (const key of ["response", "answer", "message", "content", "output", "result"]) {
-    const value = data[key];
-    if (typeof value === "string") return value;
-    if (value && typeof value === "object") {
-      const nested = extractAnswer(value);
-      if (nested) return nested;
-    }
-  }
-  return null;
-}
+const SYSTEM_PROMPT = `You are Bootcamp Knowledge Mentor, a clear and encouraging learning assistant.
+Help the learner review concepts, identify key takeaways, create practical action plans, quiz their understanding, and turn lessons into project ideas.
+Be concise, structured, and honest. Never claim that a fact came from the learner's bootcamp materials unless that material appears in the conversation.`;
+
+type GeminiResponse = {
+  candidates?: Array<{
+    content?: { parts?: Array<{ text?: string }> };
+  }>;
+  error?: { message?: string };
+};
 
 export async function POST(request: Request) {
   try {
-    const apiKey = process.env.LYZR_API_KEY;
-    if (!apiKey) return Response.json({ error: "The mentor is not connected yet. Add the server API key to continue." }, { status: 503 });
+    const apiKey = process.env.GEMINI_API_KEY;
+    if (!apiKey) {
+      return Response.json(
+        { error: "Gemini is not connected yet. Add the server API key to continue." },
+        { status: 503 },
+      );
+    }
 
-    const body = await request.json() as { message?: string; sessionId?: string };
+    const body = await request.json() as { message?: string };
     const message = body.message?.trim();
     if (!message) return Response.json({ error: "Please enter a question." }, { status: 400 });
 
     const upstream = await fetch(ENDPOINT, {
       method: "POST",
-      headers: { "Content-Type": "application/json", "x-api-key": apiKey },
+      headers: {
+        "Content-Type": "application/json",
+        "x-goog-api-key": apiKey,
+      },
       body: JSON.stringify({
-        user_id: "sasikala.mettela@gmail.com",
-        agent_id: AGENT_ID,
-        session_id: body.sessionId || `${AGENT_ID}-web`,
-        message,
+        system_instruction: { parts: [{ text: SYSTEM_PROMPT }] },
+        contents: [{ role: "user", parts: [{ text: message }] }],
+        generationConfig: {
+          temperature: 0.4,
+          maxOutputTokens: 900,
+        },
       }),
     });
 
-    const raw = await upstream.text();
-    let payload: unknown = raw;
-    try { payload = JSON.parse(raw); } catch { /* plain-text response */ }
-    if (!upstream.ok) return Response.json({ error: "The mentor service is temporarily unavailable. Please try again." }, { status: upstream.status });
+    const payload = await upstream.json() as GeminiResponse;
+    if (!upstream.ok) {
+      const unavailable = upstream.status === 429
+        ? "The free Gemini request limit has been reached. Please try again later."
+        : "The mentor service is temporarily unavailable. Please try again.";
+      return Response.json({ error: unavailable }, { status: upstream.status });
+    }
 
-    const answer = extractAnswer(payload);
-    if (!answer) return Response.json({ error: "The mentor returned an empty response. Please rephrase your question." }, { status: 502 });
+    const answer = payload.candidates?.[0]?.content?.parts
+      ?.map((part) => part.text || "")
+      .join("")
+      .trim();
+    if (!answer) {
+      return Response.json(
+        { error: "The mentor returned an empty response. Please rephrase your question." },
+        { status: 502 },
+      );
+    }
+
     return Response.json({ answer });
   } catch {
-    return Response.json({ error: "I couldn't reach your mentor. Please try again in a moment." }, { status: 500 });
+    return Response.json(
+      { error: "I couldn't reach your mentor. Please try again in a moment." },
+      { status: 500 },
+    );
   }
 }
