@@ -1,0 +1,4856 @@
+Hi. Day 3. Anthem,
+why shall I say? Day 1. Day 1. We learned
+the way. Say day 2. Day 2.
+We hit our pace. Now day 3. Day 3. Lock
+it in your mind.
+Alright, everyone. Very warm welcome to day 3 of the
+generative AI boot camp here at Outskill.
+I see that everybody is still getting into the room,
+joining in. As everybody is joining in, please go ahead
+and answer the poll that we have put out. But
+are you all able to hear me well and see
+me well? Drop in a quick yes on the chat.
+Quick yes on the chat if you are all able
+to hear me well and see me well.
+Yes, sweetie. Team is edit. We are yet to get
+the recordings from Zoom, and that will be provided, and
+I will share that with all of you.
+Yes, Bina. Happy to be here as well.
+Wonderful.
+How are you all doing today morning or whatever it
+is that the time is at your end? Because there
+are literally people from all over the globe who have
+joined in for this
+batch of the mastermind of the boot camp.
+Okay. Just had coffee.
+Are you feeling energetic to get started with day 3?
+Because like I have been saying since we got started
+with the boot camp,
+that today is the day when all of us will
+go ahead and build our own AI employee. You're gonna
+be learning that process today.
+That is what will ultimately
+help you think like an AI generalist and an AI
+orchestrator.
+I'm loving the energy that people are showing on the
+chat already.
+Should we all get started? I still see people slowly
+joining in, entering the room. Please make sure that you
+have your notebook with you, and please make sure that
+you're taking down notes as we move forward as well.
+Zion? Yes. Yes.
+Perfect.
+Perfect. Excited to learn more about AI agents.
+So there was 1 activity that was pending from yesterday,
+which we will be doing towards the end of today,
+But
+I will I will share more about that as we
+move forward as well. But quickly welcoming all of you
+to the 3rd day of the generative AI boot camp
+here. And as everybody is still joining in, I will
+give all of you the next couple of seconds or
+the next 30 seconds to switch to a laptop or
+a desktop. I'm looking at the poll, and I see
+that most people are in fact joining in from a
+laptop or a desktop. There are a few people who
+are using a mobile phone. Please switch to a laptop
+or a desktop because as we go ahead and build
+our own AI agents or use AI agents to build
+our own AI employee today, I would want you to
+go ahead and be able to follow everything that we
+are showing on your screen. But as I look at
+the poll, I see that there are a few of
+you who have dropped off at multiple points over yesterday.
+So let's quickly
+do a recap
+of some of the most important things at a mindset
+level that we spoke about as we got started with
+the boot camp. We got started by understanding
+that this whole training is to enable all of us
+to think like AI generalists,
+think AI 1st, and become AI orchestrators.
+And I hope that all of it that you saw
+yesterday, all of it that you took notes of yesterday
+has helped you understand the potential of what generative AI
+can really do. Drop in a yes if all the
+workflows that you learned yesterday and the foundations that you
+learned day before yesterday has helped you
+understand the true potential of what you could push generative
+AI models to. Because everything that we saw yesterday and
+day before yesterday
+is going to help us today
+to go ahead and build our own AI employee. Are
+we going to be learning how to build Saltman?
+Wonderful. I will talk about that towards the end of
+the day. You are gonna be seeing a lot more
+exciting things as we move forward as well. But we
+started this entire boot camp with the note that all
+of us should think like AI generalists irrespective
+of who we are. We are there are entrepreneurs in
+the room. There are also working professionals in the room.
+Tushar, I can see your message. We have just turned
+the chat to host and panelists. I'll reply back to
+your message as we get started with the session itself.
+Right? But I can see your message.
+And what if you are both? You should think like
+generalist even if you are even if you are both
+of these. Right? Like hustlers, if you have your own
+company running or your own agency running, but you also
+are a working professional irrespective of who you are and
+how many years of experience you have, we all need
+to
+think like AI generalists and operate like AI generalists. And
+when we are able to do that, we will be
+able to solve problems across multiple different domains, not just
+in the domain that we are deeply skilled in. And
+to be able to become AI generalists,
+we spoke about 5 different levels.
+And until now in the boot camp, we spoke about
+the 1st 3 levels, which is the foundations.
+And then after learning the foundations of how AI models
+work, what prompt engineering is all about, what context engineering
+is all about, how to save tokens, when to use
+which model inside of a ChargeGPT or inside of a
+Claude. After learning all of those foundations day before yesterday,
+yesterday, we focused on multiple different workflows,
+and then we focused on diffusion models.
+Today, we are gonna be tapping into level 4 and
+level 5, wherein we are going to be learning how
+we could build or how we could work with agents,
+which will, in turn, build our AI employee.
+And then towards the later part of today, we are
+also going to be learning
+AI automations,
+and all of us will be able to go ahead
+and build our own automations using this platform called n
+a 10. I will set more context about that.
+And, like okay. If you're asking me to light up
+a little more about the AI generalist roles,
+I think your 1st mentor of the day is going
+to do a very good job with that. Are we
+all ready to get started?
+Are
+we all ready to get started? Drop in a yes
+if you are ready to get started with the session.
+Wonderful. I see the energy in the room. Let me
+quickly go ahead and
+introduce your 1st instructor slash mentor for the day.
+He comes from a small town here in India called
+Orissa.
+He did not make it to any of these Ivy
+League colleges that are very popular. He studied in a
+regular engineering college, but was very different from all of
+the other students in his university.
+Because during his university itself, he went ahead and started
+2 tech 1st companies. He was always passionate about all
+things around tech.
+Eventually, went on to work with Uber and Klug and
+help both Uber and Klug scale to multiple different cities,
+multiple different countries, and help them scale their revenues,
+and eventually
+decided to start teaching people and helping people upscale themselves.
+Over the period of time,
+more than 6000000 plus people have started following him across
+social media platforms.
+A lot of work that he does today is with
+AI, and that is why I believe that he's 1
+of the
+he's 1 of the right people for everybody to learn
+AI from. He, today, has more than 2000000 plus followers
+on Instagram, more than 2000000 plus followers on his newsletter,
+more than 7 80 k subscribers
+on YouTube, and a lot of other platforms
+as well. In fact, it'll blow your mind if I
+tell you that his tweets are liked by people like
+Elon Musk, Andre Capati,
+you know, Mark Cuban. He has gotten to meet people
+that most of us don't get a chance to meet.
+People from leaders from Meta like Alex, leaders from OpenAI
+like Wolfie,
+and leaders
+of generative AI from Google like Josh. He has gone
+ahead, taught millions of people all around the world through
+multiple podcast that he has done. But today, the most
+exciting part
+for me yes, Myova, you got that absolutely right. You've
+gone ahead and dropped in b s on the chat.
+The reason why I am so excited today is because
+is because
+all of us are going to get to learn from
+Webhub
+on this session. And in fact, I went ahead and
+requested Webhub to show some of his secrets today in
+terms of how he uses AI. Would you all be
+interested to see that?
+Yes. I'm already loving the energy that everybody is putting
+in on the chat.
+Incredible.
+Webhub, I hope you are able to hear me well
+and see me well.
+Let me just check if the access is all sorted.
+And Hey, guys. How is it going? I hope you
+guys can hear me and see me.
+Okay.
+My audio and video looks connected.
+Drop a yes. Okay. Awesome. Awesome. Awesome. Super excited to
+host all of your people. It's going to be a
+fun ride today. I can guarantee you that.
+You know, I've been brainstorming
+with myself and with the team on,
+you know, what is the level that we should get
+to when it comes to teaching all of you people
+about AI. I know you guys have spent already a
+day 0 and a day 1,
+with us, and you have learned a a ton of
+things. So I thought we're gonna push
+today's session to the edge. We're gonna do something that
+probably you can't even find on the Internet if you
+try to find too. And we're gonna do something
+which I believe could fundamentally change the way you work
+forever.
+Right? Now when I say that, that comes with a
+problem statement. And the problem,
+it could be a little advanced.
+What do I mean by that? Funny, do you wanna
+give a direction of what I mean by little advanced?
+Oh, yes. Oh, yes. You're gonna be I mean, we
+are thinking of going ahead and showing you some agents,
+showing you how you could work with agents as well.
+You know, if all of you are able to cope
+up as the session goes by, that is Agent?
+Well, I think agent is gonna be an understatement because
+I'm gonna try teaching you how to build an AI
+employee today, and I'm not kidding. Alright? And I will
+go as advanced as possible based on the feedback that
+I get from you people. If you're able to consume
+things that I'm going to talk about, I'm gonna go
+advance, like, multiple levels ahead depending on how you're gonna
+take it to this. I'm gonna look at your expressions,
+look at how you are responding to me if you're
+able to consume everything because
+it could go extremely intense as well as we go
+forward. So
+what I will request for you is now the whole
+session is in your hands. What do I mean by
+that? The more responsive you are, the more focused you
+are, the better responses that I get in the chat
+will basically tell me how much deeper I should go.
+Right? It's completely
+on you guys. So let us see how that goes.
+With that being said, I'm super duper excited to get
+started. So, Fani, should we get started? I know people
+are still joining in, but,
+you know, we cannot we should get started. Okay, guys.
+Before we get started,
+you know, yesterday, Fani told me a problem statement that
+we wanted to solve for all of you people. And
+the problem statement was based on everything that you've attended
+already, you guys have a ton of questions.
+How many of you guys have a lot of questions?
+Drop a me in the chat. You basically have a
+lot of questions that you want to clarify. You have
+doubts and whatnot. So we thought, how about we solve
+that problem for you forever?
+So let us start with an announcement today. And what
+is that announcement? Each and every 1 of you will
+get access to something called as the Outskill
+AI mentor.
+What is this Outskill AI mentor? Well, this is going
+to be a platform where you can simply ask questions
+of anything that you attended in the boot camp. You
+will have access to this for the 1 full year.
+We will share it with you towards the end of
+the day. Right?
+End of, the I mean, after Monday is over, you'll
+get access to this. It will be powered within a
+way that it has attended the whole session just like
+you guys and can literally answer any question that you
+might have. How many of you guys would like to
+have this? Funny, is my screen blurred, or is my
+screen okay? No. It's perfect. It's perfect for me.
+Okay. A few people are saying my screen is blurred.
+Guys, is it clear or blurred? Let me know in
+the chat.
+Okay. Let me try sharing my screen again.
+What about now? Is it better or is blur or
+is it blurred?
+Okay. Let me see this. What about this slide, guys?
+Is this better or is this blurred? Let's say let's
+go to chat GPT. How is this? Is this blurred
+or is this better?
+This is slightly blurred.
+Okay. I'm not very sure why that is the case.
+So
+let me
+give me a 2nd.
+I just wanna make sure everything is alright. I actually
+restarted my computer today just to be sure that, you
+know, nothing is breaking.
+So let me just quickly
+do a quick round of test. Fani, I'm gonna drop
+off on the call and join back just to make
+sure that Sure. Sure. Yes. We're gonna have it right.
+Sorry,
+guys. So give me a 2nd. I'll just drop back
+and come back. And that's because of all the agents
+that Webhook keeps running on his system all throughout.
+He's gonna be joining back in just a 2nd.
+Srinivas, we are gonna be taking your questions today. I'm
+not sure why you feel that your question was not
+acknowledged, but, yeah, we have a lot of time today
+as well.
+Alright. Alright. Alright. Can you guys see my message? Yes.
+I can see your message.
+Let's do win plus control plus shift plus b. Okay?
+Not sure what is going to happen with that. How
+about co work? You're gonna be seeing something
+even more powerful than co work because we did give
+you a glimpse of what co work could do already.
+We're gonna be showing you something even more powerful than
+co work, and that is what will lead to you
+building your own AI agent. In the library, I only
+see
+no. Eric, I think the access that you've gotten may
+not be right. It'll be nice if you could just
+drop in an email to hire the rate Outskill dot
+com. I will towards the lunch break today, I will
+show you the platform and where you could access resources
+from the previous sessions as well.
+Edible, yes. I can see your message.
+Could you share the link to the schedule for the
+complete event? Well, today is day 3 of the event,
+and we are going to go on till 7 PM
+EST approximately
+today. What do we need on our computer?
+Right now, nothing. You are on Zoom, and that is
+all that you need, at this point of time. We
+would want all of you to 1st focus and then
+think about replicating whatever you are learning through the session.
+Pavani, we tried to show multiple tools apart from just
+sticking to Claude so that you have that diversity.
+For Claude, best way to set things up as far
+as I also need to have HIPAA compliance, determining how
+can I have HIPAA compliance as well as ability to
+share? Okay.
+Okay. Okay. We will talk about privacy of these models
+and these tools as well towards the later part of
+today.
+Is this better now, the screen? Yes. We can see
+it now. Okay. Guys, my Internet is blazing fast.
+It could be Zoom that could be acting up.
+I tried to turn off every bloody, AI agent that
+is running right now. That is what I tried doing
+it because a lot of you people might know that
+I've been running a lot of AI agents on this
+computer. This mission is not mine. It's of my AI
+agent.
+So yeah. I tried to turn off everything that I
+can. There are few. If I turn off my computer
+with shutdown, I can't turn them off. But I hope
+this is better right now. Is this better? Okay. Is
+this better?
+Yes.
+Okay. Looks like it worked. Whatever I did,
+but here we go guys. And funny, you can help
+me out if, something is going off somewhere.
+Right? But with that being said, guys, we have built
+this agent for all of you people so they can
+literally ask questions and you can get answers to it.
+Now when Fani showed me this when Fani showed me
+this, I was thinking
+I was basically thinking, hey. Will there be, you know,
+should we also teach people how to build this?
+Should we teach people how to build this? How many
+of you guys want to learn how we build this
+AI mentor?
+Drop a yes in the chat if you guys would
+like to do that.
+Guys, if you guys are on a mobile phone, don't
+ask me to increase your size of your font. I'm
+already at hundred and 50 percent. Join from a large
+computer.
+Join from a screen.
+Okay. Let us get started with that. Funny, I would
+need the host access for me to be able to
+control stuff. Yes. Right? So could you please do that?
+You have that right now, Webhost.
+Awesome.
+Thank you.
+Alright, guys. Let us get right inside of it. Now
+we have this
+platform that we have created. What I want to teach
+you is the foundations of how to build an AI
+employee. And what you're seeing right now actually is an
+incredible AI employee to start with. Well, how is this
+an AI employee? We literally have thousands of people attending
+this boot camp. And every time when someone asks a
+question, I need real humans to answer questions. But you
+know what? We said that's not possible for us or
+does the program should be priced at, like, I don't
+know, some 5000 dollars to be able to cater to
+a 3 day program for me to be able to
+have real humans to answer you guys. Right? Or probably
+more. So we said, let's build an AI agent, which
+will replace all the AI mentors out there.
+Right? But
+these AI mentors are something someone who are very unique.
+What do I mean by that? These AI mentors
+actually
+have the ability to have context. That is, they know
+what happened in the session. So when you ask a
+question like, hey. What was that framework that was covered
+in the 1st session? Your mentor should be able to
+answer. So AI needs to have context.
+But a real human can, but how will AI can?
+Well, that is what we're gonna solve, and let me
+teach you how we built this AI mentor to start
+with. Now before we give it this beautiful UI, right,
+I wanted to teach you how you can build an
+app like this inside of chat g p t or
+Claude for that matter. How do we build a beautiful
+Claude? You know, a lot of people don't realize on
+the side bar when you go. Right? There is something
+called as projects inside of chat gbt.
+When I click on this add button, right, I can
+literally create an app
+inside of chat gbt as well. I can create an
+app, guys. And for me to be able to create
+the app, what do I do? Let me call this
+the
+Outskill AI Mentor. Let's say that's the app that I
+want to create. Outskill
+AI Mentor.
+And I can give a nice little logo as well.
+Let's say
+I don't know. Okay. Let's give this pen with a
+nice little color, Outskill AI mentor, and I click on
+create project. Now that I've created this Outskill AI mentor,
+this job of this AI app that we have created
+or a AI mentor that we have created inside of
+chat g p t is to answer questions
+of all of you people that you might have about
+the session. Now how will it answer questions
+of the session? It has not even attended the session.
+Well, there is an option called the sources right here.
+Inside of sources, I can give it more context.
+So I can tell what has happened in the session
+to this AI.
+The easiest way I believed I could do this
+is by giving the transcript of the session. You see,
+yesterday, we were literally recording the session. We were recording
+the session so that we can get, like, a transcript
+like this. So this was everything
+that was spoken
+in the last day 0 and day 1. These are
+92 pages of text. I hope you guys can see
+this. Give me a thumbs up if you guys are
+able to see this. Right? It's a huge chunk of
+text. So every time when you guys ask a question,
+AI should be able to go through this 92 pages
+of document. Of course, today's session is not covered yet.
+Today has to get done. Tomorrow has to get done.
+Then we upload all the transcripts. But this is the
+document. Right? This is the transcript of it. So and
+Zoom gives us this transcript by by the way. Because
+we are recording the session, Zoom actually gives the transcript.
+And if you want transcript of any video for that
+matter, you can simply go to video to text converter.
+It's as simple as that. You just go to video
+to text converter. There is this very cool tool called
+as Happy Scribe. You can upload any video and you'll
+get a document
+like this, which is the whole conversation
+about the video as well. So you can always do
+that at any point of time. Now that you have
+this transcript right here now that you have this transcript
+right here, what can I do? Well, there is chat
+g p t, and you can see there is something
+called the sources. I can literally
+upload sources inside of this. I can just drag and
+drop the transcript right here. Now I have built a
+simple AI mentor
+which has transcript of my session.
+You see this? The PDF is here.
+So it can answer based on this question. But you
+know what? For my AI mentor or for any person
+to be able to answer the questions,
+I need to tell instructions
+on how I want it to behave.
+Let's say you ask a question that is out of
+the scope of the session. How should it behave? Let's
+say you ask a very difficult question. How should it
+explain you?
+I can give instructions to these mentors
+by writing a prompt. If I click on click on
+these 3 dots. Right? There is something called as project
+settings. When I click on this, the instruction box kind
+of opens up. So I can literally write instructions inside
+of this and get AI to follow it
+so that I can get Outskill AI mentor to act
+like the best teacher in the world. Now
+how will I write these instructions?
+Well, simple. I would basically go to
+a new chat g p t window.
+Funny, did we talk to them about whisper flow?
+Yes. We did, by pro. So I use whisper flow
+for, obviously, everything, and I will just ask AI to
+write me the prompt. I want you to listen to
+how I'm writing the prompt as well. Okay?
+I will write something like this.
+You are an expert prompt engineer who has written a
+ton of prompts
+for chat GPT projects.
+What I want you to do is I want you
+to write a super extensive prompt
+for a project that is creating, which is called as
+the Outskill AI mentor.
+The job of Outskill
+AI Mentor is that every time a learner asks them
+a question,
+it should be able to ask it should be able
+to give an answer like the best teacher in the
+world. But to understand, to have context
+of the questions that our learners are asking,
+we have basically attached
+the whole transcript of the session that they have attend
+attended in the sources. So every time when someone asks
+you a question, your job is to go through the
+transcript, understand the question, find the answer. Once you find
+the answer, explain it back to my learner like you're
+the best teacher in the world.
+That is the prompt that I want you to write.
+Guys, clear about how I went about talking to AI?
+That is what I say. You're an expert prompt engineer.
+Of course, right, you have learned a bunch of prompting
+techniques yesterday, so you can apply any of them as
+well here. But I'm keeping it simple so that we
+can move very very fast. But I'm usually very expressive.
+I use voice mode for most of the things. And
+there you go, guys. Chat GPT has started to get
+to work. It is going through understanding. It's reading some
+documentation
+about how to write great prompts by reading up stuff
+on the Internet because I asked it to act like
+the best prompt engineer.
+So it's going and reading stuff on the Internet to
+understand how to write great prompts,
+which is perfect for me.
+And once it does it right, it ends up giving
+me a prompt. So let's give it a couple of
+minutes, and we will get to it. We will wait
+for chat GPT to be able to do this.
+Guys, as it is doing right, I quickly wanted to
+talk about something. When you are on chat GPT, now
+you will start seeing chat and work.
+There are 2 settings that you start seeing, chat and
+work. Work is what I predominantly
+use for most of the things because chat is great
+for a quick question and answer. Work is great because
+it uses all the tools it has access to. For
+example, because we are using work at this point of
+time, ChatGPT automatically spent 1 minute, read a bunch of
+articles from the internet by default, and came up with
+this incredible
+prompt from me.
+Look at that.
+We have the whole prompt coming up right here by
+chat GPT, and you get all these advanced
+tools, which we're gonna talk about very, very soon inside
+of work. So work is the most powerful
+form of chat GPT, and I will always recommend everyone
+to toggle to work because chat GPT just is 5
+times better on the work mode. So I, by default,
+use work for everything. And here comes a super
+duper extensive prompt, guys, for us.
+Okay. Let it finish as it's coming. Now as it
+is coming, right, I also quickly wanted to talk about
+a very cool prompting technique that exists.
+Now this is not mandatory for you to use, but
+there is a very cool prompting technique called as XML
+prompting.
+Funny, did we speak about role, context, instructions yesterday in
+any of the prompting techniques that we taught? We did.
+We did. Right? You guys already know that. Right? What
+is the role? What is the context? What is the
+task? But XML prompting takes the prompting to the next
+level because XML prompting clearly defines AI how the prompt
+is structured with something called as XML tags. You see
+this
+prompt written here. And again, there's a prompt written here
+with a slash.
+That basically means everything
+that is in between is basically a prompt. When you
+see role here, there's a role written here and the
+role closes,
+which is via slash. So in between, whatever you write
+could be the role of the prompt as well. So
+this is called as XML prompting. The same way you
+write role, context, task, instructions.
+If you have the structure, feel free to take a
+screenshot of this. In fact, I can take a screenshot
+of this,
+go to our chat g p d, which is writing
+our prompt. I can just upload
+this XML prompting structure that I took a screenshot of,
+and I could literally say,
+hey.
+I have given you the structure of XML prompting. Could
+you rewrite the whole prompt in the XML prompting style
+so that the AI understands a prompt much, much better?
+So usually, when I'm trying to build apps,
+when I'm trying to build agents, I prefer writing the
+prompts in XML prompting. And for me to get AI
+to write the prompts, because most of the prompts are
+usually written by AI, I just give the screenshot
+of a structure of XML prompting to AI, and I
+say, could you rewrite
+the prompt in XML prompting? And you know what? AI
+will rewrite the whole prompt in XML prompting as well.
+All I did is uploaded the screenshot, and I just
+said, rewrite the prompt that you just wrote in the
+XML prompting style. And you know what? In a couple
+of minutes, it will start writing the whole prompt in
+XML hierarchy as well. Am I making sense?
+Am I making sense? Look at that. It has started
+to write the whole prompt in a XML prompting style
+so that you just get a better output from the
+same AI. You can see this role starts here,
+and then the role kind of ends here as well
+right here with a slash role. Then comes context, then
+comes instruction,
+then will be the whole thing. You will have the
+whole prompt ready here to rock and roll, guys. That
+is how you go about writing a prompt. You can
+see this. It's writing instructions right now, but we're getting
+AI to write it in XML prompting. So I'm gonna
+keep quickly show you the screen. Feel free to take
+a screenshot, guys. You have 10 seconds.
+Feel free to take a screenshot so that next time
+you're building an agent, building an app,
+once AI writes a whole prompt for you in the
+prompting structure that you want, this prompting works really well
+for agents. So you can share the screenshot and say,
+write it in XML prompting in this format, and AI
+will be able to write the prompt. Give me a
+thumbs up if you have taken the screenshot quickly.
+And, of course, I will give you all the notes
+of everything as well. But I thought this would be
+super useful for all of you people.
+Okay. Here comes the whole prompt, guys. We're still getting
+the prompt out there. We get the whole prompt. Once
+you do. Right?
+Once the whole prompt is ready, I could simply copy
+it. I'm just waiting for it to get done because
+a very, very long prompt. We're still closing on the
+constraints.
+We are talking about the examples right now, which is
+super cool. Right?
+There you go. The prompt is now ready. It is
+super long.
+I doubt if AI will actually take such a long
+prompt. Let us see. I copy
+this, come inside of this, and you remember the instruction
+stamp where inside the Outskill AI mentor, I click on
+these 3 dots, I click on project settings,
+and I just paste the prompt. Look at that. It
+says project cannot have longer than 8000 characters. So I
+just copy this,
+come back here, and I just say this.
+I just tell AI, look, project instructions cannot be longer
+than 8000 characters. So what will AI do? AI will
+start rethinking itself and compress everything
+into 8000 characters
+so that I can use it
+directly
+inside of this tool.
+Okay?
+As simple as that. I'm not complicating it. I'm actually
+keeping it very, very simple so that, you know, I'm
+literally trying to show you
+how I would work,
+how I would do things so that you can learn
+from these processes. Now these processes could be different for
+every single person,
+but I'm showing you how I operate
+so that you get a chance to learn and get
+this moving. Okay? So let's give it a couple of
+4 minutes
+for it to work out, for it to build up
+the prompt, and then we can deploy. And funny, do
+you have some interesting questions that you want to ask
+from yesterday's session for me to quickly test this? Because
+I don't I mean, I don't remember what we're covering
+in day 1. So why don't you quickly tell me?
+Yeah. So we gave them a lot of tips in
+terms of how they could save tokens,
+you know, how they could use the context window of
+these tools very well.
+Maybe it could maybe can it can we ask it
+to recap all the
+habits? There were 3 to 4 habits that we spoke
+about. Can we ask it to recap all of that?
+Okay. Let us see. It's still trying to wrap up
+the prompt. It's trying to shrink it. Guys, I'll tell
+you what it is doing. Why is it taking so
+long? The reason why it's taking so long is because
+AI is smart enough to understand that this prompt,
+when it gets shortened, it should not lose the essence
+of it.
+Right? It should not lose how it works. So it's
+trying to go through the whole prompt, understand
+what are the things
+that it can compress so that the real value of
+the prompt is still intact
+while you're able to get the best out of AI.
+Right? So let us wait it out as it builds
+the prompt for me. But as it's building the prompt,
+you guys might have a question. But, Baba, you said
+we are gonna build a beautiful app like this.
+Now you're building that inside of ChatGPT project
+or inside of chat g p t. How do I
+build this beautiful UI? Well, we take 1 step at
+a time. Right now what we are doing is we
+are basically building the app
+engine.
+What do I mean by that? You see, the reason
+why the app works the way it does is because
+of the prompt and the source file or the data
+file, which is the transcript
+that we're attaching.
+Once we test the app inside of ChatGPT,
+once we test it out, this could be a great
+internal app. Right? Because we wanted to share it with
+you. We can't really share this project unless you guys
+are part of our business, which is not possible today.
+That's exactly why we built this beautiful
+external
+UI for us. Look at this. It's still doing work.
+It's taking a lot of time to do it. So
+as it is doing this prompting as it is doing
+this prompting, what I will do is let me give
+you context start giving you context of how I build
+this app.
+Are you able to understand that?
+Are you able to understand that? Okay. Looks like
+the prompt has finally started to come. AI worked quite
+hard. 3 minute 9 seconds. It felt like an eternity
+to me. 7694
+characters. It aced
+the length
+to the t because it was trying to optimize
+to make sure that the prompt is perfectly aligned. And
+we just got the prompt here. Right? So let's give
+it a 2nd for it to load and here it
+comes, guys. I just copy the prompt, come back here,
+click on project settings, and you see this box? I
+just paste
+the prompt. There you go. The whole prompt is
+right here, and I click on the save button. That's
+it, guys. That is it. We have a prompt ready.
+We also have the source ready. Now, Fani, do you
+have your question ready?
+Yes. What was that? What was the question? Can you
+remind me? What were the habits that were sort of
+discussed to use AI models in an efficient way?
+Hey.
+All throughout the session, there were a bunch of habits
+that were discussed to basically use AI models a lot
+more efficiently.
+Could you list all of them down for me?
+There you go. I click on the send button. Now,
+guys, it's not chat g b d that's answering. It's
+the Outskill
+AI mentor
+that is answering. So you see this. I will go
+through the transcript and pull every repeatable habit. I'm using
+the PDF workflow right now. So it's literally reading the
+PDF that we have attached, which is the transcript of
+the file.
+And once it reads the whole transcript of the file,
+picks up all these nuggets of information that was shared
+all throughout the day. It will summarize it like the
+best teacher in the world, and it will give you
+look at this. The transcript has 2 layers of advice,
+general habits that apply for almost every AI model and
+specialist habits, like creative work, app building. I'll keep both
+of them. You see how it is trying to,
+understand what to fetch. Of course. Right? You are literally
+reading through the chain of thought at this point of
+time. Right? But it's still going through the transcript. It
+is still pulling those nuggets of information for us.
+And very soon, it should be able to give us
+the answer.
+I hope people
+no. I hope people remember the habits that we spoke
+about. I hope they know today now themselves.
+How many of you guys remember the habits? Drop in
+a heart. Looks like there were a lot of very
+important habits that were shared. How many of you guys
+remember the habits?
+I love those hearts that are coming in. But you
+can see this. It's now listing and expanding
+the universal
+AI prompting habits, extending AI prompting habits list. It's doing
+all this work in the back end
+so that it can give you a final
+incredible list which you can use. And this, my friends,
+is how the Outskill AI mentor inside of ChatGPT works.
+Right? But here it comes.
+1, giving AI better context. And here are all the
+pointers that were covered.
+Managing chats efficiently,
+all the pointers that were covered there. Choosing the right
+model,
+all the pointers covered inside of it, building reusable
+AI setups.
+Wow. Research and accuracy,
+connectors, agents, and permissions.
+It's literally not leaving out a single point.
+It's not leaving out a single point.
+Look how tough of a question that you have pushed
+there, and here comes the whole answer
+with 77
+different things.
+Wow. Advices that we gave you yesterday and day before
+yesterday. And I don't know. In 12 hours?
+No wonder this boot camp is super extensive, my friend.
+So, folks, that is how the Outskill AI mentor actually
+works. You can see the chats are right here. I
+can also say what are the
+tools
+that were covered
+and it can answer the questions. It can pretty much
+do anything and everything out there. Right? That is how
+this app kind of works. But I told you something
+that if you're gonna build an app like this with
+a beautiful UI around it, how would I go about
+doing it? Well,
+I somehow
+have to pull this app out of chat gbt
+and build a UI on top of it.
+Correct? That is what I have to do. Or else,
+how will I build a beautiful app like this? Because
+when I ask a question, I need to get such
+a detailed answer like I got right now.
+But you know what? I need to get it in
+this beautiful UI.
+So there are 2 parts to it, guys, for me
+to pull off an app like this. The back end
+and the front end. The back end is the engine
+of the app,
+and the front end is this beautiful
+UI of the app.
+So you guys ready to learn both the things? How
+can we pull this ChatGPD app outside of ChatGPD and
+build a beautiful UI around it?
+Well, folks, for that,
+to make that happen, we use a tool called as
+Lyzer AI.
+Lyzer AI is a AI agent building platform.
+Now it is a very, very advanced tool. It can
+do a bunch of things, But what it can also
+do is build simple agents like this, and it can
+build it without writing a single line of code. So
+once you go into agent studio by logging in,
+right, once you go inside, you can click on this
+agent button right here.
+Sorry about that.
+You can click on this agent right here. And you
+know what you land with? It's this UI. Now this
+UI looks very familiar to the 1 that we did.
+It is asking us to enter a prompt with role,
+goal, and instructions.
+Now we already have a prompt, don't we? We use
+the same prompt inside
+of the project settings.
+We already have this. So we use chat GPT to
+write this prompt for us. So I'm gonna come back
+into chat GPT, and I'm gonna see if we have
+a role here.
+And look at that. We have a role clearly
+defined. So I'm gonna just copy the role
+very simply,
+the whole role here, copy it, and come inside of
+our Liza AI agent
+and paste it inside of this role box.
+Simple.
+Next comes goal. Do we have a goal? Yes. We
+basically have something called as context and task, which is
+basically the goal. So I'm simply gonna copy both of
+them, come back to Liza, and paste it. As simple
+as that. This is basically the prompt box. Next comes
+instructions.
+I already have the instructions.
+And I'm gonna copy the rest of the information,
+copy it, and I paste it inside of this. You
+see now why I spent so much time creating the
+prompt because the prompt is basically the engine of this
+tool.
+Now that we have this prompt, we did 1 more
+thing inside of chat g p t. What was that?
+We uploaded
+this knowledge base, this source file.
+So inside of Lyzer as well, there is something called
+as knowledge right here. I click on this add button,
+and you know what? I can literally upload a knowledge
+base. I can click on create new and upload the
+same file. But you know what? I had uploaded a
+old file that shows up right here. I will select
+1 of them for now. But you can simply upload
+a file. I don't need to teach you how to
+upload a file. Right? Now that that is done,
+just because it's a agentic platform,
+I'm not confined to only OpenAI. I can literally use
+any of the AI models that I want. Let's say
+I want to use 5.6 Sol, I can use 5.6
+Sol. I want Opus 4.5
+or Opus 5.0,
+I can do it. I want Fable 5, I can
+do that. I want Kimi k 3, I can do
+that. But I can use OpenAI's g p d 5.6
+soul here, and that's it, guys. That is it.
+I simply click on create.
+What did I do? I did nothing. Just like I
+built that app inside of chat GPT inside of projects,
+I basically pasted the same prompt inside of Lyzer, uploaded
+the same knowledge base inside of Lyzer, and selected the
+same AI model, and I clicked on create. Now that
+I clicked on create, you can see on the top,
+3 new buttons popped up. There is build, which we
+are on right now, and then there is playground. Can
+anybody make a wild guess what playground is? Obviously, for
+you to play with it, for you to try it
+out. So I'm gonna go to the playground, and I'm
+gonna try it out. Let's ask the
+same question that we asked here. Okay? What are the
+tools that were covered?
+Let us quickly do that.
+Obviously, guys, this is a slightly old transcript, and we
+kind of update our sessions very often like you can
+imagine.
+So it might not have the same answers that you
+have attended
+because I didn't upload the actual 1. And here comes
+the whole tool list, guys.
+Give me a heart if you think this is pretty
+good.
+It went through the whole transcript and found me all
+these tools that were covered then. So this agent is
+definitely working. I can also say
+what
+are the
+prompting
+techniques
+that were covered. Where where there any prompting techniques that
+were covered? I don't remember in the last session what
+we used to cover, but let's
+see. Let's see.
+I can literally ask any question. It is using the
+prompt, and look at this. 5 layers of effective prompt,
+system prompt versus user prompt, context engineering,
+the positive and negative instructions,
+brief a human technique,
+iterative prompting improvement, 1 task, 1 child, 1 model, and
+a copyable prompting structure. These were covered in the past.
+Were these covered in the last session as well, Fani?
+Yes. The foundation sort of remained the same, so we
+taught all of these as well and added more things
+to it.
+Alright, guys. Our agent that we built on Lyzer
+is kicking ass right now. But Outskill, look at the
+UI.
+It is not as beautiful as this is.
+How do I build a beautiful UI like this? You
+know what? Liza
+is basically the engine.
+This is not the whole car.
+Let's say if Outscale AI mentor is our Ferrari, this
+is just the engine of it.
+So we build the engine right now. Now we have
+to put the shell of Ferrari right now.
+How do we put the shell of Ferrari? Well, to
+put the shell of Ferrari,
+I now go back to any tool that I like.
+I could go to Claude. I could go to Chad
+GPT. I could go to pretty much any tool. Funny
+you might have to mute
+because I can hear your Slack rings.
+So what we could do is I need a beautiful
+UI
+like this right now. So I could do a lot
+of things, guys. I could go to Google AI Studio.
+I can go to Replate. I could go to codex.
+I could go to chat g p t. I could
+go to Gemini. I could pretty much go to any
+tool. Let's say because we are inside of chat g
+p t right now. Let me open chat g p
+t. I will still go to work in the work
+mode, and I come and write a prompt right now.
+Now hear this out. Now I'm building the face of
+the app. Okay? So listen to me very clearly.
+ChatGPT has become really powerful to build great apps directly
+inside of it as well. So write a prompt like
+this.
+what I want to do is I actually want to
+build a stunning
+AI app called as the Outskill
+AI Mentor. The app is similar to that of ChatGPT.
+The interface will be similar to that of Chat GPT,
+where there'll be an open box. My learners can ask
+a question. And the moment they ask a question, it
+moves into a thread window where they can chat with
+an AI mentor with all the answers. So the Outskill
+is basically a q and a bot for me similar
+to that of ChargeGPT. But you know what? I want
+it to look stunning, so build it with the Outskill
+brand colors, which is neon green and black. And the
+name of the app is going to be Outskill AI
+mentor. Now this is the appearance of it. Make sure
+it looks incredible.
+With that being said, for the back end for it
+to work,
+I want you to integrate with the Lyzer agent studio.
+And for you to be able to integrate it with
+the Lyzer agent studio, I'm gonna give you the agent
+code.
+Use that agent code to integrate it inside of Lyzer
+agent studio so that this app will be fully functional.
+Here is the Lyzer agent code.
+Now I said here is the Lyzer agent code. Where
+is the Lyzer agent code? Well, guys, if you remember,
+inside of build, we enter the prompt. Inside of playground,
+we tested the app and you see a button called
+as deploy.
+What do you think it is? Well, this is where
+the code is. I click on deploy and then there's
+a bunch of code right here. I don't need to
+even understand
+what is inside of this code. I just copy
+it. Come back to chat GPT. I said here's the
+laser agent code.
+I just give it
+to ChatGPT
+and I click on send button.
+That's it, guys.
+That is it.
+So I wrote a nice little prompt
+saying this is how I want my app to be.
+And then I said, you have to integrate to the
+back end of the Lyzer
+AI agent. And for me to integrate to the back
+end of Lyzer AI agent, I basically went to this
+and gave copied the code and just paste it. And
+I said, go ahead and build the app for me.
+You know what will
+happen? It will continue to
+work for the next, I don't know,
+10 minutes, 15 minutes,
+and it will ship the whole app for you.
+And I'll tell you why I picked up chat g
+p t this time. I usually show a rep late
+or something like that. Right? I picked up chat g
+p t this time because chat g p t has
+opened up a new setting. It's called a site, and
+I'm gonna talk about that very soon. As a result,
+you can literally publish this app on the Internet and
+you can share it with anyone you want. We will
+get to that very, very soon, but let us leave
+chat gbt to it. Let it do its work. We
+will come back to it. But what will we come
+back to?
+As it is building, funny I was thinking,
+how about
+we teach them? Because it's gonna take about 10 minutes
+to do.
+How about we teach them
+how to build a voice agent?
+How many of you guys want to learn
+how to build a voice agent? Now what the hell
+is a voice agent? You see, we are building an
+AI inventor right now, which where I can write a
+message and it'll answer back to me.
+What if I could build a voice AI
+where I can ask a question to it using my
+voice and it can answer back to me using a
+voice.
+Do you think that would be awesome?
+Well, I'll tell you something that will blow your mind.
+You actually know how to build it already.
+That is because
+building any agent is pretty straightforward. The most important part
+of it is the prompt and the source files and
+we have that ready. Now we just need a different
+platform to build a voice agent. And for us to
+be able to build a voice agent, 1 of my
+favorite tools out there is called a smallest
+dot a I. Smallest dot a I is an incredible
+platform with which you can build a voice agent. And
+I tell you what I like about it.
+You see, 1st of all, the moment I sign up,
+I get 10 dollars of free credits. That means I
+can literally make calls for hundreds of minutes for free.
+But on top of that, something even more crazy is
+they charge you per minute.
+So you don't have to pay 20, 30 dollars every
+month, which I like really which I find it to
+be very cool. Now I have some credits, so I'm
+gonna quickly sign in.
+Okay. Now here is I here's me inside of Smallest
+dot ai. And what do I do? Well, you can
+see this button right here, which says build an agent.
+I tap on that and I land on this. Now
+I can simply create. You can see this big green
+button called us create agent. I click on that button.
+I get 2 options. Start from scratch. Start with the
+template. I'll start from scratch.
+And here it comes, guys. We have a UI again
+ready. Now you might have seen this UI before because
+exactly the same. The 1st thing says, give me the
+agent prompt. I'm just gonna delete this.
+We already have the prompt, right, that we gave it
+to Outskill AI mentor.
+I'm just gonna copy this prompt, come back to
+where is smallest, smallest dot a I and I
+basically
+paste the prompt. There you go guys.
+The prompt is pasted.
+I'm good to go. Now,
+because it's a voice agent, it has the options to
+select multiple voices.
+Now I can select any voice that I want.
+I think you'll have to reshare the screen. Yeah. I
+will do that. No worries.
+Now let's listen to Autumn.
+Hello. This is a preview of my voice. I hope
+you enjoy list Hello. This is a preview of my
+voice. I hope you enjoy listening to it.
+Hello. This is a preview of my voice. So guys,
+you can go on to all the voices that they
+have. There's some Indian voices. There's some international voices based
+on the accent that you like. You can pick up
+multiple More like this.
+They have multiple languages as well. So you can pick
+up any voice that you want or,
+you know, I also have cloned tried to clone my
+voice with 3 seconds, which is Webhub. I can select
+that as well, which will try to sound lightning.
+Okay? Now I've selected that voice at this point of
+time, and I'll simply click on the save button. Now
+there is 1 thing that we didn't upload, and that
+is the knowledge base. That is a transcript. For that,
+you have to come to the tools part that you
+see here. You come to tools,
+and then there is something called as knowledge base. I
+just turned this option on and I've already uploaded a
+old transcript which is a boot camp international. I just
+select that or else you can upload your own file.
+Click on save function and that's it guys. It's the
+same thing. I put the prompt inside of this box.
+I came to the tool and I uploaded a knowledge
+base. And, of course, right, because it's a voice agent,
+I could select the voice as well. Now we are
+good to go to test this out. Let's click on
+the test agent and do a web call. It can
+also give you a phone call, but I'll do a
+web call, and I'll say connect.
+Hello there. How are you?
+I'm doing awesome. How are you?
+Glad to hear you're doing awesome.
+I'm here and ready to help. What would you like
+to talk about or need help with today?
+Hey. Can you tell me some of the,
+how should I write a great prompt?
+To write a great prompt,
+focus on being clear, specific,
+and purposeful about what you want the AI or another
+person to do. Here's a simple guide. 1, state your
+goal. What guys, you can see that, how it is
+working.
+You can literally talk to it. It can talk back
+to you. If you think it is a little slow,
+it has all the settings. I can go to speech
+and I can increase the speed.
+Click on save so it can talk faster. I felt
+it is talking a little slow right now. I can
+play with it. I can format the speech. I can
+play with all these settings to get it the way
+I want.
+I'm doing awesome.
+Could you,
+tell me a couple of tools that were covered in
+the session?
+A couple of tools that were covered in the session
+include Claude and Cowork. These were discussed as part of
+building your AI toolkit and were used to show how
+to apply AI tools in the past. Any tool that
+was used, for,
+converting,
+text to speech or like I can just speak to
+it and it fill up stuff for me? Something like
+that. Yes. A tool related to converting speech to text,
+meaning you could speak and have it fill in content
+for you, was mentioned in the session. Session. The tool
+is called whisper flow. It's designed to take your spoken
+words and turn them into written text, making it easier
+to fill out prompts, forms, or other documents just by
+speaking. Here's how it fits what you described. You speak
+into the tool. It converts. And guys, you can see
+this. If I increase the speed, I will act funny
+right now. Not this funny, like funny funny.
+Hello there. How are you? I'm doing well. How are
+you?
+I'm here and ready to help you with anything from
+your Outskill session. What would you like to go over
+today?
+Alright. You get the idea. You get the idea. You
+get the idea. You can play with all these things
+is what I'm trying to say. Right? But that is
+how you can literally build a voice agent. How insane
+is that? That is smallest AI, which is an incredible
+platform. It is right now beating every voice AI tool
+out there in benchmarks and everything. So that is why
+we moved to voice, smallest internally, and I wanted to
+quickly show that. That. And, parallelly, let us see what
+AI is up to. Looks like AI is working on
+our app.
+It has already built something, so I'm gonna quickly open
+this up. It's asking me to log in. Alright.
+Because
+I know why it's asking me to log in. So
+I can also
+say
+I don't remember which account I have to log in
+to.
+Let me see if this account works.
+It'll ask me for my authenticator
+Oh, there you go. Guys, look at the UI it
+has built
+for us right now. The Outskill
+AI mentor is ready with a beautiful UI that is
+built by Chargebee. It is still working. It is still
+testing how well it's working and whatnot. I just clicked
+on this link to see how it's working. I can
+ask a question.
+What are the
+top tools
+covered? Let's see if it is working. I'm having connection
+issue right now. That is because you can see it
+is still not covered. It is still working. The UI
+is built already for us, which looks awesome.
+Don't you guys think this looks awesome? It is still
+work in progress. You can see this. It is still
+writing code and doing stuff around it. But don't you
+guys think this is awesome?
+Drop a boom in the chat if you think this
+is awesome.
+And folks,
+that is what
+AI is able to do right now.
+That is what AI is able to do right now.
+It literally
+built an app for us, which is rocking and rolling.
+Funny, is my screen blurred? Because a few people are
+saying screen is blurred. Yeah. Only a few people are
+saying that, Pfeiffer, but it's perfect for me. But for
+you, it's perfect? Then it's, good. I mean, I'm not
+sure. What else can I do if Zoom is dancing
+up today? Right? There is not much we can do,
+but you get the idea. So guys, what did we
+cover
+so far?
+Well, we covered something very, very cool so far. We
+built literally an AI agent
+using ChatGPT,
+Analyzer AI for chat base,
+and we also we literally built an AI agent to
+use the voice using smallest AI. But the best part
+about both the things is that it can literally answer
+every single question that you might have.
+Yes. That is what we managed to pull off. Now,
+are you guys ready to take it to the next
+level?
+Are you guys ready to take it to the next
+level? Are you able to comprehend
+everything that I taught you so far?
+Drop in a heart if it has been clear so
+far. Funny, do you think,
+I was going very fast anywhere so far? No. Right?
+No. Right. No. Not at all.
+Okay. Guys, it's time for us to take it to
+the next level.
+Let's get ready to build our 1st
+intense
+AI employee.
+What we did is a very simple AI employee. Now
+we're gonna build a super smart
+AI employee that can work
+autonomously
+for us. Now when I talk about AI employee, I
+need to tell you something before I start sharing my
+screen. I wanted to give you guys some context.
+You see, you have to understand 1 thing. When I
+say AI employee,
+that employee of AI should be able to work like
+a human being.
+What do humans have that they're able to do the
+work that we are able to? Well, we have something
+called as skills.
+All of us have skills?
+Yes or no? We have skills. We know how to
+do things because we've been trained, we've been taught, we
+have the experience of doing stuff so we have skills.
+2, we know how to use different tools.
+I'm able to use chat GPT. I'm able to use
+Mailchimp. I'm able to use Slack. I'm able to use
+codex. I'm able to use multiple
+AI tools all by myself. So human to do a
+job uses a lot of skills, a lot of tools.
+Also, we have a brain, don't we?
+Using this brain, we think and we answer questions and
+we solve problems. So all of us have a brain.
+4, something else that we have is something called as
+memory. What do I mean by that? Well, we remember
+things, and over a course of time, as we remember
+a lot of things,
+that converts into experience.
+Do you guys agree?
+Because of the memory that we have, next time we
+when we have a similar problem, we are able to
+use that memory, we are able to use that experience
+to be able to do a job.
+This is what allows a human to stand out.
+I'll give you an example of how we humans work.
+Right? Let's say when I used to work back at
+Uber back in the day, I have my manager Deepak.
+Right? And he would give me a he would give
+me a saying saying, Webhub, there is Christmas coming up
+and I want a lot of people to use Uber.
+Guys, for people who don't know, I worked at Uber
+for almost 5 years,
+in a bunch of roles starting from launch to strategy
+and planning to growth to product marketing in India, in
+San Francisco,
+in LatAm.
+I've worked for Uber for 5 years. So that is
+where my 1st job was basically.
+Right right after right out of my school. But let's
+say my job my manager would be like, dude, this
+Christmas coming up
+and during Christmas in in Mexico City, Christmas is massive.
+So is it in Peru. So is it in Brazil
+because I was doing S and P for LATAM. And
+I've been given a task, let's say, to bring
+more users
+to try Uber out. So I use all my skills.
+I'm like, okay. You know what? Maybe I can do
+a quick discount saying the 1st ride, you get a
+50 percent off.
+That's a discount that I created based on the experience
+that I have. I use multiple AI tools like the
+social media tools to run ads
+and then I have the database or I have the
+data skills to analyze what is working and execute
+the whole thing for me,
+and can execute the whole campaign so that more users
+can join Uber during Christmas.
+Well, this is how a human works. A human has
+skills, a human has tools, a human has brain to
+think, a human has memory, and a human has experience
+as well. And if you want to build an AI
+employee,
+an AI employee needs to have all these things,
+skills,
+tools,
+brain,
+memory, and an experience.
+So today,
+we are
+going to build an AI employee which has all these
+things.
+Are you guys ready for it? Are you guys ready
+for it to build an AI employee which has skills,
+which has access to tools, which has a damn brain,
+which has memory
+so that it can execute
+like a human. Well, for this,
+we are gonna use
+a AI employee making tool.
+What is an AI employee making tool? The simplest way
+to put an agentic hardness,
+it is called as an agentic hardness. I want you
+to remember, Fani, I want you to drop that,
+word in the chat as well. Agentic
+hardness.
+Agentic hardness
+are the kind of tools
+that basically has access to tools,
+that has basically access to skills,
+that has a brain, and that also has a memory.
+As a result, you can literally build
+AI employees using that.
+Now what is an agentic hardness tool?
+Well, you're gonna laugh at it when I say this.
+The agent hardness tool that we're gonna use today is
+Chant GPT,
+but there is a difference.
+You see, we built this Outskill AI mentor right now,
+and I can just open this up, and we have
+the app ready and shining. We built this app already,
+right, using ChatGPT.
+But the 1 that we used here was not a
+agent hardness tool. It was a regular AI chat app,
+which where I can ask questions. It is connected to
+Lyzer AI and is able to answer.
+But when you actually download
+the chat GPT
+desktop app,
+When I download instead of using it on a website,
+when I actually download the chat GPT desktop app, how
+do I do that? Well, I go here and in
+fact, screw that. You can just go here and I
+chat GPT
+desktop app. You need a desktop app,
+right,
+to basically use it as an agent harness tool. You
+can't use the web version of it, and I'll tell
+you why. Once you download this on your Windows or
+Mac,
+your ChatGPT app looks something like this. Well, it looks
+very similar.
+Obviously, you can see this. It looks very, very similar
+to that of ChatGPT, but
+don't go by the looks, guys.
+This damn thing
+is super
+duper powerful.
+When you download the app, right,
+ChatGPT has 2 options.
+There is regular ChatGPT,
+and then there is something called as codex.
+There is ChargeGPT
+and codex. There's a nice little drop down. I switch
+to codex because codex
+is your agent harness tool.
+Codec
+can literally
+be used
+to build an AI employee.
+So are you guys ready
+to use the agent harness tool, which is codex in
+this case, to build an AI employee without writing a
+single line of code?
+Guys, the AI employee that we are going to build
+today
+is an AI employee that will write LinkedIn posts for
+me
+all automatically.
+Do you want to know what it can do?
+It will be able to wake up. Yes, Fani?
+Webhub, I think for a few people, the screen is
+still blurred out while it's perfectly fine for me. So
+can I just check-in with the audience once? Yeah. Yeah.
+Please go for it. If folks are you all able
+to see the Chargegbt application right now?
+I'm
+very very weird. It's absolutely weird for me. I have
+no idea. It could be the Zoom issue.
+It could be the Zoom issue because my Internet is,
+like, super duper fast.
+Okay? My Internet is super duper fast. It's clocking 500
+Mbps.
+Okay. The camera is good. That's probably a Zoom issue.
+Guys, look. We have to deal with it.
+Can we continue our learning?
+Can we just continue our learning? Because we just have
+to deal with it. There is nothing much we can
+do. My Internet is super fast. If there is a
+Zoom issue, there is not much we can do. You
+listen to me. You will get access to every single
+prompt any which ways.
+You will get every single prompt any which ways. If
+you just listen to me, you will be able to
+get a sense of it. I will try to make
+the text as large as possible and that is a
+promise.
+Clear?
+Is that good to go? Let's go in the chat.
+Nobody I don't want anyone to complain.
+And that's that's a prop. That's that's what I want
+to go because that will distract me. It will break
+the flow, and you will not get the most out
+of me.
+And, maybe, you could keep the chat away from your
+window. I'll keep looking at the messages. Look at this
+Internet speed.
+Like, it's literally clocking 500 Mbps. There's nothing that we
+can do about it.
+Right?
+Okay. Anyways, let's come on to codecs. Is my codecs
+visible, guys?
+Is the codecs visible right now?
+Yes?
+Nope?
+Okay. Funny. I'm gonna do 1 more thing. Scoop them.
+It's visible. I'm gonna try 1 final time. I'm gonna
+drop off and join back. I'm gonna try 1 final
+time. Let's see what happens. Okay? Just because a few
+people are requesting, I will just do that, and I'll
+be back.
+And give a quick summary of what we did. Okay?
+Then I come back, and we build an employee anyways.
+I will do that. Yes.
+Alright.
+Folks, so what we did so far is we went
+ahead and built an AI mentor. Now yesterday,
+we learned a little bit about white coding. Right? I'll
+talk about the voice agent as well. Yesterday, we learned
+how we can build apps using platforms like Lovable.
+That is just the user interface, and we also saw
+how these applications could have a back end to it.
+Do you all remember that session yesterday? Drop in a
+quick yes on the chat if you remember
+learning white coding yesterday.
+Now today, we built a similar kind of a front
+end, but then
+we wanted that application
+to go ahead and read through a transcript all the
+time and give us the answers. And that is the
+reason why we went ahead and
+uploaded that entire transcript to an agentic platform called Lyzer.
+I will talk about
+Hussein, please don't spam on the chat. I see questions
+coming in. I would want to answer as many questions
+as possible, so please don't spam on the chat. I
+will
+help you understand how we went about building the voice
+agent as well. I will go ahead and talk about
+it.
+I will show you the platform as well. But before
+I get to that, let me quickly summarize everything that
+Webhub told. Right? Because before we even went about building
+the voice assistant,
+we took the entire transcript,
+and we built out a prompt in the XML prompting
+structure.
+Using that prompt, we created a project, and then we
+went ahead and uploaded that entire transcript onto this platform
+called Liza.
+Now
+you might be wondering why did we go ahead and
+use Liza
+because Liza
+if I just open this up give me a 2nd.
+Lyzer is this platform that allows you to use or
+build multiple kinds of agents. And what we showed you
+was just an example of 1 agent. We went ahead,
+uploaded the transcript to Lyzer, took the key from Liza,
+and then
+embedded that key into the user interface that we built
+out inside of Chargegipity.
+Now the same prompt that we built out was again,
+we went ahead and put it in smallest dot a
+I. Smallest dot a I is this conversational
+AI tool
+that helps us go ahead and speak to it. Now
+you could go ahead and build customer support agents. You
+could go ahead and build a personal agent for yourself.
+You could also go ahead and build an agent that
+calls people on behalf of you using smallest dot a
+I. And the way it sort of works is you
+go ahead and recharge
+smallest dot a I account with credits.
+So it's unlike all of the other applications where you
+have to go ahead and take a subscription.
+Here, you can always pay as you go.
+So we went ahead and showed you a demonstration of
+exactly that.
+I hope that is clear so far. That is what
+we did so far. Liza was not used for the
+a UI. Liza was used for the for us to
+build the engine of the application that we built out.
+The UI Chargepity had built it for us. Yesterday, we
+saw a glimpse of Lovable.
+Similar to that Chargepity built the UI, but the engine
+was built on Liza.
+And the voice agent that we built was on Smallest
+AI.
+Clear so far,
+everyone? Yes. Alright.
+Now, guys, let us hope the Zoom gods
+will,
+you know, listen to your,
+request.
+Let us just hope that happens, and let us get
+right inside of this. I have restarted my whole computer.
+Right? I've I've turned off everything.
+Now I can only hope for the Zoom gods to
+be kind with us. Alright. I'm just quickly sharing my
+screen.
+Okay. I hope this is better right now.
+Okay. If the Zoom gods are not going to going
+to be kinder going forward, I request all of you
+guys to be kinder to me so that we can
+continue to learn.
+Okay. Let's not take this excitement to a very different
+level where Zoom gods will get offended again. Fani, could
+you make me the host very quickly? Oh, yes. Oh,
+yes. And Alright, guys. I know this is not how
+we want it to be. I'd I I hate it
+when stuff like this happens because I really value all
+your time, but I'm really sorry for whatever has happened
+right now.
+But should we get started, guys? Should we resume? Let's
+go in the chat. Let's go in the chat.
+Okay. I'm gonna turn in fact, you can keep the
+chat on funny. I'm gonna turn it off.
+You can bother me if you want to, if it
+gets to a very bad shape. Okay. With that being
+said, guys, where were we? We wanted a tool which
+can allow us to build an AI employee. And to
+build an AI employee, you need something called as what
+is that? What do you need? You can't use an
+AI assistant for that. To build an AI employee, I
+I told you, you need a kind of tool. What
+is a codec, guys?
+A harness. Incredible.
+We all need something called as an agentic harness or
+a harness. Why is it called as an harness?
+It is basically a harness which connects to skills,
+tools, memory, and everything together
+so that you can literally build an AI employee. So
+we downloaded the chat g p d app. You can
+do the same thing inside of Claude as well. Today,
+you can do the same thing inside of Gemini and
+Grok as well, by the way. But I believe at
+this point of time, codecs is better than everything else
+out there. So we, the whole company, operates on top
+of codecs. And today, I'm gonna give you a glimpse
+Now what is the 1st AI employee that we're gonna
+build?
+We are gonna build an autonomous AI employee,
+which wakes up every day in the morning
+at 8 o'clock,
+goes and researches on the Internet to think about what
+is the LinkedIn post that I should create,
+finds that top,
+interesting topics.
+Once it finds the top interesting topic, looks into the
+data of the LinkedIn content that I have written in
+the past,
+and understands and gauges what could be a great piece
+that I should create content on,
+then
+watches all the podcasts
+that I've done with so many people out there all
+over the world. From people like Josh to people like
+Wolfie to people like Raj. I've done so many podcasts.
+Watches all my podcast to see if there's any nugget
+of information that I've given on this specific topic. Pulls
+all that information together,
+and writes a LinkedIn post exactly in my own style
+and sends it to me on my LinkedIn, and my
+AI employee does this every single day at 7 o'clock
+in the morning.
+And there is a surprise.
+Do you guys want me
+to build this AI employee
+live right now?
+What you're gonna see is going to change the way
+you operate. The example is of a LinkedIn AI employee.
+You can literally apply this any bloody well. Now the
+1st thing that I want my AI employee to learn
+because I'm going to teach my AI employee skills right
+now. So 1st thing I want to teach my AI
+employee is a skill of writing LinkedIn content.
+Now, I want my AI employee to write LinkedIn content,
+but I want it to write exactly
+in my own style.
+How will I get my AI employee to write it
+in my own style? So I know my AI employee
+is very, very smart. If I had hired a person
+let's say, if I had hired Fanny to write LinkedIn
+post, of course, I can't hire him for LinkedIn post.
+He will ask me to go to hell. But let's
+say I was asking Fanny, I was hiring Fanny, and
+I hired Fani. He's out of college
+and I'm asking Fani your job is to write LinkedIn
+post. What will Fani do? To understand how I write.
+He will probably open my LinkedIn, scroll through all my
+LinkedIn post and understand how I write. Correct Fani? Is
+that what you would do?
+Yes. Yes. You would go through my LinkedIn post, understand
+how I write my LinkedIn content, what is working, what
+is not working, and build something called as a intuition
+Yeah. So that he gets an understanding of how I
+write.
+But an AI
+an AI can do the same thing much hundred times
+better than any funny
+because an AI is probably hundred times smarter than me
+and funny together.
+How do I get AI to write LinkedIn content exactly
+like me? That is the 1st thing that I want
+to teach this employee. Well,
+very, very simple. I basically
+have downloaded
+all the LinkedIn content that I've ever written.
+So if you go to LinkedIn settings, right, there's an
+option to export your data.
+Funny. Maybe we can put up a resource like this
+for people who want it.
+Right? Sure. I have downloaded all the LinkedIn posts of
+mine with likes, comments, views, the link of the LinkedIn
+post, and all of the content. What I'm going to
+do is I'm gonna download this file,
+not a PDF.
+I will just download it as a CSV.
+Okay. And what I'm gonna do is I'm gonna give
+this file to AI.
+So I'm gonna open codex.
+I'm gonna drag and
+open codex,
+and I'm gonna drop it inside of codex. And I'm
+gonna be like,
+you are
+you are basically an expert
+when it comes to analyzing large chunks of content.
+Your job right now is to understand how I write
+my LinkedIn content.
+And for you to understand how I write my LinkedIn
+content and you have to give me a content DNA
+playbook of how I write my LinkedIn content, I have
+attached a bunch of LinkedIn posts of mine.
+These are all the LinkedIn posts that I've ever written.
+It also has the likes, comments, and shares of all
+my LinkedIn content and also the full post and also
+when it is posted. What I want you to do
+is I want you to go through all the LinkedIn
+posts that were written by me before chat GPT era.
+Because after chat GPT came, I got chat GPT to
+write most of it. So I want you to look
+at the post that were written pre chat GPT era,
+go through all those LinkedIn content and understand how I
+write my LinkedIn content. Like, how I write my body,
+how I write my hook, how I write my call
+to action, how what are the kind of words that
+I use? How do I frame my sentences?
+Effectively, I want you to give me a super extensive
+road map. Not a road map. A playbook.
+A content DNA playbook of how I write my LinkedIn
+content. That is what I want you to build for
+me.
+Okay, guys. I've written the nice little prompt using whisper.
+I click on the send button,
+and you know what? AI will get to work.
+AI will go through the whole data sheet right here
+that you can see. It has already pulled the sources.
+It has gone to my LinkedIn URL. It will do
+all the work.
+It will do all the work and eventually
+will give me a extensive
+road map or a playbook
+of how I write my content. Just to save time,
+right, I got this executed
+right before the call because I didn't want to sit
+for 5 minutes looking into the screen. And you know
+what? I literally gave the same prompt to AI, in
+fact, a WhatsApp prompt to AI with all the data
+here.
+Okay? And look at this. It went through the whole
+data
+and came up with this whole road map, guys.
+How I split hits, okay, posts, and flops,
+important methodological limit. And look at the 7 layers of
+my content DNA. How I write my hook
+right here, it broke down the whole hook structure of
+mine. Then how I write how I write the structure
+of my post. The median post contains 68 words, 8
+non empty lines, 8 visible paragraphs,
+7 blank line breaks, about 8.6
+words per sentence.
+Look how ninja it has gone.
+Right? It has literally gone PhD into it and the
+personal lines and basically went through the whole thing. Right?
+Look at by length. The hit post have 52 words.
+The okay post have 77 words, and the flop post
+has 69.5
+words. How do I voice it? Like, what is the
+style of my writing? Claim, question, answer, the vocabulary that
+I use.
+Actually, absolutely
+crazy, insane phenomena, the kind of words that I use.
+Basically, I write like I speak. Right? And AI has
+understood all of that
+from my writing and built
+the whole
+damn playbook. Look at how long this is. It worked
+for 8 minute 19 seconds, guys,
+and built this whole long playbook for me.
+Isn't this crazy?
+Look at how long this road map is.
+Would this have been I do you think funny,
+even the smartest person who we can hire from a
+Stanford or a Harvard, paying him paying them 1000000 dollars
+can build a document like this?
+Absolutely
+not. This is way too detailed.
+It's insanely detailed. I don't know how a human would
+do this. No human should actually do this. If they
+do it, I don't know how much they will charge
+for it, but we get an AI to do it.
+Now that it has given me this extensive road map,
+what would I do? I have to now I have
+a roadmap, guys, which is a content DNA. Now I
+can teach this to AI. I basically have to tell
+AI, please remember how I write.
+How do I tell AI to please remember how I
+write? By asking AI
+to convert this into a skill,
+s k I l l.
+All I have to do is I basically have to
+say,
+alright.
+Now that you have basically got the whole content DNA
+road map, what I want you to do is I
+want you to convert this whole road map into a
+skill,
+A skill which you can use every time I ask
+you to write LinkedIn content in web hub sisithi style.
+You remind yourself of this skill,
+go through this whole document, and write
+exactly
+I want you to build that skill right now and
+get it saved.
+That's all I have to do, guys.
+All these agent harness tools have this ability to create
+something called as skills.
+Right? You don't have to keep sending this document over
+and over again. You don't have to keep writing prompts
+and remembering it.
+Once you know it is reusable, you can just tell
+AI, convert that into a skill.
+And you know what? It will convert this
+into a skill for us. It has something called as
+a skill creator. It will convert. It go it will
+go through the whole document,
+understand what is in there, and it will basically
+convert it into a skill.
+Did you understand, guys?
+That's it. Now it will take a couple of minutes.
+It will go to the whole structure,
+and you know what it will do?
+Simply funny. I'll tell you what skill is. Right? If
+I teach you something
+if I teach you something new, what will you do?
+You'll take notes of it? I'll take notes of it.
+Yes. Correct? You'll take take notes of it if you're
+if you are someone who wants to win. Right? And
+I if I ask you the same question next time
+let's say I ask you that question 2 years later.
+Say it funny. You remember I taught you how to
+write my LinkedIn content, and you're taking all those, notes
+that day. You're like, yeah. Yeah. Yeah. I know. And
+you'll go open your
+notebook, look at how I write my LinkedIn content, and
+refresh your mind. Yes?
+Correct. That is exactly what AI is doing right now.
+AI is making a note in its own notebook
+so that next time you ask it,
+saying, hey. Can you write like Webhub, Sisinti?
+It will remind itself, oh, wait. You know what? Webhub
+had taught me how to write LinkedIn content. It will
+open its notebook,
+read through that document, and remind itself
+so that it can execute the thing the way you
+want.
+Did you understand what a skill is?
+Give me a thumbs up. I I can't,
+oversimplify this any further, guys.
+It's as simple as that.
+Now you might be like, but how will AI remember?
+When I say
+when I say that write LinkedIn content like me, yes,
+it has taken notes. What if it forgets that it
+has taken notes? Well,
+that is where it creates an index.
+AI also has memory
+where it doesn't remember the whole skill. It just remembers
+that it has taken notes of the thing. So every
+time you ask it a question, it will go and
+check his memory.
+Oh, wait. Did WebHoff teach me any of those things?
+Oh, wait. I have a line item. It's like a
+library. Right? I have a line item which says WebHaus
+Sissenti style writing. There was a skill. And then
+it will click on that to open that folder, and
+inside of that, the whole notes is ready.
+So it creates an index as well, just like it
+will create inside of a book.
+And, folks, that is how a skill actually
+works.
+Funny, what is a chat? I don't want to look
+at the chat, but what is the chat saying?
+No. I think people are absolutely getting it. They just
+asked that question which you already answered,
+which is will will we have to always go ahead
+and nudge AI to use that particular skill? But I
+think it is smart enough to always go back. Guys,
+a lot of times AI is smart enough, but I'll
+tell you the reality. On my codex,
+I have on my company codex, this codex has some
+74 skills. On my company codex, I have more than
+400 skills.
+I have a skill which is used for LinkedIn writing.
+I have a skill which is used for LinkedIn ads.
+I have a skill which is used for LinkedIn videos.
+I have a skill for LinkedIn images. I have a
+skill for LinkedIn plain text post.
+Sometimes, if I say write a LinkedIn post for me,
+it could get confused because as a LinkedIn skill, it
+has 5 different skills.
+So it is always important in a small account like
+yours. Let's say you have hundred skills. It's probably not
+a problem. But with LinkedIn, let's say there are 25
+skills. You obviously have to specify. If you don't specify,
+AI is gonna be like, bro, I know how to
+write ad. I know how to write for a video.
+I know how to write for a post. What do
+you want it? What do you want here? It could
+also ask sometimes.
+Alright? But I believe
+act like a nice manager
+and help your employee.
+Yes. But you don't have to say the exact words.
+You don't have to say the exact words. Look at
+this. It just created it. Right? It can trigger when
+you say, write LinkedIn post in my own style, use
+my content DNA, make this sound like me, write in
+web of Sisinti's voice. You can say anything similar to
+that. It doesn't have to be exactly that line that
+you remember.
+You just nudge it in the right direction.
+It is smart enough to remember.
+Is that clear?
+Yes. Perfect. Guys, now we have a skill that has
+been created for us. A skill is created. Now let's
+test it out. Okay? I can say, write a LinkedIn
+post
+in my own style
+using my
+whatever. Right? LinkedIn post in my own style
+on topic. Let's say,
+AI
+will take away
+80 percent of the jobs
+based on
+top reports. Okay. This is the post that I want
+to create. So I just said, write a LinkedIn post
+in my own style on this topic,
+this. And look at this. It has started to get
+to work. I don't even have to do anything. Automatically,
+it is saying, I'm using your content DNS skill for
+your voice and structure. I'm also verifying the 80 percent
+claim against original reports because that's the strongest version. And
+you know what? It will start
+writing the LinkedIn post. You can see this. How the
+moment I said, write a LinkedIn post on any topic.
+In fact, I'll just stop it here. You might be
+like, Webhub, you're on the same window. Maybe that's why
+it's working. So I'll open a new window. Brand new
+window.
+Completely a brand new window, and I'm gonna ask the
+same question. Let's say,
+anthropic
+will be
+okay. Anthropic
+is being beaten
+by OpenAI
+again. Let's say that's the LinkedIn post that I want
+to write. I just said, write a LinkedIn post in
+my own style on topic. This and look at this.
+I'm using your LinkedIn content DNA skill to match your
+actual voice structure, claim, and discipline, and I will write
+this LinkedIn post.
+Even on a new window, no matter where you are,
+guys, if you are inside of your codex,
+you will be able to use it.
+In fact, there's a very cool tool that I recently
+bought. It called it's called as a skill hunter. Okay?
+It's I paid some 200 dollars for it. It literally
+has 30000
+skills inside of it. So if you don't want to
+create your own skills, I don't create all my own
+skills all the time. I basically buy a skill hunter
+like this and search for them and find the skills
+as well. But here it is. Right?
+Anthropic just beat,
+OpenAI just beat Anthropic in its own game. Coding. GPT
+5.6 Sol now outperforms CloudFable 5 on artificial analysis coding
+agent index and less than 0.5 of the cost. You
+see this? The LinkedIn post is here. My favorite emoji
+is here. It is literally
+writing it exactly in my own style, and the LinkedIn
+post is done.
+How insane is this? But you know what?
+I think it is a 7 out of 10.
+The skill is ready, but I don't think it is
+a 10 out of 10. It is maybe a 7
+out of 10.
+So it is replicating my style of writing, but
+it is not completely replicating. So this AI funny
+is good enough, but I will only rate it 7
+out of 10. How do I make it 9.9
+out of 10? How many of you guys want to
+improve the skill
+so that it will go closer
+to a 9.9 out of 10?
+Funny.
+I'll tell you a case.
+Let's say I want
+this AI employee or let's say, I want you to
+improve.
+You wrote a LinkedIn post.
+Mhmm. I could rate it 7 out of 10. How
+do you think I can help you improve?
+I think you'll 1st check if it is in your
+writing style, and then you will probably say these are
+the elements in the post that made the post not
+work or that made the post work because you know
+what posts of yours have worked and not worked previously.
+Well, perfect.
+In a different way, if I put it, I will
+I will ask Fanny to write a LinkedIn post for
+me if it was really done by a human. Right?
+I will ask him to write a LinkedIn post for
+me because I know how I write. Once Fanny writes
+it, I will go through it and I'll say, you
+know what? This is good. This is not good. Here
+is where you can improve. And I give all these
+improvement points to Fanny.
+So that Fanny, when he's writing for the next time,
+he remembers all the things to remember
+and then writes a better LinkedIn post. Correct, guys? Does
+that make sense? I have to give you a lot
+of feedback.
+Yeah. You write a LinkedIn post. You give me the
+answer. I'll read through it, give you feedback. Then you
+write the next LinkedIn post. Then again, I read it.
+Then again I give you feedback. And as I give
+you more and more and more feedback, you keep getting
+better and better and better. So, essentially, I have to
+coach you Yeah. Right like me.
+Alright? How do I get AI to coach?
+Well, guys, what you're gonna listen right now
+is 1 of the most powerful AI topics that has
+come across. This is the reason why I operate the
+way I do. It's called as loop engineering.
+I'm gonna give you an example of loop engineering right
+now. Are you guys ready for this?
+What is loop engineering?
+You basically give AI a task
+and
+AI has to operate in loops
+till it gets to the destination.
+Now listen to the prompt that I'm gonna give,
+we're gonna debate on what it is so that you'll
+understand everything about it. Listen to this clearly. I want
+this tool or this skill to become a 9.9 or
+let's say 9.5 out of 10.
+Right now it's probably a 7 out of 10. So
+how do I improve it? So I write a prompt
+like this.
+You know what? I actually read the LinkedIn post that
+you came up with using the content DNA skill that
+is writing LinkedIn post like me. When I read this
+LinkedIn post, while it is pretty good, I don't think
+it is more than a 6.5 or a 7 out
+of 10. And I want you to improve. I want
+you to get very good. I want you to give
+me a 9.5 out of 10. So what I want
+you to do is
+I want you to recursively
+The way you do that is
+go you already have all the content
+or you already have a list of topics that I've
+created LinkedIn posts on previously. I gave you that sheet
+to you. What I want you to do is I
+want you to pick up 1 of the topics there.
+Ask an
+AI to write a LinkedIn post using my skill, which
+is the content in a skill,
+and write a LinkedIn post on that topic.
+Once this once the AI model writes an answer using
+the skill,
+you compare that answer with the original LinkedIn post that
+I have written
+and see
+how much can you rate the 1 that the skill
+created versus the original 1.
+You rate it out of 10. If the rating is
+less than 9.5
+out of 10 for the LinkedIn post that was created
+using the skill,
+Basically, compare both of them and understand what are the
+improvements that should be made on this LinkedIn post
+to make it a 9.5 out of 10. Once you
+have the improvements,
+update your skill with the new improvements
+and try a different topic.
+Again, do the same thing. Once you update the skill
+with the new improvements,
+come up with a give a new topic on a
+piece that I've written in the past, get the AI
+Outskill to write a topic on that, rate itself out
+of 10 by comparing it to my original post, look
+how much is the rating again.
+If it is less than 9.5,
+understand how you can improve it,
+improve the skill again, teach the skill on how to
+improve it, and then take 1 more example.
+Keep going on. Keep doing this
+till the overall average rating goes to 9.5
+out of 10. That is the goal of you, to
+get this skill to deliver me LinkedIn post at 9.5
+out of 10, and I don't want you to stop
+till that is done.
+Just so that you don't stop, set yourself a goal
+of 9.5
+out of 10. And, also,
+I want you to set up a 15 minute heartbeat.
+A heartbeat to remind yourself of your goal
+so that you don't stop till the goal is achieved
+and your only goal is 9.5
+out of 10 about the skill score. That is your
+job.
+Guys, if you understood what I just said, drop in
+a heart.
+Drop in a heart if you understood what I just
+said.
+I basically asked AI,
+look. You have so many content pieces. I've attached this
+Google Sheet with you. Right? Pick up 1 of the
+topics of this Google Sheet.
+Give that topic
+to the skill and ask it to write a LinkedIn
+content.
+Once it writes a LinkedIn content,
+rate it out of 10 by comparing it to the
+original post. You will get a score.
+If it is less than 9.5 out of 10, understand
+why it is not 9.5 out of 10,
+take that feedback
+and improve the skill and give the 2nd post. And
+do this in cycles
+till the whole thing goes to a 9.5
+out of 10. And then I said,
+set this as a goal. And look at this. It
+says pursuing a goal.
+It created a goal for itself. Improve I don't know
+if you can see this.
+Look at the goal. Improve Webhub LinkedIn content in a
+skill through recursive testing against web hub's original LinkedIn post
+until the measured overall average score reaches 9.5
+out of 10. So what will it do, guys?
+It will continue to work
+till it hits a score of 9.5
+out of 10. And you see what this is? I
+basically told it 1 thing. Set up a heartbeat. What
+is a heartbeat? A heartbeat
+is like your parents
+when you are back in college or back at school,
+where your parents would come into your room saying, are
+you preparing for your exam well? They're continuously
+reminding you, right, every single day when your exams are
+closed,
+asking you, are you preparing well? A heartbeat is the
+same thing. You see this? It's a reminder to AI.
+When I say set up a heartbeat every 15 minutes,
+suddenly, an AI will come up and say, hey. It's
+been 15 minutes. I hope you're doing your job.
+Just so that AI doesn't forget and stop. So this
+heartbeat keeps reminding it every 15 minutes
+till it achieves its goal.
+What you're just seeing is something called as loop engineering.
+And you know what?
+Can you guys imagine what is the longest loop that
+I've run?
+The longest loop that I've run
+has gone past the new 1, Fani, has gone past
+9.5
+days.
+Wow. Not ours.
+The AI ran for 9.5 days continuously
+building a product for me end to end because of
+a single
+loop.
+That is the power of loop engineering. What I just
+showed you is a glimpse of what is possible. And
+you know what? This damn thing is gonna work I
+don't know for how long. My belief is about 15,
+20 minutes, it should work continuously.
+So I'm not gonna waste my time. I'm gonna click
+on these 3 dots. I'm gonna say open a new
+window. So it opens up in a new window. I'm
+gonna small I'm gonna make it shorter, make it smaller,
+and you can see this on the side. I'm gonna
+keep it as it is so that it continues to
+do the work, and we are going to move on.
+So what are we doing right now? We just gave
+AI a job,
+a job of improving
+itself.
+AI is gonna continue to do this here.
+Let it continue to work. We are gonna move on
+to do our task.
+This is how you might be wondering if the AI
+was running for 5 days, 6 days, 9 days, was
+I not doing anything? Well, it was running in parallel.
+I was doing my job.
+And I have multiple agents running like this all the
+time.
+That is why I have a dedicated computer just for
+my AI agents.
+But, guys, is this clear on how we created a
+Outskill?
+And more importantly than skill, how we created a recursively
+self improving Outskill?
+Drop a boom in the chat. I'm open the chat
+for the 1st time right now after forever. Drop a
+boom in the chat if this is clear, if this
+has changed
+the way you think about AI forever.
+There are just 2 questions that came in web health.
+Yes. 1 was about how much you spend on AI.
+if your AI models are are running for 9 days,
+people are just mind blown, and they're asking that. And
+the 2nd thing is they're also asking how is AI
+able to rate. I could answer that probably, and you
+could correct me if I'm wrong. It basically has access
+to all of the historical LinkedIn posts of yours, so
+it knows which ones went viral. And it's going to
+pick the 1 that has gone the most viral and
+set it standard.
+I'll tell you what I just did. What I did
+was the way it is able to rate it is
+all the posts that I have written in the past
+are right here. I'd given this Google Sheet to AI.
+Correct? So what I told it is pick up 1
+of the topics that I've created.
+So it'll go through this LinkedIn post and give a
+topic that I've already written in the past.
+So it will create a LinkedIn post on this same
+topic.
+So there's a AI version of it, and then there
+is a version that I have written. So it can
+obviously compare the original version and can tell you how
+close it is to the original version.
+It's comparison. Right? Because it already has this data.
+Guys, is that clear? Is that clear? Give me a
+thumbs up if that's clear. I'm not looking at your
+chats again. I don't wanna get distracted.
+But it's all about
+thinking with AI, guys. Okay. Awesome. Now as the goal
+is going on, look at this. The independent audit, we
+are right now at 6.8 out of 10.
+We are so far away from 9.5 out of 10.
+So let it continue to run. It's doing its job.
+I don't want to bother it. Now we have a
+new window open here. You can see this. Now let's
+get to we're teaching the skill.
+It already has a skill. It's improving,
+but let us go ahead and build the employee right
+now, shall we?
+For me to build the employee,
+1 thing that I need to do is I have
+to create a project.
+a project
+could be something that I can create here. You can
+see this. I have a ton of projects. If I
+go through it, you'll go mad. So I'll not bother
+you by showing the projects that I have here. I
+have a ton of projects. I can simply click on
+this add button. We already created projects inside of chat
+g p t web if you remember.
+But the desktop 1, the agent harness projects works slightly
+differently
+because this is a agent harness.
+An agent harness
+is powerful and the reason why it is powerful is
+because
+you see, we are building an AI employee.
+For an employee to work, it needs a computer.
+An agent harness needs a computer as well. So I'm
+gonna give
+my computer for this agent harness to work on.
+Instead of giving my whole computer,
+I can create a project, and I can give access
+to a folder
+inside of my computer for it to work inside of
+that. For example,
+what I've done is if I open my desktop
+Fanny, can you see my finder?
+Yes. Yes.
+So, guys, I created a folder called as codex LinkedIn.
+The yellow 1, you can see this.
+Inside of this, I'm gonna actually delete all of this
+okay, I'm gonna rebuild this employee for you guys. Right?
+So inside of this folder, there are 2 data files.
+Number 1 is this Google Sheet data. It's the same
+data. Right? This Google Sheet that I've given to AI
+so they can work on it. And the 2nd thing
+that I've done is it says Webhub podcast. What are
+these? These are all the podcasts that I have done
+with other people.
+So I've given both these files
+in I put both these files inside of my desktop
+in my computer, inside of a folder called as codex
+LinkedIn. I created a folder called as codex LinkedIn inside
+of my computer, and I put this LinkedIn post analytics
+CSV file and a bunch of transcripts
+of
+podcasts that I have done.
+Because I told you, my AI employee, I wanted to
+watch my podcast. It doesn't literally have to go and
+watch my YouTube podcast. It can go through the transcripts.
+So I've given it those transcripts right here. Now
+how do I give
+the AI agent harness here, the agentic harness, the codecs
+access to this folder that I created on the desktop?
+Well, I open codecs.
+I create a new project. You can see projects. There's
+a little add button here. Let me call it the
+viral
+LinkedIn
+writer.
+Okay? I can give it a nice little icon as
+well if I want to. What do we do? Let's
+give this pen icon with a red button. Sorry. I'm
+a little particular with these things, especially if it's an
+important 1. Now I've given a name, given a nice
+little icon, but you can see there's something else here.
+Add folders. Codecs can read and edit. So it's literally
+saying, give a folder to codecs on your computer.
+So I can click on this button,
+and you can see this. It has opened my finder.
+I can just select the folder codecs LinkedIn,
+and I click on open. You can see this all
+of a sudden.
+This project, Viral LinkedIn writer,
+has access to a folder
+inside
+of my computer.
+I click on create project
+and we are right inside of it right now.
+Let me just pin this as well.
+I pin it here so that it comes right here.
+You can see this. The viral LinkedIn writer
+is created right now. Are we clear so far, Fani?
+Are we clear so far? Yes. So what did we
+do so far?
+So you created a folder inside your computer, and you're
+giving codex codex access to that folder on your computer.
+And inside that folder, you're sharing all of the or
+saving all of the important files, like the All the
+important documents that I want my AI to work on.
+Alright. This is done. Now
+my employee is set up. I've given my employee a
+I've given my employee a few files to work on.
+What is the 1st thing that I want this LinkedIn
+writer employee to do for me? 1 is that for
+it to
+come up with great content ideas every single day. So
+I need to tell
+it. 1st, for it to do exactly what I want
+it to do, I need to tell it step by
+step on what I want it to do. I have
+to teach it. Now I'm gonna teach everything to my
+employee. What am I teaching here, guys? Panelally,
+if you're seeing on the right side, we have already
+reached to 9.21
+It is improving. It is improving. So it's going on.
+I didn't give it 9.9 because it'll go on for
+2 days. That's why I gave a 9.5 because I
+know it can reach within the session.
+Okay. But let it finish. Let it do its job.
+Now we come here. The 1st job of this LinkedIn
+writer, of course, has to find a great topic to
+write. Now the best part about agent harness is that
+I told you it has access to a lot of
+tools. And 1 of the tools it has access to
+is called as accessing the Internet. It can do
+accessing in the Internet. It can use Internet. So I
+can literally say,
+What I want you to do is, you know, I
+create content on AI.
+to go and scout the Internet
+to come up with 10 super cool topics
+that I can write a LinkedIn post on around AI.
+So look at what has been trending, what could go
+viral based on the last 7 days of news that
+has come out,
+and 10 come up with 10 ideas that I could
+potentially
+create LinkedIn content on on AI, which could go viral.
+By the way,
+we are currently in a session.
+I don't want you to show any personal information on
+the screen.
+Also, no need to show dates, times, or any sensitive
+information.
+Okay? Just focus on 10 ideas and nothing else.
+You guys have to explicitly tell my codex not to
+show anything sensitive It because this codex has access to
+literally my whole business.
+Right? So I have to explicitly say because you guys
+are all here on this session, I don't want it
+to end up showing something it should not show. Okay.
+That's what I say, guys. Simple. I'm basically asking it,
+go inside of the Internet, do a quick research for
+me, and find me the great 10 content ideas that
+I can create on. Now look at this. Without even
+me telling it,
+I'm using your LinkedIn content DNA skill to filter the
+last 7 days of AI news for topics that fit
+your voice and have a strong
+post potential.
+You see how smart this is. Just like a human,
+if I would have said come up with ideas, the
+human back of its head would know that I need
+to create content that has worked well for Webhub.
+AI is using the same thing. I didn't even say
+use the skill.
+The skill was created to write like me, but AI
+was smart enough to understand, wait. This skill also has
+data of what has worked in the past. So it's
+using that skill
+to basically
+do the research
+and come up with 10 great content ideas.
+Guys, isn't this insane?
+Drop a heart if you think this is insane. And,
+parallelly,
+round 1 consensus is at 9.60,
+but fresh topic average is only at 9.34.
+So it's gonna continue to run on the corner here.
+I'm not gonna bother it. And we can see parallel
+what we are doing here is we are getting AI
+to do some research. Now
+as it is doing its research to come up with
+10 great ideas,
+I had an idea.
+You Mhmm. You you know that we have this daily
+AI updates channel on our Slack. Right?
+Oh, yeah. Yeah.
+Guys,
+we have a Slack channel
+of our company,
+right, where my team basically posts
+all the daily AI updates. Okay. This is a channel
+that we have created
+so that everyone in our company, whoever is interested to
+know about AI updates, can stay on top.
+So if I scroll through this, right, if I keep
+scrolling, then literally all the top ideas that are coming
+up, everything that is blowing up on the Internet, someone
+or the other in our team
+posts it on our Slack.
+So I want my AI employee to pick up ideas
+from here as well.
+Not just the fact that it can pick up ideas
+from the Internet. You can see it has just done
+it. It has come up with 10 different ideas.
+I also want it to come up with ideas from
+my Slack.
+For that, my agentic harness has to use my Slack.
+How will it use my Slack? Well, you know what?
+It can. If I go to the sidebar, there is
+something called as plugins instead of agent harness.
+I can click on that.
+I can search for Microsoft Teams. You can see this
+if you're using Microsoft Teams. In the same way, it
+also has Slack.
+So I have basically connected our Slack to agent hardness
+here, which is codecs. Because I've connected it already,
+I could just give it 1 more task.
+I can say,
+I I see these 10 ideas that have come up
+here. Could you also do 1 more thing for me?
+Could you
+also, check out the Slack channel,
+inside of my Slack called as daily AI updates? Go
+through the post that have been posted in the last
+7 days inside of the channel.
+I don't care about the dates and times. You don't
+need to talk about it either. Go through the go
+through all the ideas there
+and see if there are any good ideas that were
+posted on my Slack that you should also consider.
+Compare to the ideas that you have come up with
+at the top, and give me the final
+10 ideas so that we have ideas from the Internet.
+We have ideas from the Slack as well of my
+employees because a bunch of my employees have posted there.
+So let's see what are the best 10 ideas of
+the last 7 days.
+So, guys, I can literally do this.
+What have I done? I've basically told AI, look. You
+have done a good job. You have come up with
+10 different ideas from the Internet. I that is not
+good enough. I want you to go and check my
+Slack as well.
+Go check my Slack.
+Understand what are the ideas that are posted inside of
+my Slack in the last 7 days.
+Find all those ideas.
+Look at all these 10 ideas as well and give
+me the final 10 ideas that I can create content
+on. Basically, what I'm doing is I'm not just relying
+on the Internet. I'm relying on my Slack as well.
+I'll give you a few more ideas. Let's say I
+follow a lot of AI newsletters. I could give access
+to my Gmail as well, and I can say, go
+read my emails.
+I have subscribed to a bunch of newsletters like staying
+ahead.
+See what are the newsletters that are coming up. Pull
+ideas from there as well. I could also say, go
+scroll my Twitter,
+see what is trending, and find ideas from there as
+well.
+Did you understand? I can literally connect it to any
+source.
+It's an employee, guys. It can use my browser. It
+can use my Slack. It can use Twitter. It can
+use Instagram. It can use anything I wanted to use
+and can pull all the data just like a human
+being.
+Look at this. It used the Slack integration. It loaded
+up everything.
+Now it's trying to find all the data. It very
+soon realized that a lot of them are actually Twitter
+tweets.
+These are all tweets. So it has to figure out
+how to extract information
+from Twitter as well, and it will pull all that
+stuff for me right now. And look at this parallelly.
+You can see what's happening right now. Our AI employee
+is still improving. It's been 17 minutes, guys.
+It is still
+recursively
+improving
+our skill parallelly.
+Look at that. But the fresh topics is still at
+9.44.
+It is so close, but it has not got there
+yet, but we are not gonna let it stop. It's
+gonna work very hard for us. Yes, Swani.
+Just wanted to give an example of how we use
+it inside of Outseal. Yes, please. You know, I I
+made my team actually build an agent like this. So
+since we do a lot of these workshops, since we
+teach people through a lot of these properties, we built
+an agent
+that tells us that does competitor research on an everyday
+basis
+and tells us what other competitors are doing so that
+we are always updated. Right? So what you're all learning
+here is a process.
+You can, you know, attach it to your news email
+so that it scrapes through newsletters. You can attach it
+to your Slack so that it takes those updates. You
+can also give it access to the Internet,
+literally to your Google Chrome. It will be able to
+open your Google Chrome and do a lot of its
+research and then give you that update as well. Just
+wanted to share that with you.
+Guys, what you're doing, the future that we're gonna live
+in,
+if you believe I I've said this multiple times before.
+Okay? And I'll say this again. Whether you like it
+or not,
+80 percent of the jobs will be replaced by AI
+agents.
+What you're seeing right now
+is an AI employee that is being built,
+which can operate at the highest
+standards possible,
+which can work 24
+7.
+And for if you guys want to win in the
+AI 1st world, you need to learn 2 things, how
+to build AI employees and how to manage AI employees.
+And what you're seeing right now
+is
+literally that.
+Does that make sense?
+Does that make sense, guys? We are literally seeing how
+to build a team of AI agents so that we
+can get
+most of the things that we do every single day
+automated so that we can focus on judgment, decisions, and
+taste because that is what
+a human
+is most powerful for.
+Okay. You can see this. Our AI employee is still
+working. Our AI employee is still doing the work. It
+found the channel. It's doing all the work. It will
+pull all the information. And look at this, guys. It
+worked for 4 minutes and
+finally
+came up with 10
+different
+ideas
+right here.
+And you can see a bunch of them are from
+Twitter here. These are the ones that have come from
+our Slack. So we got the best of both the
+worlds. We got information
+from the Internet and it also pulled a bunch of
+information
+from my Slack to come up with 10 different ideas.
+Now I have 10 ideas, guys.
+I want to make sure which idea should I pick.
+So I want AI to rate these ideas from a
+scale of 1 to 10
+so that I can decide
+which content should I create on
+because I want to I can only post 1 topic
+per day. And when I post it, I want to
+wanted it to go viral.
+Right? So how do I do that? Well, I have
+an idea.
+The idea that I have is
+I gave this AI
+access to this LinkedIn post data. You remember?
+Yeah. That basically means AI has access to all the
+thousand LinkedIn posts that I have.
+What if
+I basically tell
+my AI employee
+to pick up each of these ideas,
+1 idea at a time, go inside of that Google
+Sheet,
+go through all the thousand posts of mine, see if
+I've created something similar like this in the past,
+and give me a potential
+rating out of 10 for it to go viral or
+not.
+Did you understand what I'm saying? Because an AI employee
+and not a I will never give this to a
+human because it's inhuman.
+Imagine me telling Fani, Fani, take this topic,
+go read thousand posts of mine,
+understand what has worked well, what has not worked well,
+and tell me if this post will work well or
+not. Fani will take 2 weeks to do that. Probably
+more. And after that, he will resign.
+Right? But because it is AI, I can do it.
+But you know what? I'll tell you 1 incredible feature.
+Because it is AI, I don't just have 1 employee.
+I have unlimited employees.
+What do you mean by that?
+Because it's a agentic harness,
+I can literally tell codex
+to spin
+5 different AI employees,
+assign each employee 2 topics,
+and execute this task for me. And you know what?
+Codecs
+can spin multiple AI agents for me.
+Do you wanna see that?
+Do you wanna see that? Do you wanna see how
+I get not just 1 agent, but a team of
+agents to work for me? Let us get right inside
+of it, guys. I'm gonna prompt something like this.
+Now that you have these 10 ideas,
+I want you to spin 5 different AI agents.
+And to each AI agent, you give 2 topics. Out
+of these 10 topics, you assign 2 topics to each
+AI agent. The job of each of these AI agents
+is actually to take these 2 topics understand what these
+2 topics are about.
+And once it understands what these 2 topics are about
+in the folder that you have access to I've given
+you a file called as LinkedIn post data.
+The LinkedIn post data is a CSV
+with over thousand posts that I've written in the past.
+And not just thousand Outskill, it has data of likes,
+comments, and shares. So it has engagement data as well.
+So these 5 employees
+takes these 2 posts of yours, 2 2 2 ideas
+that you have come up with,
+goes into
+all the thousand posts that I've created in the past,
+looks at what kind of content has done well.
+Basis of that, each employee's job is to rate
+each of the topics that has been assigned to it
+from a scale of 1 to 10 on the potential
+of it to go viral
+based on what has worked for me in the past.
+Because the CSV that I've given you access to has
+data of what has worked for me in the past.
+So eventually,
+after all the 5 agents do their work, come back
+and give me a rating
+from a scale of 1 to 10 on how all
+these posts are ranked and give me the final rating
+score and order it
+with the ones that are rated the highest so that
+I can pick 2 winners
+to start executing
+of writing the post.
+That's the prompt, guys.
+Did you understand what I just did?
+Give me a heart. I can't see your chat, guys.
+It's funny. Are people understanding it?
+I think they are. Yes. They are. They absolutely are.
+Amazing. You see what I said? I want to spin
+up 5 individual agents. So I'm basically now not working
+with 1 AI employee. I'm working with a team of
+AI employees. You can see it has basically said 1
+out of 3 here and you will very soon see
+this. It will spin
+literally 5 different AI agents which you will be able
+to see it here.
+Codex is very funny. It comes up with very interesting
+names as well. So it will assign each of the
+name to each of the agents. Look at this. Designing
+agent task, and it has started to spin agents. Look
+at this 1. You can see this something called a
+sub agents. 1 is working.
+2 is working right now.
+Sorry. My bad. 3 agents are working right now. And
+if I click on this, look at this.
+There are 3 different agents already working right now, which
+are called as sub agents. And it will spin more
+agents, guys. It will spin more agents very, very soon.
+It will basically launch
+5 different AI employees. And if I want to know
+what it is doing, what each of those employees are
+working, I can click on this,
+click on any of the agent, and I will be
+able to see what is the work that they're doing
+as well. Look at this. It has started to do
+the work agent number 1,
+agent number 3, agent number 5 and 6. It has
+assigned. It's score topic 1, 2, 3, 4, 5, 6
+here. And basically, it is spinning up multiple AI agents
+to do the work for us, and it has
+assigned that task as well. So, guys, what you're seeing
+live right now is not an AI employee to work,
+a team of AI employees working for us.
+And that is how you operate. And look at this.
+1 is done already.
+And look at this. It has pinned up more agents
+right now. It's pinned up 1 more agents 4 seconds
+back.
+That's the beauty.
+That is the beauty.
+Right? Give it a couple of minutes. It will do
+everything for us, and it will give us the data
+that we need. If I'd asked 1 AI agent to
+do this, it would have taken 25, 30 minutes to
+do. So I split up the work between 5 different
+employees. I could have done it for 10 employees, 15
+employees as well.
+And a lot of people, funny, a few people asked
+you. Right?
+How much am I spending on AI?
+Yeah. Do you guys want to know the answer?
+look. We are here to teach millions of people.
+Alright? So we do everything possible to test out the
+best of AI out there so that we can teach
+you the cutting edge every single time. But you know
+what? There is 1 advantage that we have. You know
+what that is? We work with all these companies
+directly.
+I work with Google. I work with OpenAI. I work
+with Anthropic directly.
+So pretty much, I have an unfair advantage of every
+time my credits are over, I can ping someone in
+OpenAI and they'll give me credits. I can ping someone
+in Gemini and they can give me credits. Because, you
+know,
+I work directly with them. And a lot of times,
+we have access
+to AI features
+well before you guys get access to. So I was
+using codecs and all these things literally 2 months before
+the world started to use it.
+But there was 1 time
+there was 1 time I basically asked codecs
+to spin multiple agents to tell me
+in the 30 days, if I would have paid
+literally money for everything that I did, how much it
+would have cost it?
+I asked it. And you know what? Codec can measure
+it. In fact, once it finishes it, I can literally
+ask it, how much did it cost me? And it
+can tell me how much it costed me as well.
+And when I asked it once in 1 account,
+in that account, I spent 9500
+dollars worth of AI credits
+in that 1 account,
+which I had. But, guys, the kind of stuff that
+I do, 99 percent of you people will never do
+I I mean, my team has seen me. I literally
+have 15, 20, 30 different agents running PaliLay for me,
+and they work 24 7. I abuse the hell out
+of it because I literally have unlimited
+AI. Right? But if I didn't have unlimited AI, I
+would not use like this. I'm being very, very honest.
+Right? So I'm being very honest with you, but I
+have that unfair advantage, so I do it. But you
+don't have to do it. I think for 99.9
+percent of people,
+they would not need more than the hundred dollar per
+month account.
+If you are, like, a superpower user,
+and quite honestly, inside of my team, we take 1
+200 dollar account, and it's used by 7 to 10
+people. Correct, Fanny?
+For every function,
+we have an account. Do you wanna explain how we
+operate?
+Oh, yeah. For every function at Outscale, we have a
+specific account, and we encourage all of them to go
+ahead and use it. But, Vibhav, do you also want
+to tell or, share with them what happened recently when
+when we went ahead and use the ultra mode? Because
+there is a lot of ROI
+that we can get. Right? All the business insights actually
+come from all of this analysis that AI is able
+to do for us.
+Guys, I'll be very honest. It's actually quite wide what
+AI can do.
+Recently, when we were running a task like this, there's
+something called as ultra mode. I will not turn it
+on right now. If I crank it to the top,
+if you'll see effort, there is something called as ultra.
+Can you see that? Give me a thumbs up. I
+usually don't use it because it's very expensive to use
+it. And if I turn on ultra ultra and do
+the same task, the same task will probably go on
+for 3 hours. What ultra does is it throws all
+the power that there is out there. It can spin
+up hundreds of AI agents parallel to execute the task.
+Now what we did was
+me, funny, and a few people were in the office
+around at 12 o'clock and we were we have an
+AI product that we're building. You know, we build a
+lot of AI tools as well. We're building an AI
+product and we were trying to understand what are some
+growth things that we're missing out on. So we had
+connected our meta ads account. We had connected the product
+analytics to something called as post hog, which is for
+product analytics. It was connected. And all our databases were
+also connected.
+And I literally ran a loop
+saying go through all the data
+and tell me if there are things that we are
+not doing which should directionally give me growth
+on the ultra mode. Few hours later, it gave us
+gaps which were so basic
+that if we change those things, right, we could fundamentally
+double our revenue from that product in a single day.
+And when we saw that data, we were like, what
+the hell? This makes so much sense. But we never
+were able to think like that purely because of 1
+reason. We didn't have data scientists.
+So the ultra mode acted like a data scientist to
+be able to do everything for me.
+And that is how we use all our data soles
+are connected, guys. But we got 5 different AI employees
+to work for us parallelly.
+And guess what it did?
+It went through all our content. And look at this.
+It found me LinkedIn posts
+that I should create content on and it gave me
+ratings.
+So the 5 employees
+picked up the ideas,
+went into my LinkedIn posts,
+read them, and gave a score out of 10.
+And this was 10 5 different employees working for us.
+Pali. Guys,
+are you able to understand
+the insane superpower of this?
+Drop in a heart
+because I can't read your messages. I don't want to
+read your messages. You guys are very distracting. So I'm
+only gonna look at your reactions to understand.
+we found in a super data driven way by using
+our whole AI team what are the top 2 topics
+that I should create content on.
+But you know what?
+If I had I used to have a team
+and that team,
+funny if you remember. We used to have a daily
+call.
+You know what used to happen when there was no
+AI? We I had a team which used to write
+content for me. Right?
+And what it used to do for me was they
+used to do all this hard work, and then they
+used to say WebHub. There are 2 topics that we
+want to create content on. Let's say they talk about
+humans caught 14 percent, AI caught 89 percent, and voice
+restoration from 5 seconds of footage. These are the 2
+topics that I want to create content on. Do you
+have any personal thoughts on it? Please tell us so
+that we can add those personal thoughts into our LinkedIn
+content, and we can create that content for you.
+I don't want my LinkedIn content to to just be
+researched on the Internet and posted. I want my real
+thoughts to be part of my LinkedIn content as well.
+Because it was my team then, they could get on
+a call with me, ask me questions, and I was
+able to answer.
+How will I do it?
+Well, what if I tell you,
+I give this AI employee a superpower,
+a superpower
+to make a phone call
+on my phone
+and ask me, Vaibhav, we did all the research. These
+are the 2 topics that we are planning to write
+about. Here is what the topic is.
+Do you have any thoughts about it?
+I told you this AI employee wakes up at at
+8 o'clock in the morning. I wake up at 9
+o'clock in the morning.
+I don't mind my AI calling me and asking me
+if I have any personal thoughts when I have fresh
+freshly woken up.
+I could do that.
+would you like me
+to show you how I can give this AI employee
+the ability
+to make a phone call to my phone
+and ask me if I have any personal thoughts.
+Let us do it. Now you'll be like, how can
+it call me? Well, you remember smallest dot ai?
+I basically
+have given access to smallest
+dot a I
+to my codex.
+I have connected smallest dot a I to codex, and
+created a skill. I'll just quickly show you as well.
+Right? This is all I did before the call started
+just to save time. It's very, very simple. Okay? I
+said I want to build a micro app for internal
+codex use. So instead of giving the AI employee a
+phone, a dig a phone for it to call, I
+give it access
+to smallest AI. I give the documentation
+for it to build the app. I gave the API
+key. Don't try this key. I've disabled it already. Don't
+worry about it. And I said, this is the phone
+number of you. These are all from smallest AI. Okay?
+I gave the API key. I gave the document. I
+gave it a phone number. And I basically said, make
+calls on my behalf and do the setup.
+So what Codecs basically did is guys, we'll share these
+prompts with you. So don't worry about it. We'll share
+all the prompts and also the instructions on how to
+get your API key and phone number as well so
+you don't have to worry. Okay?
+Now what codecs did is it worked for 8 minutes,
+and it created
+a micro app so that it can use itself.
+Did you understand?
+I I told this is what smallest AI is. This
+is how you can use it. Read this document to
+understand how to read it. This is basically the API
+documentation of smallest dot a I. Okay? Instead of smallest
+AI, it has how to integrate the document. I just
+gave the link and I said, build this app. It
+built an app so that it can use it after
+10 minutes. Once that is done, I did some testing
+here. Forget about that. Once I did the testing and
+it started to work,
+I basically said, create it into a skill.
+Make this into a call where whenever I say calling
+web hub using smallest, you use my phone number of
+mine that I've given you. Basically, I converted that into
+a skill, guys.
+That's it. Now I can just tell
+on any of the chats that I'm in,
+I can say use smallest AI to call Webhub,
+and it will automatically trigger that. Now you'll see the
+magic. Because I've done the integration,
+we'll give you the document on how to do that.
+Don't worry about it. Finally, don't forget to build this
+up. It's a new 1, so I'll give you the
+document as well. Yeah. Okay? We'll give it to them
+by end of tomorrow. It's very simple, guys.
+I can simply write a prompt like this.
+Now I want you to take it to the next
+level. You see, now that we have identified the top
+10 topics, I want to focus on topic number 1
+and topic number 2 only.
+So what I want you to do is I want
+you to I want you to spin 3 different AI
+agents right now.
+AI agent number 1,
+the agent number 1 job is to give me a
+phone call.
+To give me a phone call, use the skill that
+I've already created on this account called as call web
+hub using smallest AI.
+Use that skill to make a phone call to me
+to take feedback if I have any personal opinion about
+the top 2 topics.
+Give me a phone call asking me about the about
+any personal opinion that I have about the topic number
+1 and topic number 2. As I give you that
+feedback on the phone call, you can take that feedback
+and use it when you're writing the LinkedIn post. This
+is the job of agent number 1.
+The other 2 agents
+will be assigned each of their topic.
+They take those topics. Let's say agent number 2 has
+topic number 1. Agent number 2 has topic number 2.
+They take these topics,
+and I have given you access to a folder on
+my computer, which is web hub podcast.
+I want both of these agents
+to read or watch all the podcasts that I've done
+in the past. There could be a lot of nuggets
+of information that I'm that I could have shared inside
+of these podcasts that you could potentially use when you're
+writing content
+on these topics.
+So the other 2 agents' job is to go into
+my podcast,
+watch my podcast,
+take notes from those podcasts, and bring those notes together.
+And once all the 3 agents do all the job,
+put all that information together and use
+1 more skill that we have created, which is
+write LinkedIn posts in web hub's Sisinti style.
+Use all the research about this topic.
+Take all the notes that I give on the phone
+call. Take all the notes that you've got from the
+podcast transcripts that you have watched,
+that you have brought inside of my computer
+by watching all the podcast. Put all this information together
+to write a LinkedIn post using the skill that is
+write LinkedIn post in web hosting style
+and give me the final 2 LinkedIn post
+which are ready to be posted on my LinkedIn.
+This is the job that I want you to do.
+what do you guys think of that? 3 agents. 1
+agent's
+job is to give me a phone call. Let's see
+if that happens or not. I've not tested it. I
+just set it up sometime before.
+The 2nd agent's job is to basically
+the 2nd agent's job is to basically
+go
+and basically read all the podcast that I've done in
+the past
+by going into this folder inside of code codex.
+The other 2 agents will watch all these podcasts for
+me and take notes, put everything together,
+use the skill that we are creating, which is still
+not done clearly.
+But whatever the skill is made so far, we'll use
+the skill to finally
+build the app going forward.
+That is the job that I've given. Let us see.
+Look at this. It has started the work. It is
+spinning up 3 agents. 1 sub agent is working right
+now. There are new agents that has spun.
+This agent is podcast human. You can see this. It's
+scraping through the information.
+This is the phone feedback. It's trying to use my,
+web hub's smallest skill to give me a phone call.
+I have not got a call yet.
+Okay. Let us see. And it should invoke me a
+phone call on my phone asking me the questions,
+and the other 2 agents are supposed to go inside
+of all the podcast and watch it. So let's see
+what it does.
+You can see calling web of through smallest as Jerry
+now is what it says.
+Let us see if this is happening or not.
+And, guys, that is the
+that is the job that I've given to AI.
+Right? This is what it is supposed to do.
+It is still writing a lot of code to figure
+out how to do it. It has still not
+hit a call to me. I should have tested this
+skill, before we got into the call. I was way
+too confident that this will work, but let's see if
+it is working or not working. I'm also anxious. I'm
+am also anxious. So let's see if it's working or
+not working.
+Alright, guys.
+You can see this. It says call is still in
+progress, but I didn't really get a call.
+What could oh.
+Okay. Okay.
+Guys, there is a problem. You know what the problem
+is?
+I have an AI agent on my phone which takes
+up calls, and this was a new setup that we
+had done. As a result, my AI was talking to
+my AI on my phone, and it was not even
+talking to me.
+Okay. So let us see.
+You can see this. No answer is what it says
+because it basically
+was being handled by my AI agent right now. That's
+okay. I can just say,
+can you try
+making
+the call
+again
+using
+the phone call
+skill?
+I can just say this again.
+I will try to turn off this.
+Okay. Let us see.
+You can see it has started to execute the skill
+again.
+But, you can see there are a lot of work
+that is happening, and there you go, guys. I started
+to get the call.
+It says Jerry new. I don't know if you can
+see this. I'll pick it up.
+Hello, Vevap. This is Jerry, your AI assistant.
+Is now a good time?
+Go on. How can I help?
+I'm preparing 2 LinkedIn posts and and wanted your personal
+opinion before I write them.
+The 1st topic is about Bland recreating the voice of
+a father who had suffered a stroke using just 5
+seconds of old footage.
+What do you personally think the LinkedIn post should say
+about this? Once you share your thoughts on that, I'll
+ask about the 2nd topic.
+Got it. I I think it is exceptional. Right? When
+you're able to use voice AI
+to kind of keep memories of people or
+basically bring back voice of someone who's not able to
+talk,
+It is basically doing a favor to humanity. I love
+how AI is mixing with real world people to be
+able to give an incredible experience. A father who's never
+who's never will be able to talk.
+The kids will be able to listen to the voice
+of the father forever right now thanks to AI. So
+it's incredible.
+That's my thoughts.
+Thanks for sharing that. It's clear you see it as
+a meaningful and positive use of AI,
+helping families preserve important memories and connections.
+For the 2nd topic,
+Anthropic did a controlled test and found that humans blocked
+13.6
+percent of substituted dangerous commands, but their automated safety layer
+blocked 89 percent.
+What's your personal take on this?
+And what point do you think the LinkedIn post should
+make?
+Quite frankly, I don't trust Anthropic so much.
+I think that kinda evil, so I will take everything
+with a pinch of salt.
+So I would actually recommend not to write a LinkedIn
+post on this at all. I would say focus on
+the 1st topic only. I don't have any thoughts on
+this quite frankly.
+Understood. You'd prefer to focus just on the 1st topic
+about AI recreating voices,
+and you don't recommend posting about the anthropic safety statistics.
+I'll take that feedback and prioritize the 1st post.
+I appreciate your input.
+Enjoy the rest of your day. Thank you. Save off.
+So, guys, what do you think? That was Jerry new.
+I had to save the number very quickly so that
+my AI doesn't pick up the phone because I have
+an AI agent on my phone which picks up all
+the unknown calls. But look at this, guys. You just
+heard what I spoke.
+Right? And look at this call has not reached the
+terminal state yet. I'm continuing to wait. So the AI
+is waiting for the call to get over, quite frankly,
+at this point of time. So once it picks up
+picks that up, you know what I spoke and look
+at this.
+Topic number 1, he called it exceptional, deeply positive use
+of AI. His core angle, AI can preserve someone's voice
+and memories when they can no longer speak. He sees
+this as AI serving humanity by giving families a lasting
+topic. Number 2, he does not trust anthropic's claims enough
+to build a post around it. He recommends taking the
+findings with a pinch of salt.
+His clear instruction, do not write this post. Focus on
+topic number 1. So everything that I spoke on the
+call, AI took that information
+and look at this.
+It ignored the 2nd topic completely
+and just wrote the final
+LinkedIn post
+only on 1 topic.
+I was able to give instructions to my AI agent,
+and I said, I don't want you to write the
+2nd topic. Only focus on topic number 1. It picked
+up everything
+and ended up writing
+the LinkedIn post for me. Guys,
+what do you think of this?
+We just got AI
+to give me a phone call, find stuff inside of
+my notes, pull everything out there, and write the LinkedIn
+post exactly
+How insane is this? Guys, funny, what is how is
+the chat going right now?
+This is going wild, and people are just mind blown.
+And people are wondering whether they would be able to
+do all of this, and I'm just telling them that
+it's just a matter of the learning curve. Guys, everybody
+can.
+Everybody
+can. I don't know how to code. I'm not a
+software engineer.
+You just have to be a good orchestrator,
+and you will be able to do this once you
+start playing with them.
+I know how to get AI to work because I
+have the experience and the practice. You just need that.
+That's it.
+Trust me. You've got this.
+Guys, you guys have this unfair advantage.
+Most people don't know that something like this is possible
+and you guys know.
+Stop stop doubting yourself.
+You guys got this. You guys can do it.
+Yes. Now that we have the LinkedIn post ready,
+I created,
+basically,
+a channel inside of my Slack. Okay? It's called as
+daily LinkedIn post. And I want this LinkedIn post to
+be coming inside of my Slack so that once I
+wake up when I'm in the gym, I can read
+the LinkedIn post and I can post it. So the
+final step that I want AI to do is
+I just ask you to post it on my Slack.
+So I say,
+alright. Now that we have got the post, what I
+want you to do is there is a Slack channel
+inside of my Slack called as daily LinkedIn post. I
+want you to post this LinkedIn post inside of my
+Slack channel so that I can check it later
+when I want it. So please do that as your
+final step.
+So, folks, I told you, I want AI to do
+research.
+I want AI to find topics.
+Find the top 3 topics. Go and do extensive research
+out there to rate all the top 10 topics. Identify
+the top 2 topics. Once the top 2 topics are
+identified, 3 agents pinned up. 1 gave me a phone
+call. Other 2 went into my podcast,
+pulled all the notes together from my phone call and
+podcast, wrote the LinkedIn post using the skill the LinkedIn
+post writer, and now
+has posted that inside of my Slack.
+You see how the AI employee did everything
+end to end.
+have you just seen what we got an AI employee
+to do end to end?
+It's the AI employee finally posted the LinkedIn post as
+well. Now
+what do we do? Well, you might be wondering, Webhav,
+but this is great. But you were sitting and telling
+it what to do every single step.
+Well, I was because I was literally teaching
+or this AI employee or this team of AI
+on how to do the work.
+Now that I've taught it,
+all I have to do is automate it.
+I want my AI employee to wake up every single
+day at 8 o'clock in the morning to do all
+these things end to end autonomously
+and post the link, give me a phone call at
+9 o'clock in the morning exactly,
+wake me up, say good morning to me, ask me
+ideas that I tell me about the ideas. I can
+share feedback to it, write the LinkedIn post, and send
+it to my LinkedIn. And this has to work every
+single day,
+end to end at 9 o'clock 8 o'clock in the
+morning to 9 o'clock in the morning. How do I
+automate all of this? Well, this is how. The 1st
+thing that I will ask AI is,
+hey. This is great. We have done the whole life
+cycle of finding the content ideas,
+ranking them by going into my data, finding the top
+2 ideas, taking feedback from me and my podcast, and
+finally writing the LinkedIn post using the skill of writing
+exactly like me. Can you lay out the whole process
+that you followed from the beginning till the end of
+posting it inside of my Slack in a very detailed
+manner right now for me? I want to know what
+you learned in this process.
+So, guys, what am I doing right now? I'm basically
+asking AI to tell me now that I taught this
+AI employee everything, I'm basically asking the AI employee, now
+that you've done the whole process,
+remind
+me what you did.
+So AI is going to go through the whole thing
+just in case it forgot, and it's gonna tell me
+everything that it did step by step.
+I taught everything. Now I'm taking an exam of
+AI, asking it to explain me what it understood.
+So now
+AI is literally doing that. Our agent hardness is literally
+doing that. And look at this.
+It literally created a graph here for me, which is
+basically showing me what it did, guys.
+I'm sure you can't read this. Internal AI knows employee
+Slack insights, 10 candidate ideas, historical post data,
+2 topics,
+live phone feedback, podcast research, primary source verification,
+editorial edition,
+Vibhav content DNA, final LinkedIn post, and Slack delivery and
+verification. It basically drew a flowchart that I'm not able
+to zoom into,
+but that's what it did. And here is a full
+explanation of everything that it did.
+Look at this.
+The whole full explanation
+of everything
+that it did. Now
+all I have to say is, now that you learned
+the whole process,
+do it every single day at 8 o'clock in the
+morning,
+and that's it.
+How do I do that? Well,
+it is very, very simple. All I have to come
+here is write a prompt.
+Alright, Codex. Now that you've got the whole process
+streamlined for me, I want you to remember this process
+Every single day at 8 o'clock in the morning,
+I want you to schedule a task
+where you wake up and do all of these steps
+end to end for me. By the way, remember, the
+phone call that you make, you should not make it
+before 9 AM.
+I want to sleep till 9 AM, so you can
+call me at 9 AM to take my feedback.
+If you call me twice, if I don't lift my
+phone, you can go ahead without my feedback.
+And when you call me and when I lift the
+phone, be nice and kind because that's that's the 1st
+phone call I'm taking. So say a good morning. Say
+how are you? Be a kind be a kind and
+nice AI to me. Ask me the questions that you
+want about. Take all that information.
+Write the LinkedIn post and post it on my Slack
+so that when I'm in the gym, I can review
+it and post it on my LinkedIn. Don't call me
+before 9 AM. Let me sleep till 9. Do all
+the work before that. Call me at 9 AM. Take
+my inputs. If I don't lift my phone twice, you
+can ignore me and go ahead and write the whole
+LinkedIn post.
+And you do this. You start at 8 8 o'clock
+and make sure the LinkedIn posts are shared with me
+on the Slack channel
+by the time I wake up. That is the task
+that I want you to schedule.
+That is it. I just say schedule a task. I
+explained it how I want it to work. I 1st
+taught it how to run. Now that I taught it,
+I just said, your job is to do this every
+single day at 8 o'clock in the morning. The best
+part is I don't have to pay a salary.
+Of course, I have to pay 20 dollars to chat
+g p t.
+Or if I have a free account, it should work
+as well. But you get the idea. And now all
+of a sudden, we have an AI employee doing this
+every single day.
+It's for me. You'll see this. It is scheduling an
+automation right now. And look at this guys. LinkedIn
+AI employee daily run. It is created right now. If
+I open this, you can see this. That's the daily
+AI employee open run. I can open this, and I
+can read all the things as well. I have a
+bunch of, automations that I've set up as well, and
+that is it.
+It is going to do all the work for me,
+all
+automated.
+And that is how you create
+an AI employee. The automation is now active. I'm saving
+that to a durable database,
+and we are good to go, guys. And that is
+how you build an AI employee that can work autonomously
+every single day
+for you, and you can build as many AI employees
+as possible.
+And folks, that is how you go about it, and
+you can see this. This skill is still improving.
+I'm not gonna bother it. It's been 56 minutes, guys.
+Look at this. It's been 56 minutes. It is still
+working to improve itself,
+And it will still work till we it was at
+9.44,
+but I told it should be 9.5.
+So it's working to get to 9.5.
+How insane is that? And you know what? I don't
+have to worry about it. I can let it run,
+and it's gonna run till it improves because I've already
+taught the skill. Right? It can keep using the skill.
+It can keep getting better, and I can continue to
+use it.
+Folks,
+from a scale of 1 to 10, how is it
+going for all of you people?
+From a scale of 1 to 10, how is it
+Look.
+This is how you operate as an AI generalist. This
+is what I mean by operating
+as an AI generalist. I can literally build multiple AI
+employees. I have AI employees taking care of my ads.
+I have AI employees taking care of my business. I
+have AI employees tracking my social media. I have AI
+employees tracking my financial stocks. I have AI employees taking
+tracking care of my health. I have AI employees taking
+care of my content. In fact,
+I'm assuming you saw a glimpse of it already. You
+can see all my AI employees right here. I have
+1 which is a financial adviser. I have 1 which
+is a health adviser. I have a business intelligence adviser.
+I have a content to us which takes care of
+my all my social media content. And right now we
+created a mini employee, which is LinkedIn writer. And this
+is just 1 account.
+This is not even my work account. Funny will have
+his own AI employees and everything.
+Health is basically how I'm feeling. In fact, how many
+of you guys want to see how I use AI
+every single day?
+Does any do I have my own PA? No. My
+own I don't have a PA. I have a AI
+executive assistant that does all the work for me.
+Everything is an AI, guys.
+How many of you guys want to see how I
+use AI every single day?
+Would you guys want to see a glimpse of how
+I use AI every single day?
+Funny. What do you think? If I do this,
+it will get extended by good 1 hour.
+Yes. Is that okay? Is that okay? Yeah.
+I don't think you will ever get this opportunity once
+again if Then you if if you guys are open
+to making your lunchtime a working lunch, then probably
+yes.
+Alright, guys. Let's do it. I'm loving the energy. I
+didn't anticipate you guys will get it, quite frankly, because
+this is too advanced.
+Right? But you guys all got it. And I'm so
+so glad.
+So what we're gonna do is okay. You know what?
+Let's calm down. I want you guys to take some
+time to reflect back. Fani, I'm turning off the chat.
+Okay. I want all of you guys to take some
+time to breathe in and reflect back. Fani, can we
+give them a 5 minute break?
+Let's do that. Yes. Guys, take a 5 minute break.
+Calm down.
+Keep your bring your rush down. I know all of
+you guys are excited.
+Once we come back after the 5 minute break,
+let me show you how I use AI
+every single day. The kind of AI tools I use,
+the kind of workflows that I use, the kind of
+automations that I've set up so that it will give
+you a glimpse
+of how I operate as an AI generalist every single
+day.
+And also, you know what? We'll make a promise that
+we'll you know what? I'll tell you once I come
+back. Funny. I have an idea.
+The road
+map. I'll tell you what it is. Let's give them
+the road map. I'll get back to it, guys. We
+I'll tell you once we come back from the break.
+Take the 5 minute break.
+Come back.
+I will show you the power of AI so that
+you get a glimpse of what future looks like. Funny,
+let's play some music,
+and we will be back in 5, guys.
+Shake it up.
+Sit up tall.
+Deep breath in. You got this.
+Screen's been burning.
+Mine's on fire.
+So much buzzin' on the wire.
+Pause the slides
+below the drive.
+Feel that focus
+come alive.
+Roll your shoulder.
+Shake the dial out of your hands.
+You're the ones
+who change the plans.
+Every question,
+every test
+turns a rough sketch to its best. Oh, look around.
+I'm not alone.
+Hundred futures
+in this room.
+Take a sip.
+Reset your face.
+We're just getting to the great part of the red.
+Quick
+Quick brains. Quick
+brains. We recharge, then we go again.
+No. Breathe in. Breathe in. Breathe out.
+This is what it looks like figuring it out.
+Shake it out.
+Screen's been burning, mine's on fire, so much buzzing on
+the wire, pause the slides, reload the drive, feel that
+focus come alive. Roll your shoulders, close your eyes, let
+that pressure vaporize,
+every inside, every node, building something brave and bold.
+Alright. Is everyone back? Let me quickly turn the chat
+on and check if everybody is back. Drop it back
+on the chat if you're all back.
+And if you are listening to me on earphones or
+headphones at this point of time, it's time for you
+to come back. That
+was an AI generated song that I played, Mahek.
+You won't be able to find that song on,
+you won't be able to find that song anywhere on
+the Internet because I had created that song specifically for
+this particular session.
+Wonderful. Now before we get into the next section, before
+we get into the section where Webhub will
+show us exactly how he uses AI, and, yes, that
+is going to be covering a lot of private models,
+etcetera, that he uses.
+I just wanted to go ahead and answer a couple
+of questions that came in on the chat as well.
+So what we did so far ever since we got
+started was we used codex
+and agentic harness to go ahead and build an employee.
+And you could do something similar inside of Claude Cowork
+as well because Claude Cowork is also an agentic harness.
+But if you compare the cost of Claude Cowork versus
+Codex,
+codex is way way lesser than co work. Right? So
+that is the reason why we shifted,
+all our all of our basis to codex. Now for
+this automation to essentially run, a lot of you people
+have been asking, should my computer, should my laptop be
+turned on all the time? Yes. For this kind of
+an automation to run, your system has to be turned
+on. And when you have so many such automations in
+place, you might as well leave that system turned on
+all the time so that all of these automations can
+run. But post your lunch break, in the next session,
+we are also going to be teaching you how you
+could build automations
+that'll run on the cloud without you having to keep
+your computers
+turned on.
+Right? How many of you would want to learn that
+as well? We are going to be getting to that
+after the lunch break.
+Christian, make it a working lunch break so that you
+don't miss out on anything.
+Alright, guys. I hope you guys got the break that
+you wanted. My brain was hurting, so I needed a
+break. So I tried to, like, calm myself down, close
+my eyes, and, like, just chill out for a couple
+of minutes because
+what I just showed you was also not basic and
+simple. Alright. With that being said, we go to the
+next step right now. Right? What I promised you is
+I'm gonna show you how I use AI every single
+day. Now there is 1 thing that we didn't talk
+about. You know what that is? After the boot camp
+is over, all of you guys are getting access.
+You know what? To what? You guys are getting access
+to an
+incredible
+road map. You see, I want and we want all
+of you guys to continue to compound your learnings. And
+we realize the only way you guys can compound your
+learnings is after this bootcamp is over, you continue to
+explore.
+And to for you to continue to explore and go
+deeper into the trenches of AI and be able to
+do what I'm able to do and a lot more,
+you need that road map. And we're gonna give that
+road map to you
+at
+0 dollars. You're gonna get all that road map for
+free so that you can use that road map and
+continue your learning over the course of next,
+few months to go deeper into AI and win the
+AI world. But with that being said, something that is
+very, very important
+you guys need to know what is the goal gonna
+look like. You see, when we give you access to
+a road map like that, a lot of people would
+be excited for a day or 2. They'll go through
+that road map and they'll be like, okay. This is
+a lot lot of work. I probably don't need it.
+It's what you will convince yourself and give up.
+So what we're gonna do today
+is slightly different.
+I'm gonna show you a glimpse
+of what you can achieve if you finish that roadmap
+when you see how I use AI, you get a
+glimpse of how an AI generalist operates.
+As a result, you get excited about it, use the
+roadmap, invest your next 12, 18 months into going deep
+into AI, and go win in the world of AI.
+Sounds like a deal? Guys, for the next 1 hour,
+as I show you how I use AI,
+how I do things with AI, I will not be
+able to teach you everything. I will just show you
+how I use AI. The roadmap will capture everything.
+And you after the 2 days is over, you can
+go ahead,
+use the roadmap, and continue to learn. Because if I
+have to teach you everything that I will show you
+right now,
+we probably will have to spend 500 hours together, which
+we obviously don't have.
+Is that clear? Clear in the chat if that is
+clear.
+Awesome. Awesome. Awesome. Alright. With that being said, folks, as
+I show you this, I'm gonna run you through on
+how to become an AI generalist as well.
+Right? So without further ado, let us get started. Sit
+back, relax,
+and enjoy
+and learn something
+that will basically
+give you a glimpse of the future.
+Right? Funny, are we good to go? Should we get
+started? Everybody's back from break? Get started. Yes. Alright, guys.
+The 1st thing an AI generalist is supposed to operate
+to have the ability to talk to the AI models
+in the right way. Today yesterday, you probably learned prompt
+engineering. Today, you got a glimpse of loop engineering. But
+there's so many more prompting techniques. There are also things
+like graph engineering that you have to explore. But with
+that being said, every AI generalist
+uses the right AI model for the right task. For
+that, you can bunch you can open up a bunch
+of AI models inside of OpenRouter. There are literally 400
+different AI models that you can use inside of this
+and you can connect it to a tool like Multi
+and get the most out of it. So when I
+use stuff, I try to use the best AI model
+for the right thing. But there is 1 other thing
+that I do, guys. And you know what that is?
+I run AI models on my computer.
+I'm not kidding. I literally run AI models on my
+computer
+to do the task that I want to. How do
+I do that? I use something called as Ollama.
+Ollama is this incredible technology
+which allows you to install a AI model on your
+computer. And the advantage of that is that if you
+have an AI model running on your computer,
+it can run for free
+forever,
+and it doesn't doesn't even need access to Internet. And
+on top of that, it's completely private.
+So what you talk to in AI is only between
+you and your computer.
+Nobody else in the world can see it.
+That is the power of running an AI model on
+your computer. All you have to do is install Ollama.
+And once you have installed Ollama, you can just go
+to terminal,
+type in Ollama.
+That's it. And you know what? It will start running.
+I can just say chat, launch anywhere,
+and I can ask any question that I want. What
+came 1st?
+Chicken or egg?
+Any question like that, which is very, very private to
+you. You can ask any question and an AI model,
+which is running on your computer. You see this answer
+that has just come? It is coming from an AI
+that is literally
+running on your computer.
+That, my friends, is the power
+of running an AI model, and it's completely private. Now
+you'll be like, this is so boring.
+You know,
+this who is gonna use terminal and stuff like that
+to run an AI model? Well,
+you can use things like
+AtomicChat.
+AtomicChat
+is an open source app
+that you can use to run AI models
+on your computer.
+And the advantage of atomic chat is that you can
+run an AI mod. You can use a beautiful UI
+like this. You can see this. It's squen 3540000000
+3540000000
+parameter model. And I can ask a question.
+And the answer that you will see that will come
+on this AI is coming from an AI model that
+literally running on my computer right now. Looks like it
+needs an update.
+I've not done an update so far. It and here
+comes the answer, guys. And you see this answer that
+is coming up? It's coming from an AI that is
+literally running on my computer. Why am I showing you
+this? Because for you to be a rockstar AI generalist,
+you don't only need to know how to use AI
+models in the right way. You also need to learn
+how to run AI models on your computer. And you
+know what? Someone was also asking me, right, about the
+cost.
+I run a lot of these things
+on my computer, so I never have to pay a
+single dollar to anyone.
+Lot of agents use AI models that are running on
+my computer. That is why you realize my computer was
+going slow and we thought Zoom. I had to restart
+it to stop all the AI models that were running
+because I don't know which task was using which model.
+So I had to restart, stop all the instances so
+that no AI model was running on my computer. As
+a result, I'm assuming my screen is slightly better right
+now.
+Funny?
+Are we clear so far? Yes. Awesome.
+Looks like I just saw your face. You're very serious.
+So you're probably replying to people. Yeah. Yeah. I was
+just replying back to messages.
+Okay. So guys, that is basic levels. Right? Having the
+ability to play with multiple AI models and stuff like
+that. And of course, there is 1 more thing that
+a lot of people don't realize.
+You know, when you're using
+something like, these AI models. Right? Other very quick thing
+that I wanted to show you is there's a tool
+called as Bolt AI. Okay?
+On Bolt AI, you can literally connect OpenRouter.
+Okay? And once you connect OpenRouter,
+inside of Bolt AI,
+what you can see is every single AI model that
+there is out there, it also has something called as
+LLM parameters.
+You know what these LLM parameters are? These are advanced
+settings
+of an AI model like temperature,
+max tokens, top p value, top k value, frequency penalty,
+presence penalty. What are these? As you change the knobs
+of these parameters,
+the kind of output that you get from an AI
+model will fundamentally change.
+Every AI model has advanced settings
+and these advanced settings are not even visible
+to any of you people inside of chat, g p
+t, g, g, g, g, g, g, g, g, g,
+g, g, g, g, g, g, g, g, g, g,
+g, g, g, g, g, g
+to be able to get access to these parameters. And
+as you change these parameters,
+you basically change the outputs that you get. Now imagine
+the difference. People who are using AI and they think
+it is JPG, to someone like you who knows
+that there are 400 plus AI models, who knows that
+there are parameters that you can change to get outputs,
+who also knows that you can run atomic chats and
+olamas of the world to run an AI model locally
+This is how I operate on AI guys. And of
+course, on top of this, I do prompt engineering, I
+do graph engineering, I do loop engineering to get the
+most out of AI. But this is just level 1.
+You know what level 2 is? Level 2 is me
+taking it to the next level. Level 2 is where
+I automate stuff. Now how the hell do I automate
+stuff?
+Well, you saw a glimpse of it. And you know
+what? I've literally connected
+everything
+that I want to to my accounts.
+For example, let's say I want to order food. I
+would open Claude
+like this, and I would be like,
+hey. You know what? I'm super hungry right now. I
+have a session going on, and I'm teaching a bunch
+of people on AI. And I feel like eating a
+pizza. So I want the pizza to be ready by
+the time the session is over. So can you look
+up, my Zomato account,
+using Zomato MCP?
+Find me,
+go and research on the Internet to find the best
+pizza place near my home,
+find that place inside of Zomato,
+and give me 3 options of the pizzas that I
+can order, which can deliver to my home in the
+next 30 minutes.
+That is the job that I want you to do.
+Now, folks, you might be wondering what the hell is
+Zomato. Zomato is like Uber Eats. Zomato is like DoorDash.
+I have connected my food delivery partner
+to my cloud,
+to my
+everything out there. And when I do this okay. Just
+give me a 2nd. It's basically asking me to
+quickly
+log in. I'm gonna do that in just a couple
+of seconds.
+Like I told you, this is my agent's computer. This
+is not my computer,
+but, that's okay.
+Let me share back my screen.
+So what I've done is I've integrated
+my food delivery partner
+my cloud account. As a result, it has the understanding
+of where I stay,
+where I do, and can do a research and find
+me the best food places that I want to and
+literally order
+food for me by doing research on the Internet. Look
+at this. It found the addresses that I stay in,
+did research on the Internet,
+found the best pizza places,
+pulled out all the details,
+logged in the best pizza place that I can order,
+and right now giving me 3 options
+that I can order right now. I can say I
+want the hell boy pizza.
+This is the 1 that I want. I just say
+hell boy pizza. And you know what? It'll ask me,
+how do I pay for it? If I just say
+use my card, use UPI, use cash on bank, cash
+on delivery, whatever that is. Look at me. Look at
+this. It's asking me what is the size. Let's say
+I'm very hungry. If I select the payment method, let's
+say I wanna pay cash on delivery.
+It will just order the pizza to my home. I
+don't want to eat pizza right now. I just was
+showing you an example but you get the idea.
+Simple things like this of ordering food is something that
+could be automated
+all by AI to something a lot more
+complicated that I hate doing. For example, I use this
+tool called as Goose. Okay. I'll tell you what Goose
+is. Goose this is Goose guys, by the way. Goose
+is a open source tool.
+Okay. And Goose is incredibly powerful. Goose is created by
+Jack Dorsey.
+Right? And Goose is incredibly powerful.
+Goose has access to my whole desktop. You can see
+this. And it is connected to open router. So it
+has the power of AI. And you know what? If
+you look at my desktop, it's an absolute mess. In
+fact, my downloads also is an absolute mess.
+Everything is a mess. Look at the mess that my
+desktop is right now. I can literally ask goose to
+solve this problem for me. What do I do? Well,
+I use AI for everything like I said literally. I
+hey, you know what? My desktop is a complete mess.
+I've given you access to my desktop. Can you go
+through all the files on my desktop and organize them
+neatly into folders
+so that you are decluttering my whole desktop for me
+so that it is cleaned up completely
+and put it in nice little folders. And also, I
+want to free up some space on my computer. So
+could you just tell me what are the files that
+I should consider deleting?
+Create a folder saying to be deleted and add all
+the files that you think I should delete inside of
+this to be deleted folder. This is what I want
+you to do end to end.
+That's it, guys. I give a task like this.
+This goose basically has asset access to my desktop and
+has access to a powerful AI model. You can see
+this. It is loading up the conversation right now. And
+you know what?
+This can literally
+use
+every single thing on my computer,
+and it can literally
+organize
+my desktop
+all by itself end to end because it has the
+ability of something
+called as shell programming.
+It does something called a shell programming, guys, which is
+using the terminal and shell terminal of my computer to
+be able to do the task for me. And that
+is what it is loading. You can see this in
+the bottom. It is basically saying loading conversation and it
+takes a while, loads up the conversation
+and executes
+the whole task for me. Now as it is doing
+it, let's keep it on the side like this so
+that you guys can see it probably
+as it does this job for us. Okay.
+Here it is. I'm sure you guys can see it.
+Okay. Nicely. Let it do its work. It's gonna take
+a couple of minutes to get started because it's a
+very, very complex process. Meanwhile,
+I wanted to show you 1 more thing.
+What if I tell you I use
+literally an AI to consume content as well?
+I literally use an AI to consume content as well.
+You can see this. The goose has started to do
+the work.
+I can just show you this folder so that you
+can see if it's doing cleaning up. You can see
+that real time right here. And I'll show you what
+it has done also after this. Okay? But you let's
+have the screen here. But what if I tell you
+let's say
+I want to watch a bunch of reels,
+and I don't want to spend time
+watching the reels. I want my AI agent to watch
+reels on my behalf. For example, guys, this is Adam
+Mosseri.
+He's the CEO of Instagram,
+and he usually creates content on his Instagram
+talking about the top tips and tricks
+of how to create great Instagram content. And you know
+what? I am too lazy to sit and watch all
+his content. You know what I'm gonna do? I'm gonna
+open my Claude.
+Right? I'm gonna open a new chat.
+I have basically given Claude
+access to something very powerful called as Apify.
+Apify has this superpower
+to consume social media on my behalf.
+So what I can do is I can copy the
+URL
+of Adam Mosseri here,
+and you can see this,
+goose is running on parallel. I can give the URL
+of Adam Mosseri here, and I can say,
+to use,
+Apify MCP
+to go through the, Instagram URL that I've just shared
+with you. Go to the recent 20 Instagram reels offers.
+Download the transcripts of each 1 of the Instagram reels.
+Understand all the tips and tricks that he has given
+in the latest Instagram Reels of Adam Mosseri,
+and give me a full write up of the top
+things that I should adopt in inside of my Instagram
+content by watching these Reels on my behalf and giving
+me notes.
+Guys, I just gave the URL. I just said use
+Apify MCP,
+which is a Instagram scraping tool,
+and I'm basically using AI to watch Instagram reels on
+my behalf to do the task.
+And parallelly,
+what you can see here look at the desktop, guys.
+Drop in a heart if you can see the desktop
+here. It's completely cleaned up
+because our goose
+worked on it, did all the hard work, wrote a
+bunch of shell programming to clean up our whole desktop
+parallelly.
+While on the other side, I'm getting
+my Claude to watch Instagram reels on my behalf and
+give me all the value. And you can see this
+has created a to be deleted folder as well and
+has put everything that I should consider deleting as well
+right inside of it.
+Now this is
+very
+as we get started. Right? What if I tell you
+why this is happening?
+How many of you guys invest in stocks, guys? How
+many of you guys invest in stocks?
+And how many of you believe
+that
+you don't have the capital to bring in a top
+financial adviser to tell you what stocks to invest in
+and what stocks to buy, what stocks to sell.
+Most of us don't.
+I got my AI to do all the work for
+You know what I've done? I've connected my stock broker
+to my accounts of codex and Claude and everything. Right?
+Because Claude is doing this, I'll show it on codex.
+And you can see this. There's something called as financial
+adviser. I can open a new chat inside of financial
+adviser.
+It basically has access to all my stock broker accounts
+for the investments that I make
+in India and also in the international stocks and has
+access to all that information. I can simply ask a
+question
+and can pull everything for me. For example, I can
+just go and ask a simple question like this.
+Could you please go through all the investments that I
+have made using the stock broking accounts that I have
+And tell me give me, like, a very quick overall
+picture
+of how my portfolio is performing.
+What are the stocks that are doing well? What are
+the stocks that are losing me money? Give me a
+very quick rundown of how my portfolio is performing.
+Also, 1 quick thing. I'm on a session right now,
+and I'm sharing the screen. So I don't want you
+to show
+the actual dollar value of investments or anything like that.
+So anything which is private, don't show it. But you're
+okay to show
+how my growth is doing, what are the stocks that
+I've invested and stuff like that. But don't show my
+total portfolio value or anything like that because your screen
+is being shared. But do this analysis
+and give me real numbers.
+Obviously, guys, if you guys are acting smart, that's not
+gonna happen today. I'm also not someone who you should
+take stock advisement from advising from. But look at this.
+You see what I've done? I don't know what kind
+of, stock brokers do you use? You guys might be
+Robinhood. You guys might be using Vested. You guys could
+be using any of the stock brokers that I use.
+I don't know. I internally use IND money and XeroDAR.
+These are the stock brokers that are popular in India,
+and those are the ones that I use. And I've
+connected both of the stock brokers
+to my codex and also to my Claude, by the
+way. So I can I have built a project called
+as financial adviser? You can see this financial adviser right
+here, which has access to my whole portfolio. I can
+simply ask a question like this. It will go through
+all the data, look at all my investments,
+and can give me an answer of how my stocks
+are performing.
+Isn't that insane?
+Now as it is doing this
+as it is doing this, let me show you what
+happened here.
+Our Claude account actually went through this Instagram profile of
+Adam Mosseri
+and go went through all the 20 reels,
+found the transcript of the Instagram reels of that person,
+found all the data,
+and has given me the top 10 formats to learn
+from. So I literally got my Claude to watch 20
+Instagram reels,
+learn from it, and give me the learnings of those
+Instagram reels from the Instagram CEO
+without actually watching it.
+Drop in a heart if you think that is cool.
+For all the people who waste immense amount of time
+watching YouTube and Instagram
+and wasting your time, I get my AI to waste
+time for me so that I don't have to waste
+And guys, look at this.
+It went through all my stocks, and here's the portfolio.
+My current cumulative return is at 70 percent.
+India stock, international stock. My biggest return is obviously Nvidia
+at 1200 percent. Meta, Alphabet, Netflix, blah blah blah. You
+can see all the percentages.
+These are the stocks that I'm losing money on. You
+can see this. I have both India and international stocks,
+and here is the full rundown.
+you know what? To be very frank.
+By the way, what do you guys think of this?
+What do you guys think of this? I basically got
+an AI to analyze all my stocks and tell me
+what is working, what is not working. But you know
+what is the real game here? The real game here
+is not just to get data of my stocks. The
+real game is to get me advice.
+Do you want to know what I do?
+I'll tell you what the financial adviser does, guys. Let
+me tell you and then I'll show you also. Okay?
+My financial adviser,
+before the market opens in India and in the US
+markets,
+it wakes up,
+goes through my whole of the holdings,
+does an extensive research on the Internet about the stocks
+and the markets that I've invested in,
+reads all the credible sources on the Internet, watches all
+the credible YouTube channels,
+pulls in all the content,
+and builds me
+a financial advising report
+for me and sends it on my Slack and also
+emails that report to my chartered accountant. Because I don't
+manage my money, my CA manages my money. So it
+builds me a report, sends it to me, sends it
+to my CA saying, hey, I've done all the news.
+I've read all the news. This is how the market
+is behaving. I will consider I will recommend you making
+these changes. It doesn't make changes.
+It recommends changes. So a human who is my chartered
+accountant, who also manages my money, goes through the document
+and decides
+if he should buy any stock or sell any stock.
+But I've made his life very, very easy
+by automating the whole thing. Do you guys want to
+see how this report looks like?
+Fanny has never seen this either.
+I've never shown this before, actually.
+Guys.
+Okay. I'm gonna show you 1 of the reports. Okay?
+This is what it does. Every single day, it wakes
+up, runs forever,
+finds me all the data,
+and opens up a report
+This is a report that it creates, guys. Today, obviously,
+it's a weekend, so markets are closed. The next moves
+are not. It builds a report like this, which talks
+about how is my India stock, how is my international
+stock, and what are the portfolio segments, what are the
+top articles on the Internet talking about at this point
+of time for the investments that I've made. And basis
+of that, it recommends me positions.
+Tesla, I should
+reduce. Meta, I should reduce or improve. Alphabet, I should
+reduce or improve. It gives me all these improvements and
+also tells me what to hold, what to sell, what
+changes the calls, and the full rundown.
+And this report, by the way, is created
+every single day twice before the market opens and before
+the market close. And look at this. This is crazy.
+Okay. The simple tab is for me because it is
+written in a simple language so that even I can
+understand. But you know what? There's a adviser tab. This
+is for my CA.
+If you switch this, it talks in a technical language.
+I don't know if you saw how the text changed.
+Look at this. Funny, can you see the change?
+Yes. Because this is for my CA, which talks in
+the technical language. Look at the changes. Right? It talks
+in the technical language for my CA to understand what's
+happening,
+and he gets this report, and he takes the call
+he should. But you know what? Very recently,
+I've even automated this.
+I was like, this is too boring. So you know
+what? I built a personal app
+and that personal app, let me just hide the values.
+I don't want to show the values to you,
+is this, guys.
+This is the private intelligence
+deck that I've created using codex.
+Okay? This is the private intelligence deck. This is an
+app that I've created for myself and my CA only.
+It's all the data and an AI agent running on
+top of this. You can see this. I have hidden
+the values. If I tap on show values, you'll end
+up seeing the values. That's why I blurred everything. All
+stocks, India stocks, US stocks, all the stocks are right
+here. But the stock market is not just a thing.
+Right? I also have the adviser here, which is an
+AI agent running on top of my data.
+I have a research agent right inside of it. And
+like I told you, there's a daily brief. Right? The
+daily brief is right here.
+And again, right, we don't look at emails anymore. We
+just look at this app, which does all the work
+for me every single day and does everything. And if
+I have any doubts, I can simply tap on ask
+portfolio, create a new question, and I can ask a
+doubt.
+Should I
+consider
+selling
+any stocks?
+And you know what? It will go through my portfolio.
+It is powered by an AI agent called as Hermes
+and gives me the answer based on the portfolio, and
+it's always learning. It's researching
+its job. It's an AI employee that is sitting on
+top of the data
+of my portfolio, which is getting refreshed
+every 60 minutes. Like, you can see this.
+So there's an AI agent looking at my data
+24 7 every 60 minutes
+telling me the changes. And every time something big happens,
+it tells me by giving me a phone call and
+giving a call to my CA saying something big is
+happening. You should consider selling or buying the stock right
+away so that you can reduce losses or improve your
+profits.
+So I literally have an AI employee working for me
+24 7, which is my stock adviser. And the
+app that you just saw, right, inside of my codex,
+which was a financial adviser,
+does that for me.
+That is the power of the financial adviser.
+Guys, this is the power of connections.
+This is the power of building apps. This is the
+power of using a harness to be able to get
+the most out of it. And someone was like, what
+is this HealthOS, Webhub? Do you guys want to see
+the power of HealthOS?
+Do you guys want to see the power of HealthOS
+which is taking care of my health?
+You know how it's getting data?
+You see this ring that I'm wearing?
+This, my friends, is a smart ring. This is not
+a regular ring. I don't know if you can see
+This is a smart ring. You can see the sensors
+inside of it. What the smart ring does, it tracks
+my steps, it tracks my sleep, it tracks how I
+feel and everything around it, and it is connected to
+my health OS. You know what? I can simply ask
+a question.
+I'm feeling
+a little
+headache. I've been doing a session for a couple of
+hours right now, but I'm feeling a little headache. This
+is not the usual case for me because I do
+these sessions very often, but it doesn't give me a
+headache. What could be the reason? Could you look at
+my health metrics and tell me if some of my
+metrics are off because of which I'm getting a headache?
+I can ask a question like this, guys. I can
+simply ask a question like this because all my health
+data is with codex. I have an AI agent running
+on top of it. What it's gonna do is it's
+go it's gonna go into the API of this ring,
+which is called as Ultrahuman. It's like similar to aura.
+Right? Or a Fitbit or I don't know. What is
+it called? Whoop. You can connect any of the data
+sources like this. It has access to all that information.
+It goes into the data, understands what I'm feeling, and
+tells me probably what could be the reason. Right? So
+it's going through all the data right now and will
+probably give me an answer. But like I told you,
+the way I use these apps are very different. I
+don't use them by asking questions here. Everything
+has been built into apps. Everything is built into apps.
+Let me show you. I also have
+something called
+as HealthOS, which is also
+a app that I've created. And this is HealthOS, guys.
+And this is not an app that you can download
+by the way. This is an app
+that is a personal app. It is created just for
+me,
+which has pulling all the data
+from everything. And look at this.
+My night RHR,
+which needs attention, was 59. I've only taken 7800
+steps. My morning goginess levels was 1 45.
+How was my sleep? I had a very bad sleep
+score yesterday.
+I was anxious about Outskill session because I was doing
+a lot of changes to the session. My sleep got
+screwed up and you can see my sleep score. My
+recovery is pretty bad. As a result, I'm not surprised.
+My data I mean, I'm feeling a little headache at
+this point of time. In spite of me trying to
+sleep for 8 hours, I still was able to, I
+was still not able to get a good sleep. And
+on top of that, I can ask questions. You can
+see ask vital,
+and I should ask why might I feel low today?
+And it's gonna pull all the data again from this.
+I don't have to use codex and look at this.
+Less restoration sleep might be associated
+could be the reason
+for this right now. And you see this, it gave
+you the full answer. And also inside of codex, look
+at this. I was able to pull. My good quality
+sleep was 5 hours 51 minutes. My recovery was 49.
+The temperature was very bad. As a result, there's a
+good chance I'm feeling this. So it's literally recommending me
+what I should do. Pause for 10 to 15 minutes,
+drink water,
+stretch your neck and shoulders.
+It's literally telling me, avoid taking extra caffeine beyond normal
+patterns or it might cause a health, cause a problem.
+I literally have a coach, health coach, who is available
+to me in form of a dashboard,
+in form of codex to help me out with everything
+that there is.
+I can't see the chats funny, but, what are people
+saying?
+They are just mind blown. I'm just like, yeah. They
+are mind blown at this point of time.
+So, guys, I mean, frankly, this is nothing.
+Can I show you 1 good thing? You guys are
+gonna laugh if I show you this.
+Can I show you 1 more thing?
+Guys, what I'm showing you is how I connect everything
+in my life
+and connect it to AI so that AI will act
+like a team for me to solve every problem. You
+saw my financial adviser. You saw my health adviser. There's
+also business intelligence that I obviously can't show you because
+I can't show you any real data. Right? And everything
+around it. Right?
+But I have 1 more problem. You know what that
+problem is? When we were doing this session,
+I literally ran out of water. You can see this
+water is over.
+So I wanted 1 more bottle of water,
+and I got 1 more bottle of water without moving.
+How did I do that? Do I have a robot?
+Not really.
+But I have a full time butler at home.
+I'm not kidding. That's why I said it's funny. I
+have a full time butler at home, but I'm on
+a session right now. I can't pick up the phone
+and tell him, hey. Can you get me some water?
+Or I can't even message him because I'm in the
+session.
+And there are multiple situations like this for me. I
+actually wanted 2 things. I wanted a Diet Coke
+and I wanted a bottle of water.
+You know what I what I've done for situations like
+when I'm on important calls and whatnot?
+I have created a butler app.
+It's called as call Sandeep. Sandeep is the name of
+my butler, by the way. He's a full time butler.
+He stays with us, takes care of us, family. He
+is a charm. Okay. He's an angel for us. I
+built an app
+which is called as call Sandeep. If I want water,
+I tap on 1 button, which I did by the
+way, and that's how the water bottle and the Diet
+Coke came.
+Protein shake, water, Diet Coke, and food are the most
+common things that I ask for. He doesn't speak English.
+He speaks Hindi. So the moment I tap on this
+button, it uses smallest AI on the back end, gives
+him a phone call automatically and says, BebHav is looking
+for water. Can you please get him water in Hindi?
+And there's a door right here that you can't see.
+There's a door here. He opened the door, put up
+the water bottle, put the Diet Coke, went back and,
+continued his work. This is a personal lab that I've
+created
+literally
+to solve my problem and to talk to my butler
+when I am busy and I'm taking calls or I'm
+taking I'm in sessions
+so that it solves problems for me.
+I'm I I hope I hope I I I mean,
+I'm sure very soon it's gonna be a robot, but
+before a robot comes, we have Sandeep, who is incredible.
+Right? But you get the idea.
+But you get the idea. Guys, this is the power
+of something called as MCPs.
+I wanted to tell you 1 more thing.
+When you want to win in the AI 1st world,
+It's not just about being extremely good with
+text. It's not just about extremely good with all of
+It it's also about being extremely good with audio,
+video,
+images and everything
+around it. Guys, this is my Instagram account.
+I have 2100000
+followers on my Instagram.
+Every single video
+that you see here
+is crafted
+by AI. Let me play 1.
+The audio is not,
+turned on by both.
+1, Gemini launched robotics 2. It's a new AI model
+that works on any robot. It allows them to tie
+knots, handles delicate objects, and can even make stool robots
+work. Guys, what if I tell you the person that
+you see right here is not me?
+That is my AI clone.
+That's not me. I never shot that video. I don't
+even have a jacket like that.
+It is basically
+my AI clone. The audio that you're hearing is not
+of mine. It's a AI model that I've trained to
+sound exactly like me. Not just this video, by the
+way.
+Every single video that you will see on my Instagram
+is completely
+generated
+end to end
+using AI. Even this 1 that you see here is
+an AI clone of mine. It's not me. It just
+is wearing a different t shirt at this point of
+time, guys. Okay? I'll play 1 more.
+Every single video that you'll see here
+is all my AI clones. This is not me either.
+Give me a 2nd. I don't know. For whatever reason,
+it refreshed.
+Oh, my bad. I clicked on a wrong button.
+Look at that. This person is not me either, by
+the way. It is my AI clone as well. So
+every single video that you see on my Instagram right
+now
+AI generated.
+And here's the crazy part. I have 2100000
+followers and I'll tell you what is even crazier. For
+example, if I play this video, you'll see this. This
+video is a paid partnership.
+So a brand called Hixfield
+has paid me tens of thousands of dollars to create
+a video for them. And that video was not shot
+by me. That video was shot by my AI agent.
+Not just that if you think that is a video,
+look at this 1. This is a paid partnership by
+a company called as Lovett.
+And here is a AI clone of mine creating a
+video for them.
+If I scroll through and you'll watch every single video,
+there's 1 more. This is a company this is a
+paid partnership again for a company called as Open Art.
+This video is completely AI generated as well, created by
+my AI clone. In fact, I can scroll through. You
+will see videos that I've created for companies like Uber,
+Google.
+You can name it. There are videos like that. Every
+single video
+using AI end to end. In the last 6 months,
+we have generated close to 500000 dollars
+in brand revenue. That is brands
+paying us money to create content about them
+and all of that content
+AI generated. And if you think this is just about
+Instagram,
+here's my YouTube, guys.
+Every single video on my YouTube, which is getting hundreds
+of thousands of views like you can see,
+using AI.
+Let me play 1 of them.
+This is not cheap. Most people spend 2 to 300
+dollars a month on it, and that is nothing. I
+use AI for everything, so I spend way more. Me
+alone, it is around 1 to 2000 dollars a month.
+That is over a lakh rupees. My company Every single
+video that you see here
+Imagine waking up 1 day and earning over 13000000
+dollars a year. Sounds impossible. Right? But 1 new AI
+report says that by 20 40, something like that could
+actually happen. And that's not even the craziest prediction. It
+also says So folks, that is what I was trying
+to say.
+What do you guys think of that by the way?
+For people who didn't know that,
+what do you guys think of that?
+All my content on Instagram, on my YouTube, everywhere is
+completely done by my AI clones.
+The research content is done by AI. The audio is
+done by AI. The video is an AI. I barely
+shot any videos.
+And you know what? This makes me this year, it
+should directionally make me close to 800000 dollars in brand
+revenue. We are rooting for hitting 1000000 dollars, but let's
+fingers crossed. Let's see if that happens. But, yeah, all
+completely AI generated.
+That is the power of AI, guys, and that is
+what I mean by diffusion.
+You will be able to build stuff like this when
+you learn stuff like that. And, of course, right, the
+other 2 levels that I spoke about, you saw a
+bunch of AI apps that I've built. You saw my
+health tracker. You saw my, you know, financial analyst. In
+fact, I'll show you a few more things.
+Right? I'll show you a few more apps that we
+have built all by
+you know what? I'll show you something that you that
+I believe will blow your mind.
+Guys, we wanted to get a CRM for our company.
+Okay? We went to HubSpot.
+HubSpot literally quoted us hundred thousand dollars a year. I
+spent 3 days,
+worked on this white coding tool called as Replit
+to build
+our CRM end to end without writing a single line
+of code. It's not just about automations. It's also about
+building solutions.
+And that is what I basically did with AI. And
+let me show you this. This is the demo version
+of this. This is a CRM that we have built,
+which can track everything. I can bulk upload users. It
+directly integrates with email, WhatsApp, payment gateways, open AI, and
+stuff like that, all automated.
+And if you think this is crazy,
+I'll show you something else which you might find it
+to be quite interesting. Okay?
+1 of our graphic designers was actually leaving,
+and, we didn't have a graphic designer at that point
+of time. So you know what I did? I built
+an AI graphic designer so that my team can use
+the AI graphic designer to solve their problems.
+I'm not kidding.
+Today,
+my team uses this AI graphic designer to be able
+to generate graphics
+for all our ads, and this is how it looks
+like. It's called the AI creative strategist. My team can
+say how many ad creatives they want. Let's say they
+want 5 ad creatives. They can talk about the creative
+brief here. They can input whatever they want
+right here inside of this and just click on generate
+premium creatives. You know what it does?
+We I have trained this AI
+generate super technical prompts like this. Can you even understand
+what this prompt is? Try reading it.
+You can't even understand what this prompt is because this
+tool generates
+super technical prompts like this. But for what?
+So that my team can generate these creatives
+inside of chat g p t. All my team has
+to do is click on open all tabs and see
+what happens in the top tab. Okay?
+I click on this. Look at that. 5 different tabs
+opened up automatically. Now that's not it. If I open
+each 1 of the tab, look at this.
+The prompt is copied automatically
+inside of it. I didn't even have to copy the
+prompt. It opened new tabs.
+It copied the prompt. It pasted inside of the child
+g p d window. In fact, I'm right now using
+a Comet browser.
+My team uses Chrome. I built a Chrome extension with
+literally clicks on that send button as well so that
+my team can come to this tool. Say they want
+hundred creatives on this topic. My team just
+puts a number here, let's say 20,
+enters what all creatives they want, clicks on generate premium
+creatives,
+clicks on open all tabs,
+chat GPD starts working, they go for a coffee break,
+come back, all the 20 ad creatives are created for
+them.
+Webhav,
+I think the screen is getting blurred for a few
+people.
+Not for everybody, but for a few people.
+I can imagine. I can imagine. Because we are running
+so many things, I'm not surprised.
+But,
+but, folks, are you able to understand
+the idea of what we are doing here?
+Are we able to understand the idea of what we
+are doing here? We're able to get our AI to
+do a bunch of things for us. I got an
+AI graphic designer that is built out.
+I basically got, my financial advisor built out. I built
+a CRM for my team
+and whatnot.
+Right? So let me quickly reshare my screen
+and see if it can be better.
+here is how you go about it, guys. This is
+how I use my AI. And you know what? Let
+me tell you 1 thing. You can do everything,
+all these things, if you can dedicate about 18 months
+of your time and spend 10 hours a week. The
+question is, will you take 10 hours a week,
+dedicate your next 18 months learning AI? You will get
+the roadmap. Use the roadmap. Invest your next 18 months.
+Spend 10 hours a week. You can learn everything that
+I just showed you.
+But I remember someone asking me, Webhav,
+do you have a personal assistant?
+I showed you so many agents right now. Do you
+guys want to see the final agent?
+Because I showed you level 1 is about prompting, level
+2 about is about automation, level 3 is about image,
+video, audio and everything, level 4 and level 5 is
+about agents building and level 5 is about product building.
+How many of you guys
+I can't see your messages, guys. I can only see
+your reactions.
+How many of you guys want to see
+my
+AI executive assistant?
+And everything that you have seen so far is very
+basic the moment you saw my see my AI executive
+assistant.
+You know what that is. I'm gonna turn off the
+chat, guys.
+You know what that is.
+My AI executive assistant
+can literally do
+anything and everything
+I want, and I'm not kidding.
+And my AI executive assistant
+sits
+inside of my Slack.
+There was a reason why when I got the phone
+call from Smallest, it said Jerry because my AI executive
+assistant's name
+is Jerry. It sits on my Slack, and I can
+literally ask anything that I wanted to do, and it
+can execute
+the task for me. For example, let me show you
+a simple example. I can say something like this.
+Hey, Jerry. I hope everything is well.
+You know what? After the session is over I'm right
+now in a session. After session is over, I want
+to play a game of pickleball.
+So could you quickly write an email to Fanny asking
+him to book a quote
+so that we can play pickleball after the session is
+over? And, also,
+Fanny is terrible with his emails.
+Can you give him a phone
+call and tell him to check his email
+so that there is no way in hell he's missing
+my email? And just make sure he's booking the court
+and keeping himself available so that we can play a
+game of pickleball. And if he's not available, do let
+me know what he says.
+I can just give a task like this. Click on
+send, guys.
+My AI executive assistant is super smart. It has access
+to my email. It has access to my calendar. It
+can make phone calls. It attends meetings on my behalf.
+It does everything. Okay. Let me quickly add 1 more
+thing.
+Also, just make sure that your screen has been shared.
+So make sure you don't show Fanny's any PII on
+the screen. No email. No phone number. Please don't show
+don't show anything right here.
+And look at this guys. My AI has started
+to start working. It's looking for Fanny's contact. It's looking
+for Fanny's email. It is doing everything
+that there is out there, and it will start executing
+the task. It will send an email to Fanny, figure
+out his email ID,
+will give a phone call to Fani.
+Fani, you should get a phone call. Look at this.
+I found Fani's email. Still finding the phone number before
+I call. It's looking for the phone number. I didn't
+tell the phone number.
+Look at that. Found and saved funny contact privately. I'll
+send email 1st then place the call.
+Email is prepared but Gmail sender is asking for confirmation
+before release. I I don't care. I've given it the
+task. It will do it. I really don't care.
+Look at this. Sending it now with explicit skip confirmation
+since you asked me to send it. It said, should
+I send it? And then I said, okay. Webhub asked
+me to send it so it's sending it.
+And there you go guys.
+Fanny has started to get a call. Fanny, you wanna
+take over? I just got the email back up. Oh,
+you got the email? Okay. Got it. It says email
+sent calling Fanny now. I'll check the status after call.
+There you go, guys. There there you go.
+You have the call coming in. I just answered it.
+Yeah.
+Hi, Fadi. This is Jerry. My wife, the Cinti's executive
+assistant. Babam has just sent you an email asking you
+to book a pickleball court for after the session. Please
+check that email now. Book the court and keep yourself
+available to play. If you are not available, please tell
+me clearly so I can inform.
+Oh, no. I am available. I am I would love
+to play with him, but, did he mention who's gonna
+pay for the pickleball port?
+Spoke confirming your available, Fanny, regarding payment for the pickleball
+port. Vibhav didn't specify. I'll check with him and get
+back to you on that. Let me know if there's
+anything else you need in the meantime. No. I think
+just give me clarity about that. That should be fine.
+What's funny? I'll check with Vaibam about the payment details
+and get back to you shortly. Thanks for your time.
+And, finally, do you want to show the email?
+Oh, yeah. Quickly, the notification maybe? Your screen is blurring
+by the way because you have the background blurred. Yeah.
+I understand that. Yeah. There you go. Hey, Fani. Once
+the session is over, please book a pickleball code so
+that we can play right after. Please keep yourself available
+as well. Look at the slash and slash and thanks
+by both.
+Right? So break spaces didn't get implemented, but it was
+able to send the email and you can see the
+magic happening. And by the way, parallelly, look at this.
+AI, Jerry is literally responding back. Call also connected. He
+said he's available. He would love to play, but he
+asked the 1 thing, who's paying for the quote? He
+wants clarity before booking. Got it. I'll keep everything masked.
+Of course. Right? Like, it's basically
+took the information of what Sunny told and it is
+giving back and that is Jerry guys. It sent an
+email. It booked a calendar. It does
+everything.
+It attends calendar. It attends meetings on my behalf, all
+the meetings, even the ones that I don't attend. And
+it has access to everything like I told you. Right?
+Let me show you a few things. Okay? And folks,
+if by chance you see anything that you should not
+be seeing, please keep it to yourself. Is that a
+promise?
+Because I'm gonna show you a few real conversations with
+Jerry.
+Is that a promise? Keep it to yourself. If you
+see in something private, sensitive, keep it to yourself. Okay?
+And also I could be a little
+you'll see. Okay? I hope I hope you don't see
+anything that you should not see. But for example, right,
+here is Jerry. Right? I'm just talking to it like
+a human being. I don't I don't even consider it
+like an AI. Right? For example, if you'll see this,
+hey, could you quickly check my proton mail and tell
+me what are the top brands that have that have
+reached out to me over the course of last 7
+days and still are yet to be closed? I literally
+asked proton mail is my email. If you go to
+my Instagram, right, you will see this.
+Collabs. Contact web hub at proton mail dot com. So
+all the brands that reach out to me reach out
+to my proton mail. Right? So I basically said, can
+you check what are the top brands that have reached
+out to me to partner with me and look at
+all of this?
+Anima
+Herbal, Soundcore, Anchor, Bluehost, Inverdi.
+All these brands have reached out to me and I
+don't manage this inbox. My team manages the inbox. So
+I basically ask, how has the team been dealing with
+inbounds? Are there things that we could do better?
+So it gave me a full breakout of that on
+how my team is doing well and how my team
+is not doing well when it comes to responding to
+the emails.
+Because I don't manage it. I have a sales team
+for that. Right? And then I saw it is all
+broken. Right? Because it's all gave me in markdown. So
+I said, why is this in a markdown formatting? It
+said my bad. I will render it properly next time.
+And then I said, can you drop this extensive feedback
+on the brand deals channel on Slack so that the
+team can improve? And was not able to find the
+channel. So I gave the channel name exactly, and I
+said, please remember. And you know what? It remembered which
+the channel is for brand deals,
+and it sent the message on brand deals as well.
+If I go to brand deals as a channel, look
+It created this full write up for my team
+and posted as a AI executive assistant for me inside
+of the brand deals channel.
+That, my friends, is Jerry. It can do every single
+morning. It sends me a daily brief
+on what are the jobs that I have, what are
+the top unread emails that I have, what are the
+things that I have today. For example, today we had
+this session. So you can see this. My calendar is
+blocked out based on ISD and all the unread emails
+that I have and anything that I need. Look at
+this. You're running a 9 hour Zoom session overnight.
+So make sure you're taking care of everything about yourself.
+Also, it does 1 more thing. You know what that
+is? It analyzes my social media every single day of
+all the new post that I created and talks about
+that as well and recommends me the things that I
+need to do. Guys, it literally does everything.
+If I keep scrolling, you will see so many things.
+You can see how old the messages goes on with.
+This is my executive assistant. Right?
+It literally does everything for me, and I talk to
+it like a human being.
+I literally talk to it like a human being, and
+it does everything
+end to end for me from research
+to using websites.
+I mean, quite literally everything. You know what? I can
+send a task like this to my Jerry. Okay? I
+hey, there should be a there should be a file
+in my computer
+which which is which should go by something like LinkedIn
+post data dump, something like that. It's a CSV file.
+I quickly need access to it. Can you go through
+the whole computer of mine,
+find me the file, and send that file to me
+on my Slack?
+I can literally send something like this. Now you might
+be like, Webb, that's so weird. You can find the
+file on your computer. Right? But you're looking at it
+as if I have access to my computer. There are
+a lot of times I don't have access.
+So what do I do? On my phone, when I'm
+traveling, I drop a message
+to my Slack, to my Jerry, saying, can you just
+find this file on my computer?
+Jerry has access to my whole file whole computer.
+So it goes inside of it, finds the file,
+pulls the file, and sends that file to me on
+my phone
+on my Slack. And look at this. That is what
+it is doing.
+I searched the file locally, found multiple copies. The closest
+matches this, and look at that.
+Can you see that file, guys? LinkedIn post analytics dump.
+It literally found the file and send it across to
+me. So you can imagine, like, there is nothing that
+it cannot do for me.
+So I don't know how else to put it. There
+is nothing that it cannot do for me. It can
+literally do anything and everything that I want on a
+computer. It can use websites for me. It can do
+research for me. It can do phone calls for me.
+It can book flights for me. It can write cold
+emails for me. It can attend meetings for me. It
+can build presentations for me. It can build apps for
+me. It can do data research for me. It can
+talk to my codex.
+So my Jerry can talk to my financial adviser.
+Jerry can talk to my codex
+to work inside of my codex
+to execute a task,
+pull that information, and send it back to me.
+Did you understand? Funny. Did you understand what I mean?
+I know. Obviously, you know what I mean.
+Alright? 2 days back, guys, I was literally traveling. Okay?
+I was literally traveling a couple of days back, and
+I wanted some analysis to be done about my business
+data. And now you saw the business intelligence and all.
+Right? I need my computer for that because all the
+files are running locally.
+I don't have access to my computer. So I asked
+Jerry to use codex on my behalf to do the
+data analysis inside of the business
+intelligence project inside of my codex,
+do that report, pull that report, and send it to
+Jerry worked on my computer,
+used my codex to execute the task, and give me
+all the
+insights back. I hope this is making sense.
+Funny, I'm not looking at the chats per se.
+I hope people are able to understand what I'm saying.
+I'm I hope I'm not talking to myself.
+They are getting it by both. Yes. Folks The folks.
+I yeah. Go on. Go on.
+They all want to know how you went ahead and
+built out Jerry, and I've been telling people that we
+are gonna be giving them the road map as well.
+Guys, everything that you just saw,
+you can learn everything
+from the road map that we will be sharing with
+you. You don't have to worry about it.
+Everything that you saw is all part of the road
+map. You really don't have to worry at all because
+I'm pretty sure you can pull off everything
+yourself.
+Right? And that is what I mean, guys. I've been
+telling you guys this. You have the road map with
+you. You will be given the road map end of
+the boot camp. You can use the road map, spend
+your next 18 months. That is what is important. If
+you can't invest time, you will not be able to
+learn. There is no 2 ways around it. Use the
+road map.
+Spend the next 18 months, 10 hours a week, and
+you will be able to execute everything

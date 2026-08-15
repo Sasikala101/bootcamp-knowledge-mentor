@@ -1,0 +1,2605 @@
+I see the
+the reactions blowing up on the Zoom as well.
+Yeah. Folks, let's prove we had a good lunch and
+rather and the energy in the chat and reactions, if
+you could see it.
+Shantanu is already here with us. Welcome, Shantanu, 1 more
+time.
+Hi, Om. Hi, Micah. Thanks for bringing me in. Awesome
+to always, co host these sessions with y'all.
+It's pretty late, though.
+I'm ready to have, like, 3 expressive shots and trying
+to get in, like, the groove of it. But so
+if I just Slack, make sure that the audience tell
+me that wake up, and then I make sure that
+I wake up. Alright? So it's completely up to y'all
+also. Yeah. Perfect. Actually, we thought this is a great,
+time to also be creative, so why not place you,
+slightly later in the day? Thank you so much for
+joining, Shantanu.
+I know. I know. Actually, you got me at the
+right time, frankly.
+This, this is the time when I either, trash all
+my ideas or get all my creative idea. Let's see
+what ideas get come here.
+This will completely depend on how interactive people are in
+this session.
+Or this is not prerecorded. I'm going to look at
+your chat box. So make sure that you're equally involved.
+Be respectful.
+Have a lot of patience. Creativity really needs a lot
+of patience. It's not like you put in a book
+and the entire movie comes out. Doesn't work like that.
+So I hope with these ground rules, let's get going.
+Perfect. Let's do it. Folks, if you are able to
+see and hear him, type in ready in the chat,
+and he'll just take over and, take it from here.
+Awesome.
+We have a very focused group today. I'm assuming everybody's
+everybody's intention is very clear in terms of learning and
+upscaling themselves in AI.
+And, I hope my voice is clear. I hope my
+video is also clear.
+Perfect.
+Okay. Great.
+Oh, yeah. Somebody's saying I sound great. Thank you. I
+just invested in a mic for y'all.
+So I'm sure the voice is coming out nice. So
+I'm glad.
+Awesome. So video video is also clear crazy.
+Imagine,
+I'm in the media industry. If I have a really
+shitty camera, that would have not worked out really well
+for me.
+So I did invest in 1. So I hope that
+you guys are seeing this very clearly. Alright. So let's
+quickly get going. I know most of you, must be
+questioning yourself also that why exactly are you part of
+this session, which is,
+image and video generation. So I have not decided to
+keep it about image and video generation only
+predominantly, because there are thousands of folks online who will
+tell you the tools better than me. You can feel
+free to go to YouTube, check them out. Where I
+stand is once you learn the tool, what exactly are
+you gonna do with that? Alright? So I stand in
+where how do you use the tools? How do you
+push them to the limit of storytelling?
+And there is a huge blank space in our thought
+processes where we do not know where the ideas come
+from. No amount of science
+has managed to crack that. So we have cracked neural
+networks in AI, but we haven't cracked where the hell
+was the instinct,
+where the hell the idea comes from. So AI is
+collective memory.
+All of our memory,
+lot of permutation combinations,
+billions of parameters it is trained on. So it makes
+us feel that it is very creative. But, frankly, it
+is a a summation of all our creativity.
+So we have to, 1st of all, in this session,
+focus on that blind spot which AI has no idea.
+We have our relationships.
+We have our,
+daily,
+conversations. AI doesn't do that. It's something
+it is a a a very electronic
+nonconscious
+thing which feels conscious and wants to become conscious, but
+we already are. So let's not discount ourselves,
+and that is what this particular session should talk about.
+This is the session where it's about creativity. This is
+the section where you
+practice what new product to get into the market. What
+exactly happens,
+when it when somebody sells us a product? What exactly
+are we reacting to? So certain subtle
+things is 1 thing when you when
+you when you work a lot with creativity, such subtle
+things
+get very clear to you, and you start articulating things
+better also. So, no, it's not just image and video
+creation. That's something that's I'm I'm gonna tell you that
+in which ways, but it is also practicing the most
+fundamental thing about being human,
+which is actually telling stories. There is no other
+animal in this entire Earth which actually tells each other
+stories or communicates
+intelligently with each other. Alright?
+Maybe dolphins do, but I don't know how they speak.
+Alright? But if dolphins would have been as smart as
+we are, we they would have ruled the planet, but,
+currently, we are. So, technically, we are the people who
+are supposed to think very intelligent.
+So we'll not outsource all the creativity to AI today.
+We will make sure that we put in our brains
+1st and then
+move towards AI. Alright?
+Most of you must have attended previous sessions of mine.
+I'm going to start off with the presentation.
+You can take a look at the presentation on what
+I do and everything. But before going ahead, I I
+think I wanna directly jump into the session. And, while
+you guys select what you want to do, I'm going
+to take you through all of that so we don't
+waste each other's time as well. Alright. So I think,
+between Mahika and
+Yeah. If you can launch a poll, if you want
+to get into a teaser or a ad, or you
+wanna create an ad, or should we do, like, a
+movie teaser of sorts? What do you want to want
+to do? Just let me know, and then let's try
+and do it together.
+Perfect. Launching the poll. Yeah. It's live.
+Vitali is saying pretty sure it's aliens who run the
+planet. Maybe. Maybe we are the aliens.
+Awesome. Before also get going, I'll take 5 questions because
+I'm sure you must have dabbled into the, image generation
+and video creation also.
+So ask any 5 questions which are pressing like, if
+you really wanna know something, please feel free to ask
+right now, and I'll answer those till you guys select
+what you want to do.
+Create short informative video reads from prompts. There is a
+tool called as InVideo. It does a good job. I
+n v I d e o. It does a very
+good job.
+Turn a music performance into a video.
+There are quite a lot of tools like that.
+Miniature ad food. You can actually create a miniature image,
+and then you can convert that into an ad. I'll
+show you the diffusion models today, which you can put
+in, whatever use case works for you.
+I'm not gonna take CapCut at all,
+which is a good tool for image and video generation.
+I'm gonna take you through all those tools, so make
+sure you have a lot of patience today with yourself
+1st.
+Cost of this kind of a generation. 32nd are costing,
+probably
+5 to 10 dollars.
+Character consistency.
+You have to create a character sheet. I'm gonna take
+that if at all we end up choosing a movie
+teaser or an ad also. We'll probably end up making
+a consistent character today.
+Can we generate a video based on moment and picture?
+Of course, you can. Of course. Hundred percent. I'll show
+you the diffusion models which you can use, frankly.
+I'm completely new and novice. Absolutely no problem. I'll take
+you through from scratch.
+Would you have any tips or tools, suggestions for recording
+podcast? Shoot based podcast, you can just have to use
+cameras.
+I take some podcast on my YouTube show, the narrative
+room, and those are Zoom recordings, frankly. Those are really
+good.
+I'm gonna share my links any which was later.
+Jesse says great philosophy about creativity. Thank you. Thank you
+so much. Comes from a lot of experience in having
+great mentors.
+What's a good way to cut and edit videos to
+make reels? I'll show you an agent today which you
+guys might have fun with.
+Alright. So we have
+okay. So what do we have today? We have an
+ad and a teaser. So probably try and find a
+middle way and probably make a story which will then,
+in the end, sell a product or probably sell a
+product, which is in the form of a story. Probably
+that's
+where we can go. In 1 of my sessions, I
+had done Lego,
+with,
+Coca Cola, Lego with Mahabharata, which is an ancient Indian
+epic sort of a parallel to the Odyssey.
+From India, of course, you know what Mahabharata is. We
+did a lot of, these things before.
+Awesome. So let's quickly get going. I think we are
+in a good space. So right now what we will
+do,
+1st of all,
+not presenting anything.
+I just and just want you guys
+to, 1st of all, focus on
+building something. Now I've been I'll give you some thought
+starters and what you guys have to do. Type in
+in the chat
+what you feel like doing. So you have chosen like,
+I see the poll here. You have chosen an ad
+and a teaser. Both are 50 50. So what I'm
+going to do is try and combine this
+both, but then you're going to help me do that.
+Alright? So let's think of probably
+I've been frankly thinking about a pizza ever since I've
+come home for I don't know why. And I've been
+thinking about,
+the color black.
+So choose between the 2 pizza and the color black.
+If you can think of any of the idea, and
+don't just mention some random visual. Mention what an idea
+comes to you. Do without any judgment. Do not think
+too much. Just keep on putting in whatever idea comes
+to you.
+I'll repeat pizza and the color black.
+Black olives. Nice. Somebody is really smart.
+The 1st time a pizza came into existence from black.
+Black and red pizza. Pepperoni man.
+Blackstone fire grilled pizza. Black sari. Nice. I love black
+sari. Midnight snack. It is a midnight snack. Frankly, after
+this session, I might order it. My my wife will
+just kill me.
+Blackened chicken. Burned garlic. Nice.
+People are getting hungry. Just had lunch and then still
+thinking about food, guys.
+Pizza with pineapple, I think many people hate. So what
+we are doing right now is the 1st step where
+we are trying to brainstorm
+and getting into, the groove of it.
+This is the phase where you throw in whatever trash
+you have in your mind and then move to AI.
+The point is to not go to brainstorming directly
+with chat, gbt, cloud, or any of the LLM that
+you use. 1st and foremost, if you want to create
+something really from within, start off by brainstorming with yourself,
+however shitty that idea might be. Don't be judgmental. Alright?
+So that's what we are planning to do. Black delivery
+motorcycle.
+Interesting.
+Alright.
+Painted black by Rolling Stone. Nice.
+Create a pizza held by a tall man in a
+blue suit in a musical stage playing
+black pizza is born. Black background. Okay. Cartoon blackened pizza.
+Nice. Coke cake and pizza.
+It's a nice name.
+Okay. Keep on typing, guys. I'm looking at whatever you
+guys are, typing in. Pizza startup, pizza color, spicy black
+coffee.
+Batman
+is bringing
+Batman is bringing you the pizza.
+Lakshmi has done a good job in terms of giving
+a good creativity.
+Okay. Black and blue pizza. Pizza with black crust or
+blackcurrant, please, pizza. Sounds strange.
+Pizza galaxy run by minions.
+Nice 1, Megha, Shree.
+Good. Good. So I see a lot of good ideas
+coming in. Deepak has said Black Panther plus black pepper
+plus pizza. Good. Black delivery car and black box
+Kind of moving towards black,
+Batman. But most of the time, if we choose Batman
+or something
+in these diffusion models or the models that we create
+images and video on,
+those generally flag the output. So let's do something very
+unique from scratch.
+Okay. Pizza on Mars, black truffle. Kevin has given a
+nice idea. Black truffle is really expensive. Would be a
+nice pizza.
+Okay. Let's try and figure this out. Alright? Now is
+the time where we,
+where we move ahead.
+James Bond eats pizza with black always while chasing goons.
+Nice.
+Good. I think we are in a good space. Black
+gorilla
+delivering pizza in weddings.
+Shampi has given a nice idea.
+Ninja dressed in black delivering pizza in a black box.
+I think this will not this will be crazy.
+This will be crazy. Probably a black truffle pizza is
+what we are trying to promote, and then we have
+ninjas as concept.
+Probably build a ninja kind of a story. Probably make
+anime video.
+Will that be good? You guys wanna do that?
+I like the idea of, I like the idea of
+ninjas.
+Yeah.
+Probably make a nice anime. I you should check out
+my LinkedIn and my Instagram. We have launched a series
+called as Turma. It is crazier series, frankly. It's a
+7 season series completely made in AI,
+with a sponsored platform.outskill.com,
+that's completely anime. Alright? So anime is something which we
+can do. Okay. Great. Men in black delivering pizza. Good.
+Black Forest Cake. Awesome. Good. I'm I've got a fair
+idea. So this process that we did was called brainstorming.
+So let's quickly get going and start, the brainstorm the
+actual brainstorming process because now we have a fair bit
+of an idea. Although the idea might not be really
+great, but we still have a faint idea, which is
+really, really important. Alright? So that is something which is
+important. Now there is a way to customize your LLMs,
+alright, and which I am going to tell you by
+the end of this session where there is a 7
+day LLM conversation that you can have. So if you
+stick around by the end of the session, I'm going
+to give you that workbook
+where you all you have to do is once you
+have a conversation with the LLM, which is really essential
+for the creative process, where you need to know what
+you like because AI will throw thousand things towards you.
+You can't even select the right series or a movie
+while eating on Netflix. Alright? Because we go through this
+is in paralysis. So that is the same thing in
+thousand fold happens when it comes to creativity with AI
+because you like everything if you're not clear as to
+what you really like. So that 7 day conversation is
+going to really help you, which I'm gonna give you
+by the end of the session. It's a popular 7
+day LLM conversation that I give to all my, session
+attendees, so you're gonna get that as well. So that
+helps us model the LLM according to the responses that
+we need. Alright? So let's quickly get going. Right now,
+I'm using 2 LLMs. You must have used Claude and
+ChatGPD.
+We'll use both, see which of the LLM throws better
+ideas towards us. Alright?
+As you're aware that I do these sessions,
+right now, there are hundreds of people who are, with
+me, and,
+I want to do something to do with, ninja,
+black ollie, black olives, and, black truffle,
+pizza.
+Probably start off, like, a 30 seconder
+ad for a new type of pizza. We'll call it
+something else only. It's create a new brand altogether.
+So I want to create this,
+crazy ad. So give me 4 options and and the
+routes we can take. You can break it down between
+just ninja and pizza, break it down between multiple ninja
+and a Batman or something like that, but something to
+do with black pizza
+and, something to do with,
+black olives or something like that. Alright?
+So what I'm doing is, if you have observed,
+not even
+I had a conversational
+prompt. I didn't care if I wanted to be right
+in grammar or something like that. But whatever
+I wanted to blurt out, I did. And that is
+what you guys also need to do. We get very,
+like, what do you call it? We get very
+caught up with the right prompt. But when it comes
+to brainstorming, just start off by blurting out whatever comes
+to you and then slowly structure yourself
+because it takes time for us to come into the
+creative flow.
+Generally, it takes time for humans. Alright? So that's what
+you need to do if you're starting in the creative
+process.
+Okay. So what do we have as ChatGPD giving us?
+The Black Ninja. Brand is Kuru,
+pizza after dark.
+It's a nice name. Generally, what happens is ChatGPD gives
+better responses. I've always observed. Claude
+gives you good responses,
+but it elaborates the script really well. But conceptualization,
+I've always observed that ChatGPT does a better job. Right
+now, I'm not using Claude because I think ChatGPD
+is doing the right job. So let's see. A lone
+ninja moves through a completely black city. He is being
+chased by something unseen.
+He leaps across the rooftops, disappears into smoke, lands silently
+in an alley. He opens a mysterious black box inside
+a completely black pizza,
+black crust
+black crust, black or black truffle. He takes 1 bite.
+Everything stops. The ninja slowly removes his mask. For the
+1st time in 500 years, he says, holy shit.
+Cut to a rapid fire montage of ninjas
+abandoning their missions to chase the pizza. Final shot, 20
+ninjas sitting silently around the pizza eating like maniacs.
+Tagline, Kuro, the dark side of pizza. Then we have
+the ninja pizza war. What do we have? The shadow
+slice.
+2 rival ninja clans have been fighting for centuries. Red
+ninjas versus black ninjas, sword fights, etcetera, etcetera. Then a
+delivery guy walks in between them carrying a pizza. Everyone
+stopped. The black ninja opens the box.
+Black truffle, black olives, black cheese, black crust. The ninja
+says, what is that? Black ninja says, the reason we
+are ending this war. Suddenly, both armies drop their weapons
+and attack the pizza. Okay. What do we have? Shadow
+slice, some battles aren't worth fighting.
+Okay? Batman versus the ninja. The but the pizza wins.
+Go deliberately absurd with the pop culture language without actually
+using Batman.
+A dark Gotham esque city, mysterious vigilante sits on a
+top rooftop.
+He hears a sound whoosh. A ninja lands behind him.
+They stare at each other, fight absolutely insane choreography,
+grappling hooks. Finally, the ninja throws something at him. He
+catches it. It's a slice of black pizza. He looks
+at it suspiciously,
+takes a bite. The ninja says, well, the vigilante
+says, where did you get this? Cut to both of
+them sitting on the rooftop eating pizza. Alright? Etcetera etcetera.
+Let's listen. Let's
+let's read the last idea, the ninja who discovered truffle.
+This is the weirdest and potentially most visually beautiful. You
+don't have to trust ChatGibetty on that, by the way.
+We have to trust our instinct.
+Ancient Japan master ninja is training his apprentice, become invisible.
+The apprentice
+disappears,
+becomes silent. He walks without making a sound, become 1
+with the darkness. Apprentice looks confused, then the master opens
+a box. Inside the box is a black pizza.
+Apprentice says, master, what is this? Master says perfection.
+Okay? Montage ninja training suddenly becomes pizza training, throwing black
+olives with perfect precision,
+shaving black truffle, etcetera, etcetera.
+This might be not bad.
+Interesting. Kage pizza, master the duck.
+Interesting. What do you guys think, though? Which 1?
+Between 1, 2, 3, 4, which 1 works for you?
+Quite interesting.
+All of them are quite interesting, frankly. So, generally, what
+happens is what ChatGPD does,
+it it
+the 2nd 1?
+Yeah. There's just 1 2nd.
+This is the time when we have a conversation with
+mister ChatGPD.
+Hey. How's it going?
+Smooth so far. What's on your mind?
+What's with that accent? I didn't understand what you're saying.
+Sorry about that. I said smooth so far. What's on
+your mind? Okay. Great. Awesome. So you have given me
+4 ideas, and I'm confused because most of the people
+whom I'm with right now are liking a lot of
+these ideas.
+So what do you think?
+Which of these ideas works better. And I don't want
+you to use your instinct or something like that. Do
+a deep research and tell me which of these ideas
+would really stand out well in the market.
+Alright. Hang on. Let me chew on it.
+From what I'm seeing, food ads work best when the
+food looks beautiful
+and when there are relatable human or character elements.
+That's where route 2 wins.
+2 clans at war, pizza stops the war. It's a
+simple idea, but plays big, good for a 32nd ad,
+and has a lot of room for brand world building.
+I'd refine that 1 and lean into the food beauty
+shots from route 4.
+Brand name, Kage.
+Tagline, the dark side of pizza.
+The dark side of pizza just sounds like
+pizza with a lot of
+bacteria or something like that. Please give me better options.
+I expected better from you. Pizza, you only mentioned that
+it should look better. Come on.
+Give me a sec.
+You're right. Dark side of pizza could read as dirty
+or burnt. We need to make the concept about midnight,
+not darkness.
+Try this instead.
+Brand Kage.
+Hero line, the midnight slice.
+And a bold product line like black olives, black truffle,
+no mercy.
+Or for the campaign hook, the pizza that ended a
+500 year war. That feels cinematic and appetizing.
+Yeah. Yeah.
+Okay. Okay. I'm gonna discuss that with the audience here
+and then get back to you.
+Awesome. So what I did is just click here. This
+is the start word or voice option. So, generally, in
+brainstorming, I sit with my entire team, and then we
+brainstorm all our bad ideas, and then we lock on
+to a certain idea. But if you don't have a
+team, if you want to brainstorm,
+it's better to have this new chat feature
+where you can have a conversation because that really helps
+you actually clear the idea. And it doesn't need to
+be English.
+It can be any of your accents, any of your
+languages.
+But having a conversation like that helps you become more
+clearer. Like, chat g p t was throwing confidently bad
+ideas.
+Alright? But you have to always make sure that the
+idea stays, with you. And this is the point where
+you need to focus on building the script properly
+because
+getting to creating images is really fast. Creating video from
+that, it'd be even faster.
+But if you spend more time in building the script,
+the content becomes stronger. That is the key
+to fighting the AI slop problem which everybody keeps on
+speaking about. Now we in our company
+have been servicing multiple clients, and those are big clients.
+Alright? If they were they are paying us, which means
+that we are not giving them slop. We are giving
+them deliberate creative output, which AI is used as a
+technology.
+Right now, because this technology is democratized, what is happening,
+many people are, 1st of all, making a trailer without
+a movie.
+So it makes it feel like everybody can do it,
+but no. Deliberate conversation with the AI, deliberate using of
+the technology
+is going to make you stand out. It will definitely
+reduce the turnaround time, and it will definitely reduce your
+cost. But then that doesn't mean that you make random
+make random stuff. Alright? You have to make deliberate stuff.
+So that's the difference. So let's go through the idea.
+So between 1, 2, 3, 4, let's have a conversation
+again, fellows. Between 1, 2, and 3, 4, which 1
+would work out really well for us? 1 2nd. I'll
+just read the top line so we can take a
+final call before building this entire script. Because after this,
+I'm going to amp up the pace. Alright? The black
+ninja, which is Kuro Pizza after dark, a lone ninja
+moves through a completely black city at night. He's being
+chased by something unseen, etcetera. And then ninja slowly removes
+his mask. And 1st time, he says, he doesn't necessarily
+have to say holy shit or something like that, but
+he he can say something really better. But this can
+also work that but not the dark side of pizza.
+That's wrong. Then we have the ninja pizza war. 2
+rival ninja clans have been fighting for centuries.
+Red ninjas versus black ninjas. I think this would work
+out really well. Visually also appealing.
+Sword fights, rooftops, smoke bombs, etcetera, etcetera.
+Then the reason we are ending this war, suddenly both
+armies drop their weapons
+and cut to some battles aren't worth fighting. So I
+see a nice setup here. Red ninjas and black ninjas,
+and then them fighting and pizza ending the war. Pretty
+simple and ad can be a good storyline also.
+Makes, I think, makes it better for us to pursue
+this idea, but let's not take a call right now.
+Then we have Batman versus Ninja, but the pizza wins
+go deliberately absurd with pop culture language ops, etcetera.
+Okay.
+I'm not really sure if I want to do this
+it we'll face certain random problems with these models where
+they'll suddenly,
+put a copyright and then we our flow will break.
+So let's avoid this Batman idea completely.
+The ninja who discovered truffle
+has a good potential.
+Master ninja is training,
+becoming invisible, becoming silent, becoming 1 with the darkness.
+Alright. And the master says,
+then the master opens a box.
+Inside the inside is a black pizza. Cannot be black
+pizza, but, like, black toppings is fine. And ninja training
+suddenly becomes pizza training, throwing black olives, etcetera, etcetera. And
+what do we
+have? Black belt in pizza, target pizza, master the dark.
+I think between
+2 and 4, we can select which 1 do you
+guys wanna select? 2 and 4?
+It's
+a crazy audience. You guys are still not you're not
+giving you're not helping because all of you are selecting
+both these ideas,
+both of these ideas. But I have a I have
+a way out. Alright? What we will do, we'll try
+and create growth. 1, I'll show you 1 workflow which
+is very different,
+and 1, I'll show you a traditional workflow which is
+going to help you understand this entire filmmaking process properly.
+Your job is to take the different aspects from it
+for whatever you guys want to choose from. Alright? So
+let's try and do this. Alright?
+I like the idea 2 and the idea 4. Both
+of them I quite like, but I don't like the
+idea that the pizza needs to be black. It won't
+look appetizing. Probably a pizza with, like, cheese and black
+olives and black truffle and just black elements would work
+out with some red,
+toppings on that. Probably, the idea number 2 can
+be like a representation of red ninjas and black ninjas
+where chilies are there and then probably black
+olives are there. Probably that combination can be look can
+look very appetizing.
+So can you do 1 thing 1st?
+Can you make a poster for me,
+for the idea number 2 with the changes that I've
+asked, you to do here?
+So, generally, when I when I get confused with what
+an idea, what I need to do, what I do
+is just quickly jump into the creation of image part
+of it. So ChatGibet really helps me build that,
+because what happens is,
+I frankly don't like scripting that much. That's very noisy
+for me. So my mantra or my slogan in the
+AI world is that you have to automate the noise.
+You have to humanize the content, and then you free
+yourself as a storyteller. What do you mean by automate
+the noise? So whatever you don't like to do, just
+automate that part. Don't end up automating everything
+Like, people like, stupid people these days have been automating
+content also. Creation of content is the fun part of
+it. Alright? So check this out. What what do we
+have? We have,
+Kage, the midnight slice where we no. This looks nice.
+What do you guys think, though? Crazy. Right?
+Puja is saying
+translates to crow, which is also black.
+Nice. Crazy. Right? Yeah. So good. So we are in
+a good space, and we are, we are quite liking
+it also. Probably, it also has some anime vibe to
+it,
+has added all the details by itself.
+But you understood what what we did, that we went
+into a problem
+that we like both the ideas. But then while speaking
+about it, I suddenly got an idea that we can
+do something like this where the red chilies can come
+in and black olives also can come in. So that
+is the beauty of the creative process. You don't have
+to have the answers right in the start. Alright? But
+with AI, you can quickly test it out. Right? So
+I hope this was very clear for you all. And
+this comes with experience, of course. But then if you
+keep on doing it, it will come in. This is
+how you make yourself AI native storyteller.
+Alright? So that is, I hope that is very clear
+for you all. You guys wanna do a poster for
+the idea number 4 and then take a call what
+to do? Tell me in the chat.
+Yeah. Somebody's saying the dough was supposed to be black,
+but I said no to it. In my prompt also,
+I mentioned that I don't want the dough to be
+black because we'll eat a black dough.
+I mean, no judgments if you like it, but I
+I won't do it.
+Awesome. Let's do the
+can you create a poster for the idea number 4,
+and make it, like, nice studio Ghibli anime manga style?
+So it makes it very, like, appetizing to look at
+and very colorful and bright.
+So what we'll do is,
+let's take a look at this very realistic kind of,
+vibe or probably a mixture of anime of Kage the
+Midnight Slice.
+And also take a look at,
+also take a look at this 4th concept and probably
+then take a call. And then I'm gonna tell tell
+you a trick on how do you create a complete
+video from this.
+That's quite possible. Alright? So I'm gonna I'm going to
+show that to you any which ways.
+So what I'll do is I'll just download this.
+Pizza, I'll call it black pizza.
+You can call it crow pizza also. Right? Like, crow.
+It
+will be strange. Too dark.
+Okay. Anyway so it's made Kage pizza only. It didn't
+understand that I was speaking about idea number 4. I
+should have given it more context. So let's give it
+idea number 4. I like the black belt in pizza
+idea. 1 2nd.
+Let's take this.
+Building me a nice,
+anime, manga, very advertising studio Ghibli kind of a poster
+of the below concept.
+Okay. So let's take a look at this. Anyways,
+let's look at the wrong poster also. From ancient mastery,
+a modern legend, kage pizza,
+midnight slice.
+Oh, no. It has actually made it into, like, an
+apprentice
+making pizza.
+Yeah. Quite good. Right?
+Yeah. It's actually made it. Why is it called Kage,
+though? It needs to be called, something else. Right? What
+was the name?
+Oh, it was also called yeah. It was also called
+Kavya. My bad. I think I did the right job
+and I I any which was let's take a look
+at the 3rd post. But what do you guys think
+though? Do you like this, kind of a vibe, or
+do you like the darker vibe? Tell me in the
+chat.
+People are dark today. Yeah. Let's do the darker 1.
+It's actually quite cool.
+I also like it. But I'm also going to wait
+for this particular poster.
+Interesting. This has a very chat g b t color.
+Frankly,
+every everybody on LinkedIn these days is looking like this
+for some reason.
+And,
+the trick to that is what I'm gonna tell you
+by end of this session, any which way is the
+the workbook which will really help you stand out in
+this
+sloppy kind of a feel. Anyway, so what, we can
+do is we really like this 1. Alright? We quite
+like this 1. So what we'll do now I'll tell
+you a trick. Now before getting into hardcore technology,
+alright, and,
+that we are any which is going to get into.
+But I'm going to tell you a particular model which
+is doing rounds in the market, and I'm gonna show
+you the newest model that has come in. Now when
+I say model, these AI companies have these diffusion models.
+I'll quickly tell you that particular technology so that you
+guys don't,
+say that I I'm speaking something random. So the technology
+that we are using, fellows, is called as the diffusion
+models technology. What is the diffusion model? Put simply,
+multiple images crushed together. So when you prompt
+them, what these models do, they they try to make
+sense of the entire random noise. If you see here,
+the entire random noise is made sense of to the
+final image. Now whatever you prompt
+and how you prompt is what defines the final image's
+quality. It also depends on what model you use. Like,
+Google's if you use Gemini, there is a banana sign.
+Right? Or how these, ChatGPT is making the poster, it
+is using a model called as chat g p t
+2. Now those models are called as diffusion models. Those
+diffusion models follow this particular architecture. So feel free to
+take a screenshot
+because this is the technology that we are dealing with.
+This is the technology which has replaced
+the shooting part of it, which people talk about that
+AI AI did the job for me and, you know,
+all those fear mongers who are there on online these
+days. They have been speaking about it. This is that
+particular technology, which actually is, you can study this. I
+made this diagram for you all only any which ways.
+Alright? And,
+let's quickly,
+get going, and I'll show you something very interesting. 1
+2nd.
+Great. Awesome. So what I'm going to do here is
+just attach the image. You can also take this image
+and just put it here. Alright?
+And what I'm going to do is use a particular
+model which I was speaking about, the diffusion model. Now
+the smartest diffusion model has come from a company who
+owns TikTok.
+The name of the company is ByteDance, and they have
+come up with an image generator.
+Alright? Image generator called as Seedream
+and a video generator called as Seedance.
+Now that Seedance is the most strongest model which has
+revolutionized
+the industry. Alright? Now CDANS has very it is the
+1 of the only models which will give you 15
+seconds of a longer clip. You see those trailers which
+people have been putting out online? That happens because of
+CDANS, which has come in. CDANS 2.0,
+alright, which gives gave you 15 seconds. But now c
+dance has come up with a c dance 2.5.
+For my recent episode of that you'll see on my
+LinkedIn, on my YouTube, on my Instagram,
+I've used c dance 2.5
+that main rapper called as Invideo. I'll take you through
+all of that, but just focus here right now.
+And CLANS 2.0 makes you a complete 32nd ad where
+you can put in multiple details,
+50 details to be more precise, where you have a
+character,
+you have another character, you can add a dialogue, you
+can put a movie scene, and it will combine everything
+for you. That's the power of AI technology. Right now,
+I'll show you the base step of how do you
+use SeaDance 2.5 and SeaDance 2.0
+so that you understand how do you probably, you must
+have you don't probably are not from the media industry,
+but you want to have a use case of making
+a presentation or probably you have an image and you
+want to pre quickly create a ad looking video, this
+model is going to help you. So please focus here.
+Alright? We are not bypassing the regular steps. We are
+just showcasing you what's possible right now, then we will
+move into the more professional
+workflow.
+You're familiar with Seedance 2.5,
+which has very recently come in. Can you make a
+prompt,
+complete prompt for me taking this image as the reference,
+which
+which,
+actually
+covers all the aspects of the complete ad of this
+midnight slice, Kage the midnight slice,
+and get back to me with the prompt.
+What I'm asking it to do is give me a
+proper prompt of c dance. Now c dance 2.5, it
+will scrape over the Internet. You don't have to think
+about how to prompt. All you have to do is
+just attach your image here of whatever product you have
+or whatever you want to do and ask it to
+give you a c dance prompt. Check this out. It
+gave us a complete image to video prompt. Okay? Now
+c dance can also do complete most of these diffusion
+models can also go from text to video, but I
+do not advise you to do that because you don't
+have any control on the creativity
+of what the theme it will throw at you. Alright?
+So let's copy paste this.
+Alright, let's copy paste this. All of these details. Look
+at the big prompt it has given us, frankly.
+Maybe,
+the model will not take this complete prompt, but we'll
+just try because it's a 32nd
+and it's a very new prompt. It's a very, very
+new model. Let's try it any which ways. So let's
+go here. So now I'm showing you a wrapper. Okay?
+Now to create a video, there are many wrappers like
+that. You must have heard of Higgs Field or Magnific,
+which used to be Free Pick, and Kraya.
+So what these rappers do, they combine all of these
+diffusion models together,
+which means there will be different diffuse diffusion model companies
+and their APIs
+to this website
+where you can choose between what diffusion model you want
+to use, alright, based on whatever your interest is. Okay?
+So I hope that is very clear. So this is
+a wrapper. You pay them a subscription,
+and then they give you access to all these diffusion
+models. Right now, I'll take you to the depth of
+this later, but right now, we are using the video
+part of it. Check this out. This is video, and
+see the models are here. There are these multiple models,
+CRANDS 2.5,
+CRANDS 2.0, CRANDS 2 point fast,
+MiniMax,
+then Flux. All of these are video models. This is
+Google Omni Flash, which is the same 1 which is
+available in Gemini.
+Alright? Then this is Alibaba's model. This is Elon Musk
+x AI's model, which is Grok Imagine.
+Alright? These are all decent, but the best is these.
+But they have a lot of credits. They use a
+lot of credits. So let's try this any which ways.
+So I'm going to use SeaDance 2.5. I've selected SeaDance
+2.5.
+I'll add the image here. Let's upload the image.
+Black pizza, I'm calling it.
+Okay. So the image is uploaded.
+Let's select this. Image is added here. Now if you
+see here, you can add 50
+images, as images, videos, audio
+as references. Alright? Right now we're not doing that, but
+what we'll do, we have just added our image. Copy
+paste the same prompt that we did in chat g
+p t. I hope the entire prompt has got got
+and copied.
+1 2nd.
+Yeah. The entire prompt has gotten copied. So it's optimized
+for c dans any which ways. Use the uploaded reference
+image.
+I'm just going
+to say, add the rate this image and nothing else.
+And you'll you'll see dance. You guys wanna do vertical
+or horizontal video? What do you guys wanna do?
+Let's do vertical because the poster is in vertical.
+So let's do probably
+3 by 4. 3 by 4 is what the poster
+is in.
+Let's go for
+check this out. 30 seconds of video directly Outskill make
+for us. Crazy. Right? So 30 seconds of video, the
+resolution I'm using 7 20 p, I don't necessarily have
+to have a very high resolution video.
+And then I hit generate here.
+Our job is done. I'm going to also take a
+15 seconds prompt because Sidan's 2.5 is a new model.
+There is a chance of failure because that's what happens
+with the AI tools. It takes a long time,
+but sometimes the video generators are re generated are really
+random.
+Give me a 15 seconder prompt,
+for using c dance,
+this particular model of the same video. Make sure that,
+the script is optimized according to 15 2nd tone.
+Alright. So what I'm going to do is, take the
+prompt like I said. So I did a c rance
+complete prompt, which we didn't manually. You can also manually
+make changes, but right now, in the interest of time,
+I'm not doing it. I'm taking the entire top line
+session so you get a complete overview.
+Alright. So check this out. It's given us a complete
+15 2nd of prompt, which is also massive.
+I'm going to copy paste this.
+Go to see go to Kreya. Now the wrapper, like
+like I said, I'm using kreya dot a I, some
+20, 30 dollars, and you get access to all these
+models. But,
+these are expensive models, so make sure that you do
+a deliberate job with them. Copy paste this.
+So you do 2.5 only is fine, and I'll do
+a,
+I'll do a 15 2nd. I'll let's do a 2.0
+so you get an idea what's possible.
+So
+2.0,
+let's do
+3 by 4,
+and I'll hit generate. I'll also do a fast,
+and I'll hit
+generate.
+And I will also do a mini
+along with that and hitch generate. 1 2nd. Alright. Why
+I'm doing this? So you get a complete idea of
+these expense most expensive model to a relatively cheaper model
+of CDANS.
+And that is something which I want you guys to
+master. There are many models, but
+I'm just telling you these things which will really help
+you because, otherwise, these will confuse you. Now each and
+every model have their own use cases,
+but I'm assuming you guys not all of you are
+filmmakers or media people, so I'm not gonna take you
+through all these details. I'm gonna show you a few
+of the models which will be really helpful for you
+all. Alright. So let this cook, and now I'm going
+to present my screen finally so you get a complete
+idea as to what we are trying to do here.
+What we are trying to do, fellows,
+is this particular thing.
+1st of all, you tell me while these videos are
+getting made, what do you think is the exact difference
+between you and AI?
+Okay. Most of you are getting it right. Most of
+you are kind of not getting it, but that's okay.
+I made a diagram for y'all.
+AI is statistical pattern based contextual,
+and it is scalable while humans are, intuitive,
+emotional.
+We, are experientially. We learn from experience, and we attach
+symbols to everything.
+Now both these skill
+sets are complementary skill sets, but people lose their jobs
+because something
+which AI can do better, which is pattern based recognition
+or scalable,
+jobs. Alright? Our job as humans, if you want to
+save our job or create like a sustainable future is
+to focus on what our strengths are. AI is not
+emotion.
+Emotional. AI is not intuitive. Alright? It is, definitely smart,
+but not intuitive. We always have have an upper hand.
+The collective mean of bad ideas will in the end
+come out to be a bad idea only. Alright? So
+our job is to keep on feeding AI with good
+ideas if we want AI to be a good complement
+to us. Alright? So that is what it is. I
+don't buy to the fact that it is going to
+take over the world and everything. Nothing is going to
+happen. Nobody cares about AI in Amazon forest. Alright. So
+let's not get ahead of ourselves. It's a good tool
+to use. Alright.
+Definitely powerful, definitely can do a lot of damage,
+but then that's where you have to develop our humanness
+so we understand where the different core issues are. Alright.
+So that the thought
+are. Alright? So that the thought this is the thought
+process with creativity helps you to get to. Alright? So
+let's move ahead.
+I'll tell you about what I've done later. Alright. And
+all of these details, I'll tell you later.
+This is the 7 day LLM conversation, which I'm gonna
+share with you. Any which ways, I do a lot
+of podcast and,
+with lot of people from,
+Silicon Valley, people from,
+across the globe, and, we speak about AI and what
+they have been doing. I'll tell you all that later
+in which ways.
+Alright. Let's move ahead. What are we doing to build
+a complete a com very compelling story? Our objective has
+to be very clear. Alright? Then we are using,
+that objective to create an idea. Then we build that
+into a story, and then we optimize it using AI.
+You follow this framework, take a screenshot,
+and then you build good then you'll build good content.
+Don't make random content to chase people's dopamine. I'm not
+interested. Not anybody will be interested.
+Even YouTube is not going to monetize you if you
+automate the content.
+Alright? So let's move ahead.
+The process that I'm following,
+or I'll tell you through the entire filmmaking process in
+which you'll definitely have fun.
+Industry, what we do is we follow a workflow where
+it's called the 1st process that what's what we are
+doing right now is the pre production.
+We have an idea. We were building that idea. That
+entire script is made.
+Then that script, we call a writer. The writer make
+sure that it takes
+7 to 10 days to build a script if it's
+an ad script. If it's a movie script, then the
+writer will take a year or something like that. So
+then the writer comes to us, then we build it
+into a screenplay. What exactly is a screenplay?
+You write exactly what you see on the screen. That
+helps you build into build a proper budget.
+Alright? You can budget out the entire script. We take
+that script, and we take the we take that screenplay
+and take that budget
+to the brand manager if it's an ad or to
+a producer if it's a movie. Alright? Then the producer
+or the brand manager
+sanctions some money to us based on which we call
+in multiple departments like camera, light, hair, makeup, actors, location,
+assistance, catering, etcetera etcetera.
+They all come on the shoot and we start shooting.
+Alright?
+Then we get those clips in our hand, and we
+move into the postproduction where we bring it all together.
+This entire process, if it's an ad, it generally takes
+a month or so. Or if you're doing a high
+level ad that like we do. Or if you're making
+a movie, it takes few months or sometimes years. Alright?
+What I've done, I've optimized my company
+in terms of
+putting AI into multiple of these elements, keeping the top
+line workflow the same. But when it comes to hiring
+the writer, what I do is make sure that I
+use these LLMs. I customize the LLMs to give me
+a script. Then I move to the production phase where
+instead of having the hiring a storyboard artist, I I
+use these diffusion models to create images.
+Then I took this take those images to create a
+video, and then we put it all together with multiple
+of these edit tools. Today, I'm gonna show you an
+agent, but you can basically get into downloading CapCut,
+Final Cut Pro, which you see, DaVinci Resolve, VN editor,
+Filmora. There are many such editing tools.
+But I suggest to make the editing process manual because
+that's where the film comes in properly. So the top
+line thing which I wanted to tell you is that
+I'm using the same workflow in my AI part of
+my company as well. Alright? So I hope that is
+very clear.
+Now
+before we move ahead in building images and making it
+into a very,
+into a workflow of sorts where,
+we, 1st of all, build images, then we move into
+a video.
+I want you to decode this particular image from 1
+of the properties that I've been working on called as
+ancient Indian billionaires.
+Tell me, what would be the prompt behind this image?
+Now don't tell me don't take a screenshot and then
+come up with a prompt. Think about it. What can
+be the prompt?
+Tell me in the chat.
+Okay. What about this
+1?
+Alright. And what about this 1?
+You can't type in, like, golden people standing with a
+black,
+black helmet
+in a golden environment.
+You won't get this. The idea of
+these diffusion models is, which I am now telling you,
+is very important to understand that it works on a
+lot of textual context.
+Me and you are having a conversation right now. You
+are looking at me while I'm speaking also, but you're
+also looking at my hand gestures,
+my, general microexpressions,
+and subconscious
+vibe that people keep on talking about. That AI can't
+understand. You have to have a very deliberate
+prompt.
+Now I'm seeing most of you have typed something in
+the in the chat box. It's not it's not exactly
+going to lead to this particular image. So I've devised
+a particular prompt method,
+which you can use. Alright? Which is called as the
+master prompt method where you have to add an emotional
+tone, a visual reference, the subject composition, lighting, and the
+camera setting. Alright?
+If you put in all these details, you'll get the
+image which you exactly
+want the outputs to throw at you.
+I hope that is very clear for you. Alright. So
+make sure that this is something which you follow. Feel
+free to take a screenshot right now. Now let's build
+a particular image from our particular Kage.
+Kage? Yeah. The Kage ad that we are doing. Alright.
+Let's build a particular image. Now tell me in the
+chat, what is the emotional
+tone
+of our Kage ad? What is the emotional tone? Like,
+the previous ad was mysterious visual documentary style. What can
+be the emotional tone for our Kage ad, the pizza
+ad?
+Dark. Okay.
+You wanna do anime style? You guys wanna do anime
+style?
+Yeah. Okay. Dark. Okay. Dark. Mysterious is good. Some of
+you are getting it right.
+Dark
+mysterious.
+Mysterious
+imagery
+like
+now what is the different the visual reference? Like, mean
+visual reference can be any movie.
+Can you think of any movie which has ninja in
+it?
+What do you think? Tell me in the chat.
+Like, ninja
+movies.
+If you type Kung Fu Panda, then, it will be
+in the 3 d anime zone.
+Alright. Like,
+ninja movies.
+Okay. Enter the dragon.
+Ghost of Tsushima is really good. We are a ninja,
+ninja, like,
+ghost of
+Tsushima
+Imagery.
+Okay?
+Shogun is also good. Probably, Shogun.
+Ghost in a Shell is also good, but that is
+a separate anime style. Just stay close to the style
+of see, right now we have ninja movies, so the
+diffusion model will understand. Then Ghost of Tsushima is, actually
+a really good, but it's still 3 d. Then Shogun
+live action.
+So I'm gonna keep the options open here right now.
+What is the subject? What do you see? Like, for
+example, in that entire scene, what do you see happening?
+Probably
+have
+2
+ninja leaders,
+1 in a black costume
+and 1 in
+a red costume
+on a Japanese
+rooftop
+or probably,
+New York streets, something on those, like, New York streets
+rooftop. What do you guys think?
+Slicing a pizza. Nice. Kevin has given a nice idea.
+Yeah?
+On
+a okay.
+The Tokyo rooftop. Okay. Let's do a Tokyo rooftop.
+Slicing
+pizza
+with black
+olives
+and,
+red chili
+chilies,
+eating
+it together.
+Okay, eating it together
+in
+the midnight.
+Alright? In the midnight,
+probably have,
+and truffles also. Okay. We'll add truffles in the midnight,
+and, lighting is the midnight, any which is so we'll
+handle the lighting. Shot
+on
+short on, what is the camera setting? Shot on a
+film camera. Now if you are from the media industry,
+you can type in the exact camera. Like, I would
+go for an IMAX camera. Alright? So,
+I mean, why do we go for a cheaper camera?
+So what did we do? Emotional tone, visual reference, subject
+composition, lighting, camera setting. So deliberate prompting is this, but
+the job is not done yet. What do we need
+to do is take this, alright,
+and go to our chat g p t here. Okay?
+Can you build me a voice over,
+script
+for the Kage Pizza,
+ad with the fight between 2 ninjas,
+the red and the black ninjas,
+32nd of script only with the same story line that
+you have given in the prompt,
+and then just send me the voice over which I
+need to read. So what I'm trying to do is
+try to see I'm trying to see if a voice
+over can drive the entire ad. So let's go through
+the script. This becomes the script, basically.
+Alright? Now for people who are not understanding,
+what we are doing is we are randomizing
+the process,
+creating a lot of chaos, and then now trying to
+bring it all together.
+It might look random to you. We started off with
+a completely
+random idea,
+a thought starter, then 2 scripts were made 2 concepts
+were made or 2 roots were made.
+Then we made them into a poster, and then we
+made that poster into a video, which I'm gonna show
+that to you. But right now, we have to get
+into the heart of things by building the script. This
+is that process. Alright? So what do we have? For
+2 for centuries, 2 clans fought for 1 thing, power.
+The ninjas brought the heat. Okay? And the black ninjas
+brought the mystery.
+Then 1 night, they discovered something neither could defeat. Black
+olives, etcetera etcetera. The battle stopped. The swords dropped. And
+for the 1st time, both clans agreed on 1 thing.
+This is perfection. Kage pizza, the midnight slice,
+master the dark. So this becomes our script. Alright? Now
+what I'm going to do is give this particular chat
+g b t the prompt that we came up with
+and ask it to optimize it. I'll tell you how.
+Okay. I'm okay with the script for now. Take the
+below prompt that I've I've written and optimize it and
+make it more visually striking. Remove all inconsistencies
+if you see any, but don't change this drastically.
+Keep it a paragraph keep it shorter like I have
+typed it, typed it out. I want to go from
+image to,
+I want to go from text to images. So don't
+make the image. Just give me the text prompt. So
+what I'm doing is
+we have taken the script.
+We have put in the prompt that we had. Right?
+She re check this out. This was the prompt that
+we came up with. Alright? This was the prompt. And
+what I'm doing is asking ChargeGPT to optimize it. Remember
+the workflow that I told you? You think of details.
+You have to think of things,
+but you have to optimize it.
+You have to optimize it using AI. That is what
+we are doing. So we built a prompt definitely,
+but we are optimizing it. So now what we are
+doing,
+we took that prompt. We take this particular prompt and
+move to the wrapper. This is the 2nd phase.
+We have the script. We have a rough poster.
+We have the route,
+and we have the master prompt, which is very essential,
+which will define the visual theme.
+Now we move to the next phase. Alright? So drop
+in a heart and a thumbs up for all of
+you to sit through this chaos and now
+getting into the structured workflow. I hope you guys have
+understood it. Tell me in the chat if you have
+understood it. Heart and a thumbs up if you're enjoying
+the process.
+Michael is saying you're jumping too fast. I'm lost. I
+understand. It's a creative workflow process. I I can go
+slow,
+but
+everybody's time will be wasted. But simply put, I'll I'll
+in the end of this session, I'll make sure that
+I take you through all of this. Don't worry about
+it.
+Okay. Great. So let's move ahead and now go through
+chat g p go through Korea. Before moving ahead, do
+you wanna see the videos? Let's take a look at
+the videos. They look nice.
+Alright. So this is c dance 2.5.
+Let's take a look at the video.
+Master, what is this?
+Perfection.
+You are ready.
+What do you guys think? A complete ad.
+A complete ad.
+Awesome. Right? Great.
+So what we did is we,
+initial right now, what we are planning to do is
+go through a professional workflow of building all the images
+and then making a video because that's how professional workflows
+are.
+But the previous workflow that I showed you where we
+came up with a concept,
+then we build a complete poster, then we use SeaDance
+2.02
+0.5
+to build a complete ad. So, technically, your job is
+done because now you understand how do you create an
+image, and you understand how do you create a video.
+So good job because you are now leveled up. But
+this is the workflow that I'm showing right now is
+for people who want to get into the professional and
+the depth,
+of, things. Alright? So watch the other video.
+Now this is Sidan's 2.2.
+Let's watch this.
+You
+are ready.
+Master.
+Master,
+what is this? Perfection.
+You are
+ready. Okay. So if you observe,
+CRANDS 2.0 Mini, same model, but uses less credit, so
+the video is not that great. But this is the
+highest quality, CRANDS 2.5. So tell me in the chat,
+which 1 do you guys like though?
+C rounds 2.0 is also good. 2.5 is great, actually,
+frankly.
+2.5 is great, but good. I hope you have understood
+all of this. So any doubts, Rick, really pressing Outskill?
+I'll take 1 question then move ahead because I don't
+want you guys to get lost.
+Any doubt per se?
+So now what happens is when it comes to character
+consistency,
+I want you guys to
+learn that process, but, frankly, that's gonna take time. But
+for filmmakers out there, I'll quickly tell you. You have
+to make a character sheet.
+Can you build me a character sheet of the red
+ninja and the, right, and the black ninja? This character
+sheet should have all the details, like the close-up, the
+wide, and all the angles so that the diffusion models
+understand what it is.
+Create a video.
+Sorry. Create an image.
+Getting ahead of myself. Okay. So this process is important
+for character consistency. How do you get a character consistency?
+By building a character sheet, which chat g p t
+will do for you. Okay? Or any other diffusion model
+will do will do for you. So this will solve
+the doubt, but you have to take this go to
+c runs and attach it so that the entire character
+remains the same and mention in the prompt that keep
+the character same from this sheet. Alright?
+Now I'm not taking you all the details of it
+because not all of you are filmmakers. I don't wanna
+waste everybody's time. Alright? So let's move ahead. We what
+did we do? We optimized this entire prompt.
+We build this prompt here.
+We build this prompt here. Then we came to chat
+g p d and optimize this prompt. And now I'm
+going to teach you the exact diffusion model. So I
+come to Kreia again.
+This is the image generation here. You see the image
+generators here?
+So I come to image generators. Similar to the video
+generators, you have these multiple options. Check this out. On
+the right bottom right, you see the units. You see
+20. You see 9.
+You see 75.
+You see hundred.
+All of these are compute units. All of these diffusion
+models use. So the same prompt in a different diffusion
+model will look very and the image will come out
+to be very different. So your aesthetic
+is something which these diffusion models will define. To put
+it
+simply, I take 1 script and go to a cameraman
+and go to a cameraman a, cameraman b, and cameraman
+c.
+3 of these cameraman will shoot the same script very
+differently because their style is different, their lighting is different,
+their team is different.
+So these diffusion models also function the same way. Alright?
+So let's say, for example, this is chat g p
+t 2 model, the same model that built our poster
+in the chat g p t l l m. This
+is that particular model. If you go to Gemini, there
+is a small banana sign, Nano Banana Pro models are
+here. Check this out.
+Okay? So don't get confused. All of these wrappers provide
+you the same diffusion models.
+All of them provide you the same diffusion models. It
+completely depends on what use what complete interface you want
+to work with. Right now, I'm using Kreia because it
+is very simple workflow.
+There are multiple wrappers like that. Like, for example, there
+is Higgs Field.
+There is Higgs Field. Check this out. For people into
+the marketing world and cinemas,
+this is Higgs Field. The same wrappers are available here,
+but you have multiple presets.
+Not that they are building some new diffusion models. They
+have just made workflows
+which you have to use. Same as the case when
+you use a different wrapper called as magnific.
+This is magnificent.
+In the image generation, they also have the same
+models. Check this out. All these c g p t
+2 images here. C dream is here. Alright? So never
+let these AI companies fool you or confuse you. It
+is completely dependent on what you want to use. So
+I'm going to quickly take our prompt and show you
+these different diffusion models and how they function. So check
+this out. We are using Kreyad 2,
+then let's use ChargeGPT 2, Nano 1 Nano Pro, Nano
+1 Nano 2,
+nano 1 nano 2. Let's not do light.
+We can do c dream 5, which is a newer
+model, the same company which gave us CDance.
+Then Recraft is also decent.
+Flux is 1 of my favorite models.
+Alright. So I've I've chosen these multiple models,
+and I'm copy pasting the same prompt that we optimized.
+And let's select a vertical video, 9 by 16.
+Or do you guys wanna do wide? What do you
+guys wanna do? Tell me in the chat.
+Yeah. You wanna do wide?
+Okay. Fine, guys. Let's do wide.
+Okay. And then hit generate.
+Now you will see the difference.
+The same prompt will give you different outputs. Now Flux
+generally uses check this out. The compute units or Flux
+were 5. So that's why it generated an image very
+quickly. Check this out. This is Flux model. Looks like
+yeah,
+looks like some actor.
+This is Recraft.
+I don't know why ninjas are wearing hats.
+This is Nano Banana 2.
+This is Nano 1 Nano Pro.
+This is Kreia.
+So what did you observe in this?
+The less
+units it uses, the more it hallucinates.
+So if you want your model or if you want
+your model to adhere to the prompt that you have
+given, then only use chat g p t and Nano
+Banana only.
+They will adhere to the prompt that you want to
+do. Alright? Though that is something which you need to
+understand. And in Nano Banana Pro or in ChargeGPD, you
+can add your own product. They add your own face.
+All of that can be done. Alright?
+So which 1 do you guys like, by the way?
+Yeah. Nano Banana
+somebody mentioned Nano Banana Pro, the sword is broken. Exactly.
+Yeah. You have to regenerate, though. By regeneration,
+generally, it gets the right 1. So that's the problem
+of AI in which ways. Alright? So here, I hope
+you have understood we have optimized the prompt, and then
+we have used this particular
+model. Now let's move ahead and amp up the pace.
+So we like this.
+This is the entire script. For centuries, 2 clans fought
+1 thing for power, the red ninjas, the black ninjas.
+olives, etcetera, etcetera.
+The script is huge. So what we will do is,
+check this. Oh, yeah. I completely forgot. So this is
+the character sheet.
+You build a character sheet like that and put it
+in any of these, elements like a c dream, a
+c dance, and then it will build you a consistent
+output. Now that generally takes time. So like I said,
+I'm not gonna do that right now.
+Alright. So let's now
+take this particular script
+and
+put it here and tell it
+Using the below script, I want to now go from
+text to images. For each and every voice over, add
+a prompt. Make sure in each and every prompt, you
+add all the technical details.
+Do not miss out on the technical details at all.
+I just want to copy paste 1 prompt and generate
+the image.
+Make sure that the image looks visually striking, and there
+is coherence in the story line leading to the final
+end page of showcasing the pizza and the ninjas.
+So what I'm doing is I am building a complete
+prompt list. We have already made a master prompt so
+the AI's memory understands that this person likes the dark
+mysterious feel of it. He that person likes Ghost of
+or Shogun
+kind of series,
+and it's also given us all these details. Also, I've
+told it that I like IMAX camera.
+So now what I've told ChargeGPD that retain this technical
+information. Okay?
+Let's move ahead. And I've also copy pasted the script.
+So now it will give us a complete prompt list.
+Check this out.
+Now as usual, it is acting smart.
+What it is expecting me to do is use,
+it's saving its own credits by expecting me to copy
+paste this in every prompt. But I'm going to push
+it a bit by telling it to copy paste that
+in every prompt here.
+I asked you to add the technical details in each
+and every prompt. I'm not going to copy paste,
+manually.
+So what it will do?
+Chargebee generally does this because they want to save their
+compute units by themselves because I'm on a go plan
+here.
+So that's what they do.
+Yeah. So all the details have been added. See, check
+this out. All the prompts have been added here.
+So now what do we have? We have a complete
+prompt list where we can build complete storyboard
+based on the script. So for centuries,
+what will be the script? Then the red ninjas brought
+the heat, what will be the, visual?
+Black ninjas brought the mystery, what will be the visual?
+So that way, you build this entire prompt list and
+now use the diffusion model. So let's copy paste. And
+now tell me, guys,
+which model did you guys like? You like Kreia?
+You like Nanovananas?
+You like SeaDream?
+Which 1 do you like?
+SeaDream,
+9 0 1 and a 2.
+Charge g p t is doing a good job. Right?
+What do you guys think?
+Yeah. Let's keep all the models on and take the
+best from it. Generally, for you to have a visual
+coherence,
+don't juggle between multiple models. Like, you can But
+if you suddenly go from Nano Banana to a flux
+model, then there will be visual jump.
+So don't jump between like on shoots also don't jump
+between multiple cameramen.
+So stick to 1 diffusion model so the visual consistency
+is maintained. So that's 1 of the tip which I
+want to give you. Let's copy paste all the prompts
+and start building everything. I have not I've selected all
+the models anyway, so you get an idea. But, generally,
+don't do that.
+Okay. Copy paste this.
+So now you will see that we took some time
+in building the entire,
+script and coming into the flow,
+but building images is going to happen really fast.
+Get what I'm saying? So that's something which you need
+to understand. Spend a lot of time in scripting.
+At least 40 percent of your time go get into
+scripting.
+That's how you humanize the content.
+Make it better. Otherwise, everybody makes a good looking visual
+with a really bad story. That's what we don't need.
+Let's take the prompt number 6.
+I think it's going in the right direction. I'm kind
+of liking the details because next the next step is
+for us to
+move into the video generation. That's even more simpler. You
+just need to understand what video model to use. So
+I'll I'll show that to you any which ways.
+Swartz drop.
+The idea in the storyboard phase, like generation of the
+image phase, is to take in as many images as
+you want,
+because that is the base of your video.
+The more images you have, the better for you. Alright?
+So always keep that in mind.
+Nice visuals are getting made, guys.
+Look at this close-up.
+Crazy. Right?
+So like I told you before,
+you are understood. If I want to make this into
+a complete video, what do you guys think? What model
+should I use? Tell me in the chat.
+If I want to create this image into a video,
+I showed you that before.
+Correct. So if I want to completely turn this into
+a video, like, using 1 image and a complete edited
+video, I use as a. Now we will use a
+more professional workflow so you get an idea. Alright? But
+before going ahead, let's select the images that we like.
+Let them let them cook, to be very honest.
+Let them this doesn't look like an appetizing pizza for
+me at least.
+Okay. So definitely what we need so we have to
+start off by establishing the characters.
+So let's look at establishing
+2 menacing,
+characters. These were okay. These were just for us to
+test. Alright? So not really
+we're going to focus on them. So this is 1.
+This is 2.
+This is 3.
+This is 4. Okay?
+So let's select the 1st batch.
+Which 1 has the wipe?
+Do you think this has a wipe?
+Yeah. I think I also like this 1. So let's
+select this.
+Let's mark this as a favorite.
+Then,
+let's mark this as a favorite as well.
+Oh, this is more menacing. Let's take this.
+Okay. Black 1 looks, cool out. This 1 looks nice.
+Oh, this is okay. Both face off is fine. Then
+we move ahead and see
+both of them looking at a pizza.
+That's strange. The armies are thinking what the hell is
+happening.
+Okay. Then we move into
+making this,
+you will like this 1.
+Should we go for this 1? This is quite nice
+a pizza pie
+along with these 2 ones looking at it.
+You guys keep on telling me in the chat. I'm
+also looking in the chat.
+Whatever you guys like.
+You like this
+1? Don't worry about the character consistency right now. Understand
+the tools, your character consistency. Generally, you spend some more
+time. You sit with me for 8 hours. We'll build
+this into a crazy ad. Right now, focus on the
+tools and the entire process.
+This is a decent pizza pie. We have already seen
+this.
+ChatGibot is still making the image.
+This is also nice.
+Yes. Lakshmi is asking, yes. You can select images from
+multiple models, and that's the best part for using a
+wrapper like a because you get more options to select
+from.
+Hey. This is nicer.
+ChargeGPD is generally killing it with the images. Right? Like,
+exactly what prompt we want.
+ChargeGPD
+generally does a good job. Flux is also not bad.
+Look at the reality of this imagery.
+Okay. Then Kriya is okay. Generally, all of these models
+have got a pizza really nice.
+So let's select the right angle which will feel correct.
+This proportion is completely off. So I'm now gonna select
+that.
+Seedream has done a good job with the sprinkle of
+some nice
+greens. I don't know. But it's cilantro or something?
+I don't understand this image.
+That pizza is huge.
+This is nice, but the faces are all warped.
+Okay. This is good. Okay.
+Yeah. This is a good image.
+Now let's select this for example, or
+let's
+select
+this 1. Should we go for this 1?
+Somebody's saying I'm hungry. Yeah.
+Yeah. Same here. Quite like the pizza, actually. I've done
+a good job with the pizza.
+Okay. So this process, take it easy. Don't have to
+rush into things.
+Alright. Creativity generally requires a lot of patience.
+I'm sure most of you must have lost it, but
+maybe if you have lost it, creativity might not be
+for you. Or this workflow is not for you.
+I think
+the,
+yeah, this is okay. Not that great.
+This 1 works. This is okay.
+Okay. So we have selected more or less all the
+images.
+We've gone a nice, so what do we do? We
+have selected the images. We go to the assets here
+on the top right, and here we have top left
+and here we have the favorites. So check this out.
+This is our entire storyboard.
+Observe this. This is our entire storyboard. Like, for example,
+you start off with the face off between the red
+guy,
+right, and
+the black guy.
+The black ninja,
+Not the black
+guy. Right? Then we have okay. I think I like
+this 1.
+Great. So let's get going and build the video of
+it. Alright?
+simply put, I can just download all of these images
+and create a 32nd ad
+from scratch. So I'm gonna show that to you. And
+then and how do you do that? Tell me again
+in the chat.
+Tell me again in the chat.
+C does. Perfect. So it will create a perfect ad
+for us.
+We don't have to worry about anything. It will do
+the job.
+So that is something where you just download and attach
+the images and prompt it properly. So do you let's
+not do that. Let's do the other diffusion model so
+you get an idea. Okay. Let's say, for example, I
+start off with the red because currently, I am my
+red is my favorite.
+So turn this into a video. What I do is
+turn this into a video.
+if you want to get into the professional workflow, you
+need to understand different diffusion models. Now I've told you
+Cdance,
+alright, which will do your job, but it will consume
+a lot of credits. If you want to optimize your
+credit users, which means don't want to spend too much,
+understand the other diffusion models also. What do we have?
+We have a character. Alright. We have a ninja kind
+of a character.
+So for a character like that, I would suggest you
+to use a diffusion model, which is called as Cling
+3.0.
+Well, that is Cling 3.0.
+Yeah. This is Cling 3.0.
+That will also give you a 15 seconder,
+image video, but I'll tell you how do you use
+Cling 3.0.
+So this is 1 image.
+I can prompt Cling in multiple ways. Alright. So I'll
+show you how. I'll show you 1, and then I'll
+show you multiple others also.
+Super cinematic shot camera slowly moving ahead to the guy's
+face as he prepares for battle. People behind him are
+also getting ready.
+It should be have natural movements.
+Please understand this.
+When we created images, what did we do? We prompted
+heavily. We came up with a master prompt, optimized that
+prompt, chose different diffusion models.
+But when it comes to video generation, you don't have
+to struggle so much in terms of prompting.
+You have to just prompt what animation you need into
+Is that clear? You don't have to describe the image.
+Nothing you have to do.
+Just focus on what animation you you need similar to
+what I've done here. Alright? So keep the audio on
+so the audio will give some nice sound effects.
+6 seconds is fine for me, and I hit generate.
+Okay? There is now 1 more way to prompt this.
+So there is a super cinematic shot. I just have
+1 shot. But
+if I just type in
+cut
+to close-up of the character
+who is standing,
+and you see rage in that character's eyes,
+cut to camera zooms it into his eyes.
+Okay? So what I've done is same image,
+and I've prompted 2 different options for it. I'll keep
+it, probably 7 seconds.
+I've prompted 2 different options, which means I've I have
+1 shot, then I have a cut 2 shot, and
+I have 1 more shot of the camera going inside
+his eyes. I love that kind of a shot. So
+in 1 image, you can build multiple of these shots.
+You don't have to build separate images. So I hope
+that is very clear for you all. That same thing
+can happen in,
+another model,
+which is called as
+happy horse, which is crazy, which is also a very
+good model.
+Let's keep that on.
+Okay. So I hope that is very clear. So Cling,
+I showed you, and I showed you a happy horse.
+There is another model which is cheaper model where you
+can use
+Grok imagine.
+Alright? But the quality output is not that great. Or
+VO 3.1,
+the same Gemini, the same model of Google, which is
+available in Gemini, or if you use Google Flow, this
+is available here as well. But I'm showing you the
+most cinematic ones, which is Cling,
+SeaDance, and I showed you Happy Hobbs. There is 1
+more way you can use
+Cling.
+So you have a start frame where you have this
+red ninja.
+You can add use a Cling 3.0,
+and you can add an end frame also. So how
+do you do that? So you select the asset here.
+Now in front of the ninja, I need the ninja
+in the black costume, the actual black costume. So let's
+select this ninja.
+Okay? Now what do I do? I want a shot
+where the camera
+moves
+or pans to the right and re or pulls back
+and turns and reveals the black, the ninja and the
+black costume.
+So what do I do? Super cinematic shot of camera
+panning to the right
+and moving back and revealing the
+ninja in the black costume. It should look like a
+very cinematic shot.
+Alright? So I have done a start frame, and I
+have done an end frame.
+Alright? With that, I can also show you another model.
+So there is another model called as mini max h
+3, which is very newly coming. It came in last
+week.
+Same prompt can happen, but I'll give it a better
+shot.
+Super cinematic shot of camera zooming in into the,
+character wearing the red costume's eyes and opening into the
+character wearing the black costume.
+Okay. So that will be a nice cinematic shot for
+us.
+Check this out. So the 1st prompt was basic prompt.
+What was the prompt? Super cinematic shot. Camera slowly moving
+ahead to the guy's face as he prepares. Check this
+out.
+We have nice sound effects also.
+Now the next 1 where I told you that you
+can cut between the images,
+you can cut between,
+the prompt and have multiple cuts. Check this out.
+Cut to the close-up of this guy
+and cut to getting into his eyes. So getting into
+his eyes didn't happen, but you get the point. It
+added 3 cuts.
+Now we had the same prompt in happy horse.
+Cut to close-up and cut to getting into his eyes.
+Okay? So we have our shots.
+Next is what I showed.
+We go from the
+ninja
+on the left, the right to the ninja wearing the
+So it turned this into a black costume, which
+is not okay, but sometimes it hallucinates. You have to
+reprogram. But let's see if it is done.
+Okay. This 1, it's happening, but you can reuse the
+parameters.
+Alright? And
+don't morph the red ninja into the black 1. Make
+sure that the image that the camera moves dynamically.
+Okay? And I hit
+So how I hope you have understood how do you
+prompt. Now let's quickly build our complete ad. We have
+the establishment shot. Now we'll build everything else. Alright. Let's
+come here
+into the assets. We select our favorites.
+We didn't use this.
+We like this 1.
+Okay. So let's have 1 shot here.
+Now let's build this as 2 of these ninjas try
+to come together.
+ninjas walk close towards the pizza and look at each
+other friendly, cut to close-up of the ninja wearing the
+red costume, cut to close-up of the ninja wearing the
+black, black costume,
+camera just pulls out
+shows that both these ninja clans are happily
+eating the pizza together.
+That will be a really complex prompt. But
+for that, we will use Sidance 2.0
+that will do this complex job for us
+from this particular prompt
+and hit generate.
+Now let's move ahead.
+We have this short.
+Then what do we have?
+Then go to the favorites.
+We have this shot, which is a great shot for
+I'm just showing you how it's done. So next, you
+guys have to do it. This is also a great
+shot for us. So let's turn this into a video.
+Tell me what can be the prompt for that shot
+and which model to use. Tell me in the chat.
+Farin is saying this video generation is too detailed, which
+we were rather than entertain and cloud integration in more
+detail, showing detail workflow for executive reporting. Yeah. I think
+this workshop is not for you.
+You I mean, you feel free to log off. Don't
+worry about it.
+Use happy horse.
+Is it okay to change between diffusion models? Yes. Absolutely.
+As long as the thematic consistency tell me in the
+chat, but for what
+what model to use for these 2 these 2 ninjas
+eating and enjoying the pizza together?
+Yeah. Let's use
+if you need let's use a clean.
+That will do the job for us.
+Alright? Let's keep the audio on.
+Cinematic shot of 2 ninjas
+trying to, about to eat the slice of pizza. Cut
+to close-up of the ninja
+wearing the red costume, cut to close-up of the ninja
+wearing the black costume.
+Simple shot. And you have you hit generate. You can
+do the same with minimax halo model.
+We'll do a better job. So let's move ahead.
+Let's see our selected assets.
+This 1 looks even better, frankly.
+You're gonna do this?
+Then tell me the prompt. Tell me the prompt behind
+Tell me in the chat. I'm looking at you all.
+And what model to use?
+Feeding each other is good. Puja has given a nice
+idea. Okay? So let's do a complex prompt here. And
+for a complex prompt, I would suggest use a c
+rands 2.0 or 2.5.
+What is the complex prompt?
+Cinematic shot of camera moving closer,
+and, both the ninjas remove their mask, and each of
+the ninjas feeds each other happily. Yeah. Like, the black,
+costume ninja feeds the red costume ninja and vice versa.
+Make it a really happy kind of an end shot
+where all the other ninjas are are happily saying, yay.
+Something on those lines. Alright? And then hit generate.
+This will be a nice shot. Okay. So I've we
+have run out of compute units, but that's okay. You've
+got the idea.
+Let's see if the video can be made completely.
+K. Let's see if the
+okay. Let's use a simpler model. I think it will
+let's use a cheaper model here.
+Cling 3.0 might be cheaper.
+Yeah. Cling will do the job for us.
+Let's go to assets again.
+Should we should do a nice close-up of the pizza
+also because those will be nice cut frames for us.
+So let's do nice close-up. You wanna do this? Tell
+me in the chat.
+I like this 1.
+Let's do very, like, extreme close-up, nice, beautiful,
+shots of the pizza. Let's use a simpler model and
+a model which doesn't use too much of credits
+with this 1. Make this into a super cinematic close-up
+macro shot, a food shot, close-up of the food,
+ingredients,
+some nice steam coming out,
+makes it feel like hot fresh food. Should look like
+a food ad.
+And here, let's hit generate.
+Come on, man. Okay. Let's use a simpler model. Celan
+is just expensive.
+Alright. Flux, I haven't tried, so I'm not gonna use
+that right now. That's
+oh, come on.
+Let's see if any compute units are pending.
+Outskill is not letting me splurge tonight, but you get
+the point. Right? You get the point. Let's see if
+there is a cheaper model available.
+So that's how you
+basically decide,
+okay, Grog Imagine is damn cheap. Let's use it.
+I hope it helps us. Yeah. I think Grog Imagine
+no.
+That's fine. But we at least have all the clips
+in our hands. So let's now move ahead because we
+have a lot of clips in our hands. Let's take
+a look at the clips. Check this out.
+That'll be nice. Okay. Let's move ahead.
+We have had fun. Okay. Let's move ahead and see
+what we can 1 2nd. Let's watch this also.
+It's quite good a shot. Okay? So good. I think
+we have all the details.
+We have all the shots. At least get going in
+terms of the edit. Of course, spend more time and
+you add more shots to this. Right now, our units
+are over. So we'll try and figure something out. But
+I want you guys to learn 2 more things also,
+then your entire filmmaking process is over. The next thing
+what we are going to learn is how do you
+create a voice over
+from just the script. And next is the final and
+my favorite 1 is how do you create music? Alright.
+So you guys have to be very attentive right now.
+Let's go through our script. What is the script?
+This is our script.
+For centuries, 2 clients but this is too huge a
+script. I don't think I would like this.
+Reduce the script,
+below, but keep the context and the storytelling intact. Don't
+elaborate the script unnecessarily. It should finish out, very fast
+and make the script a bit more dynamic. Think like
+an award winning Super Bowl Super Bowl, writer.
+Okay. So what I've done done is told it to
+think like a Super Bowl writer, but it'll crunch the
+entire script
+for us. Okay. Great. So it has crunch the script,
+for centuries, 2 clans fought for power. The reds brought
+the heat. The blacks brought the mystery.
+Then came, the 1 thing, we don't need this line.
+We'll just take this 1.
+Then we will take, then came 1 night they couldn't
+defeat.
+Then we have
+black olives. We don't have to necessarily say black olives
+or something like that. The swords dropped 1 bite. This
+is perfection.
+Kage pizza midnight master.
+Okay? So I think we'll take this as the script,
+and now I'm showing you a tool called as 11
+Labs. Are you guys familiar with 11 Labs? Tell me
+Grueling process of creativity is about to get over. I'm
+sure you guys must have enjoyed. Some of you must
+have lost patience, but who have lost patience? I'm happy
+to have to have frustrated you, frankly,
+because that's what creativity is. That's how good creativity comes
+out. Alright. So for 11 laps,
+this tool is fairly simple. You can take the subscription
+of this tool where you can create,
+voiceovers. It sounds exactly like a a real human voiceover
+doing it, voice over artist doing it. You can create
+your images and videos also. Like, for example, you check
+this out. The images and video options are here. Alright?
+The same things which you see in other wrappers, ElevenLabs
+also offers, but slightly expensive here. Like, for example, check
+this out. You saw
+all of these c dance 2.5, c dance 2.52
+0.0.
+The same models are available here. So this is the
+concept of a rapper. They will give you all the
+details in 1 place. Alright?
+So we are not gonna use 11 Labs for this
+because 11 Labs
+for this is quite expensive. So let's use it for
+text to speech
+and just copy paste the text here. For centuries, 2
+clients fought for power, then came the 1 thing that
+neither could defeat. The swords dropped. 1 bite, this is
+perfection. Kage pizza, the midnight slice master, the duck. Alright?
+Now focus here. We have put the script,
+but what model to use? So on the right here,
+you see ElevenLabs v 3, ElevenLabs v 2, which just
+select ElevenLabs v 3. If you are doing something non
+English, v 3 is perfect. Also, v 3 is the
+newest model, so it will add more emotions
+to the entire script.
+Okay. Now you guys in the chat tell me, are
+we thinking of a male voice over or a female
+voice over or a very cringy
+Japanese accent kind of a voice over? What do you
+guys think?
+Let's do a Japanese accent.
+Yeah. Let's do a Japanese accent. Let's see if we
+find a Japanese accent.
+Let's see. Japanese English is there or not. So you
+just have to type
+and see clear Japanese accented English. Okay. Ken is giving
+us let's hear this.
+Hello. I am Ken.
+My voice is clear and has natural Japanese accent. Dry
+for us. Let's listen to this.
+Beaches are the Earth's way of painting happiness in sand
+and waves.
+Which 1 do you guys like though?
+Like a heavy samurai.
+Yeah. I I kind of buy what somebody is saying
+heavy samurai voice.
+Let's listen to
+let's try a Japanese voice, and let's see if it's
+taking a bit better.
+Let's try try Akira.
+So I've put Akira. I clicked on Akira here, and
+it will show here. Check this out. Okay. Now the
+best part will come. You can click on enhance, and
+the direction of the voice can also come in. Like,
+you an all comes in, or, for example, like,
+dramatic.
+So you can type in these details, and the voice
+over will take that effect.
+Okay? So this is how you direct the voice also,
+and then you generate speech. Let's listen if mister Akira
+has done can do it.
+For centuries,
+2 clans fought for power.
+Then came the 1 thing neither could defeat.
+The swords dropped.
+1 bite.
+This
+is
+perfection.
+Pizza,
+the midnight slice.
+Master the dark.
+Then came the 1 thing.
+Slightly turned Arabic. Right?
+Yeah. Slightly turned Arabic. Let's do something,
+like a funny,
+you know, like a game kind of a voice.
+Hyper
+game.
+Let's
+see.
+Let's try this 1.
+I
+think this might work for us.
+For centuries, 2 clans fought for power.
+Then came the 1 thing neither could defeat. The swords
+dropped. 1 bite.
+Kage pizza, the midnight slice,
+master the dark.
+I think this For centuries,
+dropped. 1 bite. This
+I think the 1st 1 was better, but that's okay.
+Just for the fun part of it, let's take this
+1. Alright? So you get the point. Right? You select
+the voice over which will fit our ad. So you
+can use 11 laps for that. So now you are
+Outskill in terms of understanding what audio to use. This
+is particular tool where you can clone your voice also.
+You can clone your voice. You have to read out
+a script, use a nice microphone,
+then you can basically also be a voice over artist
+and earn money, Alright? If your voice is better and
+good enough.
+Let's move ahead to the final stage. Now I have
+taken a subscription for you all because I know you
+guys like music.
+So I've taken a subscription, and currently, 1 of my
+client also is, wanting this particular,
+wanting some quick ads to be done. So I've taken
+a subscription of suno dot com where you can create,
+songs you just by adding a prompt. Now if you
+don't have to take a subscription, you can make 10
+songs, but you can't use them commercially.
+So for using these songs commercially, you have to take
+a subscription with some 8 dollars and
+it's quite decent, frankly. So let's prompt for what will
+be our ad. Like, for example,
+a pizza ad for a pizza called as Kage Pizza.
+It's specifically meant for midnight,
+it's called, the midnight slice
+where
+master the dark
+is what its theme is. We have 2 ninja clans
+fighting. Super high intense
+drum beats need to be there with some Japanese ninja
+beats,
+make it feel
+quirky,
+and, voice over also needs to be very quirky. I
+need a lot of beats in this.
+Okay. What did I do? Conversational
+prompt. And I have added the, I've added the details
+of,
+our brand being Kage Pizza because then it will clear
+the lyrics for us. You can also go advance in
+this by adding your lyrics of Kage Pizza here or
+any of the lyrics that you have in your mind,
+and then hit and then make your entire song. So
+for people who have been wanting to become a singer
+or writer, this is your way to become popular. Alright.
+You can also go instrumental.
+I have chosen the 5.5 because I have the subscription,
+and I want you guys to take a look at
+the highest possibility. This is not a sponsored post, but
+5.5 is really good. For people who are musicians here,
+it also gives you open files, which you can tweak
+according to what you like. So this is a crazy
+AI tool in itself. Now there is a way I
+use,
+this particular tool. When I generate the music,
+I look at the footage generated and then decide what
+music works for me. So me and you right now
+are going to do the same thing.
+Let's play the track
+and then decide what track works for us. So please
+focus. This is the final stage.
+I get pizza.
+Midnight.
+Nope. Too loud.
+Slice. 2 plans meet the roof, 1 slice then the
+stair, ninja dust in the air, hoo buggers awesome. Air
+mask on ice while keep tapping
+Master the dog. Take 1 more slice.
+Pizza fight. Let's master the dog. At midnight. Right.
+Clan red, clan black bow, drop their moves.
+Nice fight. Hey, pizza fight. At midnight. Alert. Alert. Extreme
+snack event. Is it pizza? Yes. And it's relentless.
+1 more chop. 1 more green. 2 ninja clans both
+say win.
+You get the point. Right? Do you wanna listen to
+the other 1?
+When the clock strikes 12,
+when your stomach starts plotting,
+when 2 ninja clans clash for the last hot slice,
+there is only 1 answer.
+Crimson clan flips from the kitchen door.
+Shadow clan slides across the floor.
+Sheridan sparkle sandals skid.
+Somebody
+yelled, protect the lid.
+But beneath the smoke and the flying cheese, a secret
+Start of the 1st 2nd 1 is better, I feel,
+but let's finally take a I get pizza.
+Nope. Too loud. Yeah. Okay. I think we'll take the,
+I frankly, I like both.
+But the start which can work out for our new
+our particular ad, this 2nd track might work out for
+us. So let's take m p 3.
+Let's download it.
+Yeah. Both Maruti is saying both are amazing. Exactly. Both
+are amazing. Alright. Good.
+Guys, we have finally reached the stage where we have
+and as for this workflow, alright, we have reached the
+stage where
+our preproduction production is completely done, and we have reached
+the final stage where we have to put it all
+together. So congratulations to all of you all. Right now,
+we will be using an agent,
+which will bring it all together, but don't expect it
+to be like a professional
+editor.
+No AI tool has reached there. But it will automate
+the noise for you. It will automate the entire noisy
+part of it, which means when you don't want to
+start editing, but at least it will line it up
+for you. So okay? I'm going to show you that
+particular agent. That agent is called as use cardboard.
+Okay. This is that particular agent.
+Decent agent. If you have a longer video, it will
+chop those small videos for you. I don't necessarily use
+it for my professional ad workflow, but
+I use it for my social media assets. If I
+have a longer podcast, if I have a lang longer
+conversation with someone, use card would generally chops it out
+for me, alright, with a prompt. So we're gonna do
+the same thing right now.
+Before that
+okay. Let's select a landscape.
+Before that, let's go through the footage and at least
+name something so that the model doesn't get confused. So
+let's start off let's give it the start 1st. Otherwise,
+the model will be like, what the hell is happening?
+Okay. So this can be a good start. This can
+be the 1st clip.
+Alright. Then we move into
+Okay. This can be the 2nd clip,
+then
+we can move into
+Okay. Yeah. Rest of I think rest of the clips
+we had to generate, but credits got over. That's okay.
+I think we'll try and figure it out from these
+ones only.
+So we take these clips.
+We we don't necessarily need the voice over because the
+music is generated really well. So we'll take the midnight
+slice,
+and then we put it here.
+Okay? What the agent will do, which will analyze all
+of these details. So and now we have to prompt.
+Taking the footage from this,
+I want to create an ad for Kage Pizza. We
+should start off with these 2 clans, the red ninja
+clan and the black ninja clan should be facing each
+other. Some nonlinear
+edit jobs need to be added of the close-up of
+the pizza from this particular footage,
+and then build it up according to the music in
+this particular,
+in this particular,
+added, files that I've given you. Make sure that the
+music does not end abruptly. Make sure that there is,
+a right buildup of the it should feel like the
+ninjas want to fight, but suddenly with the pizza coming
+in, they don't want to fight anymore, and then end
+with the high of everybody being happy. You can use
+the footage. Don't repeat the footage,
+but also don't take the mistakes in the footage. Also,
+make sure that it's nonlinear and chopped in a way
+where the story makes sense. So I'm just giving a
+conversational prompt here, and I'll just improve this prompt.
+The prompt is improved. Check this out. So all my
+bad grammar and my random
+a, e, u, all those details have been removed, and
+all these details have been added here. And it's also
+added few details, like, apply a consistent color grade and
+everything.
+So that way, finally,
+our job is done. We have done everything.
+Alright? So while this is getting cooked, I'll just quickly
+show you. On the right side is what the
+agent is reading the entire footage. On the left side
+is the footage, the music, and everything. And then at
+the bottom,
+the agent will start placing the footage and the music
+and everything together. Let's hope that the 1st cut is
+made better. If it doesn't, then we have to spend
+some time in creating the footage and everything, but then
+we are let's not waste time. I hope you have
+understood this particular workflow. I'm going to quickly also present
+the screen till the edit is happen edit is happening
+and show you all the details that I have been
+up to So you get an idea on what AI
+can do predominantly. So we we practice our creativity today.
+We saw that
+we all understood that
+understood 1 thing, but I'm just going to help you.
+I'm just going to ask that question to you. What
+do you guys think? Should you rely completely on AI
+for your story building? Tell me in the chat.
+No. Right?
+No.
+Don't rely on AI for your story building. If you
+outsource the capabilities, which which is our major thing of
+creativity as as bad as as it is, it will
+definitely
+definitely put you,
+or make you redundant. So do not do that. That
+is something which you should absolutely not do. Alright? This
+is the mantra. Please feel free to take a screenshot
+that you have to automate the noise. Whatever you do,
+product, service.
+Any product you take, any service that you offer,
+anything, you have to automate the noisy part of things.
+Like, you don't like, handling the marketing for the for
+your particular product or service, don't do it. Automate that
+particular aspect then. So if you don't like the packaging
+side of things, then automate that side of the things.
+So you focus on humanizing the product or the service,
+which means what?
+Make it better for the people consuming that product and
+service for you. For me, I make sure that I
+automate the scripting part of it. So whenever the 1st
+draft of the AI comes in, I humanize it by
+adding my lived experiences in it. That's how you make
+a unique identity for yourself, and then you are free
+to tell a story. So that is a mantra you
+need to follow. Don't end up automating everything. That is
+not going to help you at all. Alright?
+We have also studied the difference between AI and us.
+I want you guys to also subscribe to my newsletter
+where I speak about these things on how do you
+don't lose yourself when everything else becomes artificial.
+I've trained more than a lag and 0.5 professionals. I
+hope,
+you are also part of, the students that I've trained,
+so I'm happy to have shared this knowledge with you
+all. This is the snapshot of the work that we
+do. We have been part of the Balchanga Studios,
+where we have been part of making multiple Bollywood and
+Hollywood films, Netflix and Amazon originals.
+We do a lot of brands with a lot of
+Bollywood stars, and now we are servicing a lot of
+clients in the AI space.
+Some of these clients are these f 1, x service,
+BGMI, Access Bank, AppGemini, many other brands. This just looks
+There are other brands also, but this fit really well.
+That's why I made this into a PPT. But just
+to show you that it's not just creating 1 image
+or 1 video, you can build yourself a complete business
+if you use it correctly. And to use it correctly,
+you have to start off like this. Like, I must
+have spoken many philosophical things today,
+but, frankly, tell I'll tell you, these are the thought
+processes which are getting me these kind of clients. So
+make sure that you add more depth to your content.
+Otherwise, everybody will call you AI slob artist, which you
+don't want to become.
+This is 1 of the property. It's called an ancient
+Indian billionaires. Very soon, you'll start seeing a lot of
+things from this. It's a game film series,
+interactive art merchandise. You'll see some of the merchandise also
+coming in. Why I'm telling you all of these fellows
+is because in the AI world, you can take 1
+concept and transcend out of this rectangle. We are all
+stuck and consuming content.
+It's sort of like Walt Disney Studios where you can
+consume and enjoy the content, and you don't necessarily have
+to wait 10, 15 years because AI can fasten that
+turnaround time. So you can make take 1 concept
+and transcend it into multiple formats. So ancient Indian billionaires
+is that particular format. This is the series which I
+want you guys to watch. It's a micro drama series
+with InVideo I've been doing. Please watch it. It's a
+7 seasons. 1st season is getting launched. We have just
+released the episode 3.
+I do some of these podcasts for y'all,
+where you can have, this
+conversation. Like, I spoke to Agnies Kapilat. She stays in
+the heart of Silicon Valley.
+She's the 1 who, basically paints for Elon Musk and
+Boston Dynamics.
+She calls herself a propaganda artist because she she says
+that robots is the new future. They are going to
+rule the world. Alright. So I had a lot of
+debate. She's a very good friend,
+and, this conversation I'm going to put out next week,
+so feel free to subscribe to my YouTube, my LinkedIn,
+Instagram, wherever you can see this conversation.
+And I've also spoken to doctor Merit Moore. She's the
+1 who,
+is a ballerina, but also a quantum physicist. And she
+trains robots to dance with her. So these are the
+people who are doing it, making it big in the
+AI world.
+And I want you to also think creatively about your
+careers,
+because these guys are the ones who are actually the
+inspiration. So I put these conversations,
+which I have for myself for you all all to
+consume.
+So so, yeah, this has been the entire process. We
+also follow the preproduction, production, and postproduction, which I've already
+told you. We have seen the master prompt method,
+the foundation is completely built.
+And, yeah, we are in a very good space. Let's
+see if the video is ready.
+You no. The video is no. Use the track I
+have given you.
+Alright. I'm till the time this edit is happening, I'm
+also going to put in my links for y'all to
+follow and subscribe. But now is the time when I
+can take questions because edit is going to take some
+time,
+which means, like, 5 minutes. So I can take in
+as many questions as you have and also drop in
+all my links so you can follow. And in this
+link,
+you also have the 7 days LLM conversation. All the
+instructions have been put here. Alright? All the instructions have
+been put here, so you can,
+just ask me if at all you have any doubts.
+But you have to chat with the LLM for 7
+days. Make sure you spread it over 7 days and
+then find your origin to the point where you, in
+the end, ask it to give you a markdown file
+or a PDF.
+Attach that markdown file into the chat wherever you start
+having conversation or creative conversations.
+So the output will be according to what you like.
+Alright? So keep that in mind.
+Keep the same
+markdown file or all the details in the cloud memory
+or chat GPT's memory so that customize the LLM for
+otherwise, LLM throws everything random at you. You don't need
+that. Customize the LLM for yourself.
+That will really help you in the creative process.
+Cool.
+I'll just take in the questions.
+Yeah. The tools are quite expensive. Nobody use it deliberately.
+It will do a good job for you. Why do
+you need wrappers and other diffusion models when ChatGPD can
+do everything? Actually, ChatGPD can't do everything.
+ChatGPD can only do the image generation part of it.
+Then you have to add the MCP. But
+if you use the MCP, you don't have control on
+what model that MCP is using from any of these
+wrappers that we saw. That way, you'll end up wasting
+your credit. So no point. People will tell you that
+you can automate this, and I didn't use, I didn't
+use multiple tools. But, frankly, I tell you to break
+the process because you will understand more diffusion models coming
+in and juggle between different wrappers. It's better for you.
+Don't end up using an MCV. Of course, if you
+have a lot of money or a lot of credits,
+go for it.
+Can you please give us some tips to create dashboards
+and dynamic data presentation?
+Dynamic data presentations can happen in a tool called as
+Genspark, and there is Chronicle HQ, very good good tools.
+I use it for my
+clients. I'll send the links again.
+I'm in Dubai coming to India next month. Can I
+meet up with you? Of course, you can. Drop me
+a message on LinkedIn.
+Please come to our office. Our office is in heart
+of Warsaw Andheri, which is hardcore Mumbai. All the all
+the decisions of media are taken in that 10 square
+kilometers.
+How do you use Seedance, Cling to create SaaS tool
+interface, explanatory
+videos? That's a detailed question. Probably hit me up on
+my social media platforms, and then we can take a
+look. I wanna see if the video is ready till
+the time you share all the questions.
+Let's see if the video is ready.
+Yeah. I think the video is ready. You guys wanna
+watch it? Drop in a heart and a thumbs up.
+You wanna you guys wanna watch it?
+Let's go. Don't expect it to be awesome. Okay? But
+at least we have worked on it together, so we'll
+be happy looking at it. Let's go.
+when 2 ninja clans clash for the last last hot
+Crimson fan flips from the kitchen door.
+Shari can sparkle sandals skid.
+But beneath the smoke and the flying geese, a secret
+waits with perfect bees around and with it. Okay. Not
+bad. This is good. You guys liked it? Not bad.
+For what we did
+you guys wanna see it again?
+Yeah. You wanna see it again?
+Yeah. Let's watch it again. You guys spend a lot
+of time. Of course, you deserve
+this to be showcased again.
+Okay. Let's watch it again.
+when your stomach starts clapping,
+Crimson fan blitz from the kitchen door.
+ShadowClan
+slides across the floor.
+Sheridan sparkles sandals skid.
+waits with perfect
+I would have added more shots, but we are in
+a good space. Nice.
+Crazy. Crazy. Crazy. Good. Awesome.
+Awesome. With that, we have officially made a complete ad
+in an hour.
+Spending more time, of course, this will be polished, but
+I hope you have understood the entire workflow.
+I hope you have understood the depth of content is
+really essential. We spent a lot of time on the
+scripting. That's why at least we got a glimpse
+of something
+crazy that has come in.
+What are you asking? You didn't answer my question. You're
+asking me like,
+a jitter lover.
+I will share the video.
+Awesome. I'll just drop in my links again. Some of
+you have been asking. Great.
+Great. Awesome, Micah. I think we are done. If you
+guys have any pressing queries, if anybody has queries, feel
+free to curate. I'll take 2 questions, and then I'll
+log off. It's pretty late.
+Folks,
+like Shantanu just said, we'll take a couple of questions
+before we wrap up with this session.
+But before that, can everybody please put a thank you
+on the chat
+to show Shantanu how grateful we are for this amazing,
+amazing session?
+Awesome. It was crazy. All of you have been really
+interactive, so that's what drove me.
+Thank you so much, guys.
+Shantanu, maybe in addition to the questions, if you could
+also share
+some tips and tricks for how people who are just
+getting into the e s AI space for image and
+video creation specifically
+can maybe, you know, get better or implement
+their the the workflows that you just showed for their
+work in specific.
+So what's happening is many people have been, focusing too
+much on the tools. I keep on telling people that
+focus on the fundamentals that I spoke to you about.
+Like, focus more on brainstorming. Like, you start off by
+not going to the LLM.
+You start off by thinking about your,
+you start off by thinking about an idea, however bad
+it will be, then move to the LLM. Elaborate the
+idea. Spend your time, make the poster of it. Alright?
+Then take a call if it's working, not working. You
+have to break down the entire process and spend a
+long time in building the blueprint.
+When you think of a product or a service,
+you don't necessarily quickly launch it. Right? You spend a
+lot of time in thinking if that product will work
+or not or if it's you are liking it or
+not. So spend more time in the preproduction
+because AI handles the production part of it really fast.
+Even the edit you saw, it happened in few minutes.
+scripting focus on the scripting and making good concepts. And
+then if it's AI or not AI, your concepts will
+fly.
+Yeah. Completely agreed.
+Folks, I am also
+launching a poll,
+for the CSAT of the session.
+It would be amazing if we take this feedback extremely
+seriously
+take a minute
+to fill up the poll. You should be able to
+see it in just a minute. Oh, yeah. I don't
+wanna take a look at that because it generally
+it's very scary. It makes me feel like,
+I'm in, some examinations. I'm not gonna look at that.
+Please give me a 5 if at all you don't
+give me a 5. I I understand many of my
+professors did not. So no problem. Awesome. Great. Thank you,
+Micah. Is there anything else I can do? Thank you
+so much, Shantanu, once again. Awesome. Bye. Bye.
+Bye,
+all.
+Alright, folks.
+So before we begin, we have 1 more session,
+for today. And before we begin with that session,
+do you does everybody want a break, a quick 3
+minute,
+5 minute break? Can I get a yes in chat?
+Yes?
+10 minutes?
+Okay. I think we have only 1 more session, so
+let's take a quick 5 minute break.
+I will bring back the Pink Floyd since all of
+you love it so much.

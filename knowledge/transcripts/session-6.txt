@@ -1,0 +1,3532 @@
+End up learning automations from you in the session.
+Absolutely.
+Let's get started. Are we good to roll, Fani?
+We are. Folks, are you all able to see Akhil
+and hear him well?
+And, yeah, we will go slow. I already asked Akhil
+to keep the session slow because a lot of majority
+of the people here are not technical people, but all
+of you will be mind blown once you see the
+automation
+getting built up. Yes. Akhil, over to you. Alright. Thank
+you so much for setting the stage. Hello, everyone. How
+are you all? How's the energy in the room?
+Great. Brilliant.
+Fantastic.
+Okay.
+Awesome.
+Alright. Okay. Couple of quick things before we get started.
+I run on 2 rules. Number 1,
+I am a person of
+questions, so I ask a lot of questions. It could
+be as simple as yes, no, maybe, or it could
+be as complicated as demanding your 1 word answer from
+you. Right? Because I believe asking the right questions is
+where the actual learning is. Number 2. Rule number 2.
+I want all of you to be of with the
+same energy and enthusiasm and the spirits across the next
+1, 1.5 hour. So we'll be able to absorb as
+much as we can with regards to the world of
+automation and see how we can apply,
+where we can apply, and how are we going to
+solve a brand new use case. Are you all excited?
+Yes?
+No. Maybe.
+Alright.
+I will try to ensure your questions will be answered
+during the session. But, again, know that given the volume
+of questions that might come in, it might be hard,
+but we will I will ensure to keep a tab
+on it. Definitely.
+Yes.
+2 rules. Absolutely, Daniel. Thank you so much.
+Great.
+Alright. Let's get started.
+Let me start sharing my screen. Give me 1 2nd
+here.
+I'll be moderating the chat
+in between, so
+that should be fine. Let me
+share.
+Why
+is
+it
+can
+you
+see my screen?
+Yes. No. Maybe.
+Started. Great. Let's get
+the ball rolling.
+Awesome. Fantastic.
+Okay. Now
+as I said,
+I run with a lot of questions.
+So my 1st question to all of you, I'm sure
+you already know about this, but I just wanna be
+ensuring
+that everyone is on the same page.
+What is
+LLM?
+What is LLM? I don't want large language model as
+the answer.
+What do you think LLM is according to you?
+Very interesting answers coming in, everyone.
+Rain.
+Lot of data.
+Very interesting answers coming in. Analysis.
+Comms tool. Okay.
+Database.
+Next.
+Thinking process,
+engine,
+automation, anatomy. Wow.
+Very interesting jargons
+are coming in the chat.
+Memory.
+Okay. All of
+answers are closer to each other, not completely correct, but
+let me give you the straightforward definition of what is
+an LLM. Right?
+LLM
+in its simplest
+form.
+The most
+actual
+truth about LLM is
+it's
+world's best
+next word
+predictor.
+That is start and end of it.
+Right? What do I mean by that? So let's say
+if I ask you a question, what is the
+capital
+of France?
+Capital city of France.
+What is the capital city of France, everyone?
+Hello?
+Great. Yes. Absolutely.
+So how does this LLM understand this particular text? Because
+computers don't understand or machines don't understand English. They only
+understand numbers.
+So 1st,
+just like as humans so what we do as humans,
+we kind of understand, okay, what is the subject? What
+is the object? Is it a question?
+What is what is the question he's going to ask?
+So we are going to gauge the relationships
+between
+couple of things or entities of this particular
+statements or these words in order to make some sense
+out of it. Right? So what happens here with regards
+to LMS? LLM before it understands this, it is going
+to convert the same numbers
+into something called as tokens.
+Something called as tokens. Tokens is of varied length and
+size
+that just represent the numbers
+or the words of that particular statement.
+Right? As in these are the tokens that is corresponding
+to the word that we have here or the statement
+that we have here. Now LLM is going to do
+the same operation
+of understanding
+the relation between the words here
+and how things are going to work, what is the
+question, what is the subject object, etcetera.
+Once it understands, it is going to in the next
+step,
+in the next step, it is going to generate
+1 word at a time.
+Right? That is
+b.
+And then once it understands the 1st if it predicts
+the 1st word that is going to form a sensible
+sentence, it is going to start predicting 1 word at
+a time. It is like the capital,
+and then
+predicting the next word,
+the capital city.
+And then after a bunch of iterations,
+you will see an answer,
+a full blown answer coming from
+LMS saying that the capital city
+of
+France
+is Paris.
+And, again, it is going to, again, generate a bunch
+of statements right after that in order to ensure it
+is going to give an answer that is
+much more satisfactory.
+Right? Is that clear everyone with regards to how an
+LME is going to work? Yes, no, maybe?
+Straightforward.
+Right? If you already know, consider this as a refresher.
+Right?
+Now
+in the same lines
+in the same lines.
+I'm gonna ask what is an agent.
+Good morning, everyone.
+I'm sure you have heard about this
+a lot of times.
+Someone says James Bond. Okay.
+By day days on terminology, it's a chef. Okay.
+Worker,
+employee.
+Subset of LLM. Alright.
+Tool,
+instructions.
+Very interesting.
+Task performer.
+A script that follows the instructions.
+Great. Alright.
+I think that is
+kinda clear,
+but let me ask you this question
+before I give an answer to this.
+Is Chad GPT
+an agent
+or LLM?
+LLM. LLM.
+Fantastic,
+everyone.
+For all of you who said it's an LLM, very
+good very good answer, it's a wrong answer.
+Congratulations. You've said a wrong answer.
+Right? Why?
+Let's look into that.
+An agent
+is nothing but
+an amalgamation of 3
+things. That is brain,
+which is l m in our case,
+and
+an ability to remember,
+and a bunch of tools to act with. This is
+nothing but in a simplest form, in the most rudimentary
+form, an agent is.
+Right? So let's come to this question, and you have
+to
+give me an answer to this. My 1st question is,
+does chat GPT
+allow
+you to change models?
+Yes, no, maybe in its app.
+Like,
+g p d 5.55
+0.6, etcetera. Yes, no, maybe.
+Right? Yes. Fantastic.
+Does chat GPT
+remember
+your
+conversations?
+Yes. Well done.
+The 3rd 1. Yes.
+Whenever you upload a PDF or PPT or any markdown
+file, it is going to extract the information.
+Right? So it can give that information to LLM. Can
+I say this is a PDF extraction or document extraction
+tool that it is using
+by definition?
+And the same goes with microphone. If you just click
+on the microphone and start recording, it is going to
+convert that speech
+to text, which is again going to feed into the
+LLM.
+Correct?
+So, essentially, can I say these are tools it is
+going to use in order to give the data to
+LLM, which can take that particular information
+and give you back an answer?
+So, hence,
+in conclusion,
+ChargeGPT
+is an agent, not an LLM.
+It has been an LLM for the longest of time,
+but it has evolved into an agent as we speak
+today, so it can do more things for humans.
+Yes. So Charge Deputy is an agent. Are we clear
+everyone?
+No.
+Now I want to isolate
+or understand or make a table or form
+on
+a bunch of things.
+So let's try to understand
+when to
+use an LLM
+or what is the use case of an LLM,
+and what is the use case of an agent.
+Awesome. Now coming back.
+Can I say LLM,
+by its
+very own nature,
+has the ability to understand the natural language of humans?
+Yes, no, maybe?
+By its very own nature has ability to understand and
+interpret the human language. Correct?
+Yes. Alright. So natural language processing
+is part of it.
+Can I say that's that goes same with even for
+an agent?
+It's not a differentiation factor.
+So when do we use an agent then?
+Can I say you will use an agent when you
+need an ability to remember your conversations,
+that is memory,
+or an ability to act using some tools? Correct?
+So
+we will use an agent when you need memory, number
+1, or
+or
+you need
+some tools to activate.
+Right? But when will we use an element in that
+regard?
+So let me put these operations and tell me if
+this is sounds similar.
+Right? You have used chat GPT to summarize a long
+text. Yes, no, maybe?
+Awesome. Great.
+Can I say you have used tragedy to say, hey?
+Whether this belongs to that topic or whether this belong
+to this topic. This or that?
+Yes. No. Maybe. So is it more it's more like
+a classification also?
+Alright. Great.
+Can I also say you have used Chargept
+to generate
+an information out of the fly out of the blue?
+Basic response.
+Can I also say your views, strategy, to translate
+from 1 language to another language?
+And what is the another pattern that you always use?
+Transform.
+What do I mean by transform? Convert this particular paragraph
+into poem.
+Make this a birthday wish, much more poetic.
+We have used all of that.
+So these are the ways we use an LLM. Correct?
+Which is the Charge GPT model.
+So whenever we have these use cases,
+whenever we have these use cases,
+alongside understanding a natural language, that hint that should interest
+towards using
+LLM by their definition.
+Is that clear, everyone?
+So this is a table that we will keep referring
+back to whenever we need when it when we go
+into the world of automations.
+Are we good with a bunch of refresher
+things so far?
+Should we move ahead to the next set? Yes, no,
+maybe? Directly dive deep into the bowl of automations.
+Drop hundred in the chat.
+Let's move into the automations.
+The 1st question
+before we begin.
+What is automation according to
+you? What is automation according to you?
+Process flow, speed,
+done without
+human intervention. A series of steps that happen automatically.
+Run on its own.
+Replacing manual task.
+Repetitive task done. Okay.
+Magic.
+Very interesting. Okay.
+Alright. Yes.
+A series of steps,
+well known,
+well defined.
+Run
+24 7
+with minimal human intervention
+is a basic or a straightforward definition of what is
+an automation.
+Now under automation, there are a lot of tools.
+The tools in the likes of
+Zapier,
+make dot com,
+Lindy,
+Power Automate,
+and then we have anything. Right? There are a lot
+of tools out there that can help us all the
+same problem.
+But
+today
+today's discussion
+is primarily around
+n 8 n.
+Fun fact about n 8 n, it is
+an abbreviation
+or a short form of the word called,
+which
+if you just look closely, if you remember remove these
+8 characters between
+and then replace it with the numerical 8, it says
+n 8 n. Right? Which is again
+which is again
+another abbreviation
+of the word.
+Node
+based
+automation.
+Right? Node based automation. What does that mean? It essentially
+means that
+all the automations that you do inside anything
+are nothing but a bunch of nodes connected together to
+solve a problem in unity.
+Are we clear, everyone?
+So far so good?
+Right? We will get into what are nodes, what are
+other things. But before we move into the world of
+automation, it is important for us to understand the principles
+in the motion that will drive
+the outcomes of any automation. And this is this holds
+pretty much true for all the automation tools across. Now
+to to kind of drive that particular
+example or that particular principle out there, let me give
+a relatable,
+you know, situation.
+That is let's say if I'm asking 1 of you
+or you that, you know, that you're listening
+to draft an email
+to probably say funny saying that an Indian class is
+awesome.
+Now can I say
+my ask or request of this particular
+action to you, can I say, will act as a
+trigger for you to take this action? Yes, no, maybe?
+My ask or request
+will be a trigger for you to take this action
+to open the Gmail app, click on the compose button,
+and then probably draft in an email.
+Correct? So can I say, when I ask of you,
+the 1st thing that you will have is trigger,
+which will make you process the information that is, you
+know, received from my end
+based on which you will act?
+Correct? This is exactly the flow that we usually have
+for any single thing that I want you to do.
+Can I say in that logic,
+every single action that we are going to perform always
+starts with the trigger?
+Always have we have a trigger before we act.
+It could be a time based trigger. It could be
+it could be a lot of things.
+Right? I'm gonna get into a bunch of, you know,
+triggers that we have.
+No. So this is for a physical world. But in
+when it comes to automation, we are trying to follow
+the same principle in motion.
+That is how do we
+understand what is a trigger given a situation
+and then use that exact
+same trigger to capture
+and then kick start the workflow
+or the word of automation.
+Right? So now
+there are a lot of automations.
+There are a lot of triggers.
+Now today, we are going to learn
+triggers that are much more Pareto principle driven. How many
+of you know Pareto principle?
+Pareto principle states
+that
+again, I'm giving you my derivative answer of that.
+20
+percent of the work
+will be done,
+or 80 percent of the work will be done with
+20 percent efforts.
+And we're trying to nail this exact same
+policy or this particular
+principle that stays. Today, we are going to learn those
+percent
+of nodes
+that will get you a mastery of
+80 to 90 percent because it's impossible for me to
+cover everything in a span of couple of hours.
+Right? But I'm going to glee you with the fundamental
+principles of what are those 20 percent notes that you
+need to master
+or understand
+before you even touch the canvas to start building your
+own automations.
+Right? And this is called Pareto principle.
+Right? On that note.
+So the 1st bunch
+of category of triggers that we always usually have are
+something called as time based triggers.
+What do I mean by that? So time based triggers
+are nothing but that will run on clock. So let's
+say you have a habit of, you know, waking up
+at 9 AM and, you know, prepare your own coffee
+and then, you know, coming back to your couch, you
+know, reading a newspaper,
+and then probably highlighting them.
+Once that is done, you know, read your inbox of
+emails.
+So now here, if you see, as soon as the
+clock hit
+9 AM,
+there are a series of steps that you do autonomically
+autonomous as if like a robot.
+Right? Because that's a habit that you found.
+Now what is that 1st habit? It's like preparing coffee.
+And then what is the 2nd habit? Sitting on the
+couch. What's the 3rd habit? Picking up the newspaper and
+start reading it. 4th 1 is highlighting. 5th 1 is
+reading the inbox once everything is done. Now here, can
+I say the clock turning 9 AM is the trigger
+that is making you perform all the sequence of actions?
+Correct. Yes. So time based triggers are but nothing but
+running
+on a schedule
+as we need it.
+So whenever you want a bunch of triggers to be
+run on a schedule
+to automatically, you know, brief you to for tomorrow at
+every day at 9 AM to automatically, you know, search
+for the Internet on the top 5 AI news of
+the day and give you an email. All these are
+things that you can run based off time based triggers.
+Are we clear?
+Pareto principle is
+is just a principle, everyone. It's not a coupon code.
+Yeah.
+now the 2nd 1 we have is
+event
+triggers.
+Right? What are event based triggers?
+It could be an event that's happening somewhere in different
+app, somewhere in different place. For example,
+me asking you is an event
+of me asking you to perform a particular action.
+Correct? So even based triggers are of lot of types,
+which we will see as we move into the n
+8 and workspace or the canvas.
+But, essentially, there are 2 buckets only. 1 is time
+based, the other 1 event based. Now this event can
+happen in different parts or different places,
+which we are going to capture
+and then react. But these are, in a nutshell,
+the only 2 types of
+umbrella of triggers that we have in order to put
+forward
+into the motion of automation.
+Great. Now when it comes
+to the next part, that is process or act,
+can I say,
+me understanding the information or interpreting the information
+is also an action by its logic?
+Processing by itself is also an action. Right?
+Correct. So
+inside n a 10 on any canvas,
+only the 1st
+node is called a trigger node.
+Rest all of the nodes
+are called action nodes.
+Only the 1st node is called a trigger
+node. Rest all of them is called action nodes because
+they either
+process they either do conditional statements. They either
+have a lot of different things. So what are the
+different types of action nodes that we have?
+Let me try to address that here. Number 1,
+we have conditional nodes.
+What are conditional nodes? These are nothing but logical nodes,
+which are if else
+and or.
+Right? Some kind of a router logic if if there's
+any.
+Right? All these are conditional nodes that every that we
+are going to use in order to move the data
+from 1 node to another node. Are we clear?
+The 1st part
+yes.
+Are we clear until this point, everyone?
+Alright. Beautiful.
+Okay. Now the 2nd part or 2nd type of notes
+we have is called
+LLM nodes,
+right, which are or AI nodes, let me call it
+that way, which could be either LLMs
+or agent nodes.
+Right? Depending on which we will use. And the 3rd
+1 is in app nodes.
+What are in app nodes? For example,
+if I want to,
+you know, send an email through Gmail, can I say
+it's a process or an action that I have to
+drive
+through
+as 1 of the steps if need be?
+So it could be
+Gmail
+in sending an email
+action
+or probably Gmail deleting an email action or Slack sending
+a message action.
+Lot of things that you can do. Or, you know,
+Google Sheets.
+Google Sheets creating a row,
+deleting a row, creating a spreadsheet, deleting a spreadsheet. Like,
+a lot of bunch of actions that you can do
+inside an external app. So these are the 3 buckets
+of notes that we have with regards to action notes,
+and we'll be able to do a lot of things
+in
+underneath that.
+So far,
+Drop 200 in the chat if you understood so far.
+Alright. Okay.
+Now let's directly dive deep into the world of automation.
+We are done with almost all the theory. Let's get
+into the action.
+I would want for you to I would walk you
+through the platform
+1st.
+Once we've got a better hang of how things are
+working, what are the
+action nodes, what are trigger nodes, they will directly jump
+into solving a brand new use case.
+Let's move
+into anything.
+Give me 1 2nd. I will have to log in.
+2nd, everyone.
+I'm just checking in
+the login
+credentials.
+We are logged in. Yes. Great. Now
+this is the landing page of any 10 everyone.
+And, again,
+you can do a lot of things. So if you
+see, this is a typical workflow.
+And what every single part or an element here is
+nothing but a node doing a bunch of things.
+Right? You can do a lot of things that are
+in IT operations, security operations, dev operations, sales,
+and, you know, your own and engine workflows.
+Right? This has about 500 plus integrations as we speak
+today. They might be, you know, undermining that particular integrations
+part. I'm I'm guessing it's close to
+thousand to 1200. Probably the marketing
+team forgot to attach a copy.
+Right? Now if you see, for all the ones who
+are skeptical about here, Achilles, this enterprise ready, Here you
+go. Yes. It is enterprise ready, reliable sales, scalable, and
+secure.
+Right? And
+here is your
+proof of validity,
+AICPA,
+SOC 2 compliant, as well as GDPR compliant.
+So you don't have to worry about the data and
+all the things.
+Just in case if you were worried about, you have
+an option to self post anything as well.
+Right? But enough of the landing page, let's directly get
+into the
+and it didn't and it didn't
+was as a tool is generous enough to give you
+a 14 day free trial, right, for you to test
+the waters and see if it's the right fit. Right?
+Once you are
+once you create or register for for yourself,
+you'll be able to you'll be greeted with this particular
+dashboard or a home page. Now if you all you
+have to do is click on create workflow.
+Right. Great. Let me zoom in a little bit.
+Now the 1st thing 1st, everyone, what is the 1st
+step of a workflow?
+What is the 1st step of workflow?
+Trigger.
+All of you, good answers, everyone. Thank you so much.
+Congratulations.
+It's a wrong answer.
+It was a misleading question. What is the 1st step
+of any workflow?
+The 1st step
+the 1st step
+of any
+workflow
+planning
+or the steps that you would want to automate.
+It's a
+blueprint. That is the 1st step of any workflow,
+irrespective
+of which app that you're trying to use.
+What is the 1st step
+any
+workflow? What is the 1st step in any workflow?
+Now it's a trigger. Absolutely.
+It's a little word play there, but it is very
+important
+for you to understand.
+Right? The 1st step before you begin, you need to
+have a planning or step sorted,
+ideally.
+But when you start to begin, when you start with
+the workflow, the 1st step in any workflow
+is always a trigger.
+Is that clear?
+Great. Awesome.
+now if you click on this particular
+select selection box,
+you'll be greeted with these triggers
+or, you know, the options for these triggers that you
+can select. So 1st thing 1st, as we said, we
+are going to discuss
+a bunch of triggers
+as per the Pareto principle, which you will use most
+of the times.
+the 1st thing is trigger manually.
+No. Now this particular trigger runs the flow on clicking
+a button in an 8 and so if I click
+on this,
+unless I until I open an 8 and log in
+to that
+and come back to this workflow and execute this particular
+button manually,
+This particular workflow will never run by itself.
+So this is a trigger
+manual function.
+Right? So how did I add it? So if you
+just click on this add 1st step forward box or
+empty box here,
+you'll be greeted with this trigger menu.
+The 1st part of this trigger menu is trigger manually.
+The word itself says this will be triggered manually.
+There's nothing much that you can do about it here.
+let me write that on the board,
+or let's write it here itself. So 1 of the
+advantages of an item is you can always have a
+sticky notes that explains the node.
+Right? So if you click click on this add a
+sticky note button on the top right
+here, you'll be having a sticky note
+that says
+the types of triggers. I'm gonna write it down here.
+Number 1,
+manual trigger
+will only
+execute
+when you run
+manually.
+Right? There's another nothing
+you can do about it. These are the types of
+figures that I'm going to write in here.
+Now the next type of trigger that we're going to
+look at is on a schedule.
+So what is on a schedule? It says it runs
+the flow
+every day are on custom interval. Can I say this
+is exactly like our
+time based trigger?
+Great. Awesome. So here you can select
+to the seconds. Like,
+every 30 seconds, do you want this automation to be
+triggered by itself?
+Or every 5 seconds, every 1 2nd, every 30 minutes,
+every 5 minutes, you can define what is that interval
+with which that this has to run. So, ideally, like,
+let's say, if at every day, midnight at 0 minute.
+Right? You would want this particular automation to to get
+triggered. It'll automatically do it for
+you.
+Right? So schedule trigger essentially gives you an ability
+to run
+this automation
+without your involvement
+as soon as the clock hits a particular time. And
+you define that particular time given the use case at
+hand.
+Right? So the 2nd type of trigger that we've learned
+is on a
+schedule.
+We'll run
+the automation
+as per the
+schedule
+you have,
+regulated. Let me put it that way.
+Okay? Now
+is the
+schedule trigger.
+Now what is the 3rd type of trigger that we
+have?
+That we're going to see
+is something called as
+on form submission.
+It's something called as on form submission.
+Right? So this essentially means
+this,
+as a trigger, is going to give you an ability
+to create a simple form. Just like the way we
+create Google form, this node is going to create an
+ability to create a simple form that will collect something
+like name,
+email address,
+what do they think about that particular event, etcetera.
+So when will I use this particular note?
+When will I use this particular trigger notice? Let's say
+you are running
+a
+workshop, offline workshop, or an online workshop
+where you want to gather feedback from the people.
+Right? So let's say the name, email ID, and what
+do they feel about that particular workshop or an experience?
+Or it could be a survey.
+It could be a product improvement feedback. It could be
+any number of things as long as it deals with
+the form.
+Right? Can I say let's say if there are thousand
+people
+filling that form, it is impossible
+for me to actually manually check every single 1 of
+them and then actually make a decision on top of
+it? Yes, no, maybe.
+Right? Can I say that is an opportunity for me
+to offer automate
+as soon as someone fills the form?
+Right? If I can figure out a way where as
+soon as the someone fills the form, I should be
+able to make some decision whether this is a good
+feedback or bad feedback.
+We will leave about what actions to do later,
+but that is still an opportunity of window for me
+to play with automation.
+And that's where you will use this kind of this
+kind of a trigger where as soon as a form
+is submitted,
+do a bunch of triggers or do a bunch of
+actions,
+and form submission
+becomes an event.
+And this is 1 of the event based trigger. Is
+that clear, everyone?
+On form submission.
+It's an event
+that is
+based trigger
+to collect
+form responses
+and act upon
+whatever that action that you have.
+that is the 3rd type of trigger that we are
+looking at. What is the 4th 1?
+What is the 4th 1?
+It's
+on app event.
+On app event. Essentially, it means that this will run
+the flow when something happens in an external app like
+Telegram, Motion, or ATable.
+So what is on eve on app event? Let's say
+if someone,
+let's say, created
+a row inside a particular spreadsheet.
+Can I say that's something that you might have to
+track depending on a use case, whatever that use case
+is? Yes. No. Maybe.
+Let's say someone added a new lead into a Google
+Sheet. You would want to call them up. You would
+want to send them send them
+an onboarding email.
+An ability
+or someone else's action of adding a new row, can
+I say is an event for me to capture and
+act upon?
+Right? Let's say I'm sending let's say some many of
+your clients or when many of your colleagues are sending
+you emails that has action items.
+Can I say
+as soon as the email is received, you you would
+want to analyze that particular email and see which action
+is most important to you? Can I say an ability
+for me to keep an eye
+on my inbox
+to watch on every single email is also an event?
+Yes or maybe?
+Right? Exactly. So
+in app event
+depends on the app.
+It essentially captures
+the event
+as per the app in focus.
+It could be
+email in Gmail,
+or it could be message in a Slack.
+Are we clear with
+the 4 types of triggers, everyone?
+These are the 4 things that you would need to
+know that you will use most of the times
+with regards to playing with anything in and out.
+And the rest all
+are
+rest all are you know, you will use it for
+the advanced use cases.
+But as long as you are
+mastering over the foundations and you want to, you know,
+get more
+of the world of automation, these are a very good
+solid start.
+Right? In app event essentially means that to capture an
+event that's happening
+external to your n a 10 app.
+Right? For example, as soon as someone sends an email
+in their inbox,
+as soon as someone creates a spreadsheet in your Google
+Sheet, as soon as someone, let's say,
+messages you in the Slack. Right? These are an external
+app events that you want to be
+acted
+upon as soon as something is put in motion.
+Okay. So this is
+the types of triggers
+someone is asking to take a screenshot.
+Sure.
+Great. Now moving
+on. Moving on
+to the actual
+problem.
+We are done with a bunch of, you know, Canvas
+walk through. What are different types of triggers? What are
+different types of actions we have seen?
+Right? But let's get
+our hands a little dirty
+by
+working
+a brand new use case? Are you all excited
+for this, everyone?
+Do you wanna solve an actual pain point or an
+actual problem
+that is most real realist
+in its sense. Yeah.
+Wonderful.
+Drop 300 in the chart.
+Great. But for this activity, I need a bunch of
+I need all of you to wear
+brand new hats.
+Right? Not the learner hats, but I would want for
+all of you to wear,
+founder hats.
+Right? I want you to think like a founder.
+Right, Ankush?
+Yeah. I understood Ankush. Yes. Please don't spam.
+Great. Now
+here's
+the problem statement, everyone. Pay close attention to the problem
+statement.
+Now you are a founder. Okay.
+you are a b 2 c
+brand
+owner
+of a
+coffee brand
+named
+awesome coffee.
+Awesome coffee.
+Right? I hope the coffee is awesome.
+you have started
+b 2 c is direct to customer.
+You have started,
+let's say
+you've started about 3 months ago
+sold
+more than,
+let's say, 5000
+plus
+coffee packs
+or coffee bundles.
+Sold more sold to more than 5000 plus
+coffee lovers. Let me put it that way.
+Things have been going really good.
+You've been getting, you know,
+top of the charts revenue also as per the scale
+that you have started with and the revenue projections that
+you have.
+here's where things get interesting.
+You have been
+doing well
+with customer support inquiries for a while.
+With, like, there are only 2 people, you and your
+partner.
+Right? Who are who's actually managing this coffee brand, and
+it's pretty much good because you have been
+your coffee has been really good, and then everyone likes
+it. So there are hardly any complaints, and this is
+pretty much more manageable.
+at a particular season,
+at
+some day at some fine day.
+Your manufacturer
+of the coffee beans produced the damaged coffee beans, which
+resulted in a bad taste.
+You have received
+about
+thousand
+emails,
+right,
+to be resolved
+immediately.
+Why immediately?
+Since
+since your
+brand was really good and you had only less customers
+or less complaints,
+turnaround time
+your turnaround time to respond to customer support, you kept
+less than
+8 hours.
+Your customer support
+resolution
+time.
+Time you kept
+was less than 8 hours.
+And now
+1 fine day you had thousand emails
+that needs to be resolved immediately because you know the
+fact that the
+the similar patterns across the emails was
+the pro product has a very bad aftertaste.
+The coffee is not that awesome.
+Now my question to all of you, you have 3
+options here
+on what to react. But
+before I give you 3 options, how are you feeling?
+Everyone.
+Now you were a founder. Right? How are you feeling
+in this situation?
+Good. Okay.
+Distressed,
+concerned, anxious,
+hopeful,
+panic.
+Losing money.
+Pure.
+A bit panic.
+Ready to close the business. Okay.
+Okay. The 1st part the 1st option that you have
+ask for friends and family
+hold the fort.
+Right? Now the 2nd part
+that you have is
+immediately
+hire
+an agency
+resolve the emails.
+Again, it's gonna take a
+bunch of time. It cannot happen over a day, but
+let's assume within couple days, you'll be able to figure
+out, but they charge a bond.
+the 3rd 1 is
+you quit
+the business
+because it's no longer manageable.
+Which 1 will you pick?
+No quitting. Okay.
+2.
+Option 2.
+Paul, why where are you? Okay.
+Interesting.
+Okay. Very interesting answers coming in.
+Option 4.
+You saw that, didn't you? You saw that saw that
+too.
+Alright. Yes. We have the option for
+where
+we
+again, now we are going to see whether this is
+a possibility
+or not.
+There will be ifs and buts, but we need to
+check how much of this is is a possibility
+to see whether
+we can
+automate
+this process
+and resolve
+as soon as possible.
+Again, this is something that we need to check.
+We don't know. We might have to
+check and play with it.
+Now before we check
+and understand how do we automate, why
+this will be automated, and how this will be automated,
+it is important for us to lay down the sequence
+of steps
+that usually happens in a customer support,
+you know, process.
+Okay?
+Now let's see that.
+What happens?
+Where will the customer support flow will start? Can I
+say it will all start?
+It will all start
+with you receiving the
+customer support email
+in your inbox.
+Yes. It will all start with this process or this
+particular
+email.
+Right? Okay.
+Once this process or once you receive the email,
+usually, just to keep your company or the brand itself
+brand at the safe side, you always send an automated
+response.
+Automated
+response
+that says,
+hey. Thank you so much for writing to Awesome Coffee.
+We are working so hard behind the scenes to get
+this particular email resolved.
+Give us about 24 to 48 hours in order to
+get this done,
+and we will get back to you with the best
+of the details,
+helping you resolve your query and here so and so
+it is. Correct? This is a typical templated email that
+you receive
+that is either asking for anywhere between 88
+hours to 72 hours
+resolve
+the query
+while you sit anxiously on whether you'll get the refund
+on or not in the 1st place.
+Right.
+Now once an automated thing is in place, can I
+say this email behind the scenes will be assigned
+will be assigned
+to a customer support
+executive?
+Who will check
+who will check
+whether this belongs to a customer support or not in
+the 1st place?
+Because it could be related to operations. It could be
+related to so many things because
+customer support is the only email people will jump right
+at in order to solve or in order to get
+things these things resolved.
+Yes. Now maybe are we clear until this point?
+Once an automated response is sent, this email
+will be assigned to a customer support executive who will
+then check whether this belongs to
+customer support or not in the 1st place.
+If it's not, we will just straightforward
+ignore this particular
+We will straightforward
+ignore this particular email. We will not look into this
+at all.
+Only if it belongs to customer support, then I will
+give a benefit of doubt on, okay, what is the
+next step that I'm going to do? Correct?
+I'm talking in general. I'm not talking about my company
+I'm talking in general how our customer support will
+go.
+here again, coming back.
+Let's say if this belongs to customer support, now can
+I say the customer's executive will look into
+a bunch of things such as,
+the FAQ policies of the document,
+of the company
+or any company policies that will ground through the truth
+when should we give the refund, when should we give
+the, you know,
+returns, how do we look into the exchanges, how do
+we deal with the damaged products,
+etcetera, etcetera?
+Right? If need be, again, this will be escalated to
+human.
+Escalated to human if something is beyond the control of
+this customer support executive.
+Now can I say here, this is the this is
+the step where we interpret
+and process
+whether or not to, you know, respond
+here? Or in other words, we kind of see
+how much can I answer to the customer support query
+based on FAQs and policies? Correct?
+Everyone?
+Let's say if I figured out this particular email can
+be answered through the FAQs and policies,
+that's where this customer support
+person
+will
+send an email
+based on his or her knowledge of or the read
+of the situation
+to that customer
+saying that, hey. You know, here's what you are supposed
+to do. Send us the order details, send us this,
+send us that,
+and this particular loop will continue.
+Again, the customer will reply. Again, the automated response. Again,
+it'll be assigned to the same person or a different
+person, and the same process goes again and again.
+Yes. Are we clear, everyone? Did you understand that typical
+customer support
+flow in here?
+Drop 400 in the chat if you understood so far.
+Perfect.
+now that we've understood what is a typical customer support
+inquiry or a process will look like,
+this is where we need to stop and reflect and
+ask the right right questions
+to see whether this can be automated, or is there
+a possibility for us to offload this entire process
+to an automation?
+Right? Now let's go and start looking into this.
+Now the same action of you receiving the CS customer
+support
+email in your inbox, can I say this is a
+trigger in the in our particular automation flow? Yes, no,
+maybe?
+Is
+this a trigger?
+Correct. This is a trigger. Fantastic.
+Now if this is a trigger, what kind of trigger
+it is? We have learned 4 types of triggers here.
+What kind of trigger it is?
+1, 2, 3, 4. Which 1?
+4. Exactly.
+Because
+my app in focus is probably Gmail here. I need
+to check
+inside the app of Gmail
+how many emails am I receiving, and I have to
+act on every email that is received.
+Wonderful. So this is a trigger that I need to
+worry
+with an in app
+trigger.
+This is
+or let me write that processing here
+in a bunch of
+boxes.
+So this is an
+in app,
+let's say, Gmail
+trigger
+where we check on every email that is coming in.
+Now when we're trying to automate this process, do you
+think there is a need for us to send an
+automated response?
+What is the purpose of automation? To solve and, you
+know, send the reply or draft a reply
+as soon as we can. We're trying to aim it
+anywhere between 5 to 10 minutes of answer.
+Right? If you are anywhere responding in 5 5 to
+10 minutes, do you need an automated response that says
+we are going to answer in 10 minutes?
+No. Right?
+Exactly.
+So this is something that we'll not do not gonna
+do anyway.
+Automation is not going to do. Now
+this
+is assigned to us customer support executive
+who is going to classify whether this belongs to customer
+support or not. Correct?
+That is the step.
+That is the step in here.
+can I say this is a step that also needs
+an ability to understand this email? That means understanding the
+natural language.
+Yes, no, maybe.
+what is that particular thing that we'll have to use
+when we need a natural language processing,
+but we also need a classification.
+Which 1 will we use?
+Remember
+this table?
+Whenever we need a natural language processing,
+at the same time, we want to classify.
+We need to use LLM. Correct.
+We need to use LLM.
+So this particular step of
+understanding whether that belongs to a customer support
+email
+is something that I need to offload this to an
+Let me put that down here.
+So this is an LLM node
+that is going to help me
+classify
+whether this belongs to a customer support
+ticket or not or a customer support in general as
+a domain or not. Let's say if it's a no
+Let's say if it's a no, we will ignore.
+Right? If it's a yes
+if it's a yes,
+what should I do?
+Can I say this is where I'm going to interpret
+the image or interpret that particular email?
+This is where the interpretation starts.
+Now if you watch this carefully,
+watch this carefully.
+I need to interpret
+based on the abilities or the knowledge that I have.
+On top of it, I need to take some action
+also.
+I need to take some action also.
+Right? That means what is an interpretation process, everyone?
+Natural language processing.
+Right? This is a natural language processing problem. But I
+need to take some action also. Which 1 will I
+use now?
+Which 1 will I use now?
+We are going to use an agent because this is
+going to have a natural language processing,
+but it is also going to help us with the
+tools to act with.
+Yes. Clear? Everyone.
+Now all I have to do
+have an agent node
+that is going to interpret and act.
+Interpret and act.
+What is an interpretation?
+Interpretation is, you know, probably having FAQs and policies part
+of its prompt
+and probably use a Gmail tool
+to draft a reply.
+I'm not going to send it because it's AI at
+the end of the day. Right? I would want a
+manual human person to actually look into that email and
+then just send it across.
+Once my conference level of this, you know, drafts
+gets better, I will directly make this send a reply.
+Right? But can I say now
+I've completely figured out this load with bunch of a
+bunch of nodes,
+And we are pretty much done with the equation,
+Right? So if you look into this, I have remote
+automated response because
+we are, anyway, building an automation that will, you know,
+draft a reply within 10, 15 minutes.
+So why do we send an automated response
+saying that we are going to send
+a reply
+in next 10, 15 minutes? It's such a waste of
+Right? We can always use it. We can always not
+use it. Again, I'm trying to simplify the process around
+Right? So
+what are the typical typical nodes if you look into
+the overall?
+If you under there is a reason why we have
+started a discussion with element agent because
+only when you understand the distinctions on how these work,
+you'll be able to understand the signals on where to
+use, especially the world of automation.
+Right? You will get this whiteboard. You don't have to
+worry about it. But are we good until so far?
+Drop a 500 in the chat if you've understood
+the blueprint that we're trying to
+look into building this inside an item.
+Now let's start with the 1st ever
+let's start with the 1st ever
+action node. That is the Gmail trigger node. So I'm
+going to drop in the 1st ever trigger node,
+and this is where
+this is where
+we have a Gmail trigger. So I'm going to configure
+my Gmail trigger
+as the 1st trigger inside my.
+Let's look into how that happens.
+So I'm gonna search again. This is a brand new
+empty canvas, everyone.
+I'm going to add a new trigger node here. I'm
+going to search for Gmail because this is the node
+that we need to configure.
+Click on the Gmail.
+Now if you see under Gmail as an app that
+is supported by, you will only see 1 form of
+that is on a message received.
+On a message received
+is nothing but saying as on an email is received.
+Right? If I click on this
+if I click on this, you'll be greeted with this
+configuration
+window. Right?
+Don't get overwhelmed with a lot of moving things in
+here. The only thing that you need to worry about
+whenever you are connecting an external app, which is not
+in Aten,
+is to give
+Aten enough permissions
+to act on your behalf
+and the and, essentially, the email ID to guide guide
+it towards. For example,
+in this Gmail trigger,
+I need to give the n a 10 direction on
+in which email account or in which inbox it should
+keep an eye on. That only happens when you create
+a new credential
+and sign in with Google and give an attendee enough
+permissions that, hey. You're supposed to look into this particular
+inbox or associated with so and so email ID. When
+you give that particular action,
+when you give that particular action or log in, you'll
+be able to
+select that particular credential,
+and that is pretty much it. Is that clear, everyone?
+So when it's an external app,
+give an item
+an account in the direction on which email it has
+to use to act on your behalf. As simple as
+that is nothing more, nothing less.
+No. This is not chat GPT or Claude. This is
+just a Gmail we are trying to configure in an
+item to act as a trigger.
+1 more time, click on this drop down.
+Click on create new credential,
+and then sign in with Google.
+The moment you sign in with Google, save that particular
+credential. If you want, you can name that also saying
+personal account, work account, whatever that is,
+close it up. That is all it is.
+You can add multiple Gmail accounts, but you can select
+only 1.
+But you can select only 1. Right.
+Okay. So 1st thing 1st, a Gmail trigger is sorted.
+But how do we test?
+We need to test, right, whether this is working or
+not. For me to test and see whether a valid
+email is, you know, being taken into account,
+I'm going to send a Gmail. I'm going to send
+an email.
+I'm going to select my account,
+and I'm going to send a brand new email to
+my inbox. I'm going to say
+this.
+I'm going to say
+awesome coffee
+is not that awesome.
+Hello, team.
+Wasn't
+that awesome
+this time around
+for
+a new batch.
+I seek a refund
+keep things in awesome state
+as
+is.
+Any
+delays
+in the refund
+will not be
+so awesome.
+Looking
+to your awesome response.
+Thank you.
+Right? Okay, everyone.
+Now this is an email that I've sent that I
+want to send to the customer support.
+Now I'm going to send.
+They'll regret me, maybe get awesome coffee. Yeah. Yeah. Yeah.
+Absolutely. So this is an inbox that I've received
+on email that I've received.
+This is a test email again. If I execute the
+workflow, once I've configured
+my intent to look into this account, you'll be watching.
+You'll be seeing that there's a body of that email
+that is the top most recent email saying that, hello,
+team. Awesome. Coffee. Wasn't that awesome, etcetera.
+On top of it, you'll also see the subject,
+who wrote it, and to whom.
+Can I say this is more than enough for me
+to actually look into the email, analyze, understand, and then
+draft a reply back? Yes, no,
+maybe? Correct? Great.
+Now there's 1 more hack that I want to show
+to all of you. Right?
+Whenever
+whenever you do this testing, can I say you might
+have to send
+a lot of times these test emails
+to check whether this automation is working or not? Correct?
+Because every single run, whenever I execute the workflow once
+again, you
+either 1 another email to test, and then you'll probably
+have to send the same email again and again.
+In order to save a lot of time in testing,
+what you can do is
+you can click on pin this data.
+What happens within this data is
+this particular
+email that you have just now sent,
+right, and that is captured by anything here
+will be used across
+this particular iterations or testing
+because this is the data that it will run. So
+even if I run the fetch test event, this and
+it is not going back to my inbox and getting
+the latest email.
+It is
+rather emulating as if it is going back, but it
+is only going to return me the same output.
+Am I clear, everyone?
+Because when I'm in the when I'm testing,
+if some if I get some promotional email or some
+spam email into my inbox,
+right, that will ruin my testing progress, and all of
+a sudden, I see a different data. I want to
+keep everything in check. I want to have everything in
+control.
+Hence, I will pin this data.
+That way, the same email will be used across different
+types of testing,
+but and it then acts as if it is trying
+to simulate, as if it is going to my inbox
+and fetching the latest statement. But rather in practice in
+real realest of the sense, it is not doing any
+of such. It is rather just using the same data
+again and again. Are we clear, everyone?
+Where is the pin on the top right here?
+On the top right here.
+as per our whiteboard practice,
+we are done
+with this particular trigger.
+Can multiple emails be used for test? Only 1 email
+per node.
+Okay. Great. Now what is the next part, everyone?
+What is the next part?
+Can I say it's
+attaching an LLM node which can help me classify
+whether this belongs to customer support or not?
+Right? That's where I'm gonna use AI
+to my use.
+I'm gonna open a chat, GPT.
+Let me log in.
+Give me 1 sec.
+Yeah. This is where I'm going to use
+chat GPT.
+Right? I'm gonna say,
+I
+am
+I'm gonna select a model.
+Let's see if I can select a model in here.
+Why is it not showing me?
+Probably use an instant model.
+I'm going to
+I'll say,
+give me
+a dummy
+FAQ
+and company policies.
+Right? For an imaginary
+And then and then
+a prompt
+that I can use
+in LLM node
+of an 8 10 to classify
+whether an
+and its body.
+Belongs to
+Always use AI to build with AI, everyone. Is this
+clear?
+Click on enter. It is going to give me
+the answer. It is the FAQs and company policies.
+Right. Let it write.
+A dummy once.
+Now this is the prompt designed for a lightweight classification.
+You are an email classifier for our awesome coffee. Your
+task is to determine whether the incoming email is requesting
+customer support related to awesome coffee.
+A customer support email includes all these things. Do not
+classify this.
+Written exactly 1 word. Yes or
+no. Do not output explanation, punctuation, markdown, etcetera. Can I
+say this is straightforward, everyone?
+Ideally, in the realest sense, you'll be using your own
+company FAQs and policies later,
+but I've created dummy because it's an imaginary coffee brand.
+Right? Okay. Now
+what is the next step? I'll all I have to
+do is click on the plus part button here, and
+I'm going to use OpenAI.
+I'm going to use OpenAI here.
+When you click on the OpenAI as a button again,
+you'll see a lot of actions that you can see.
+You can see video. You can generate videos. You can
+delete a file, upload a file. You can generate audio.
+You can generate image, analyze image. Lot of things that
+you can do. But here, I'm gonna use something called
+as message model.
+Message model is nothing but talking to a model like
+GPT 5.54
+0.1 mini, 3.5,
+whatever it is. Right? And, again, can I say this
+is an external app
+to an an item?
+Right? So when it's an external app, again, I'll have
+to use or guide an item on what credential it
+has to use. But now unlike
+Google
+unlike Google where you can get away with signing with
+Google,
+OpenAI as an account will ask for an API key.
+Right? OpenAI will ask for something called as API key.
+How many of you know API key? What is an
+API key? Yes, no, maybe?
+Right. So some of you don't know what is an
+API key, but just know
+that.
+Let me let me try to paint the simplest of
+the picture. Right?
+So let's say you are using
+chat GPT
+as an app. This is an app, everyone. Chat GPT
+as an app.
+Let's say this is your own app.
+Your
+own
+app that you're trying to build. Now
+let's say this is the
+chatbot like interface.
+So even chat g p t is going to provide
+a chatbot like interface.
+Right? Now let's say even your app you want to
+build is going to have something similar to a chatbot
+like interface.
+Now my question is, whenever you send a message inside
+chat GPT,
+whenever you send a message inside chat GPT
+and you get responses, can I say, this
+managed
+or this cost
+is taken
+care
+by your subscription?
+Yes. No. Maybe?
+that means that any single interaction with your app
+will will always go back to
+chat GPT servers. Assume this is our these are chat
+GPT machines.
+The machines,
+right, which is going to generate the answer for you.
+Can I say running this machine cost some money? Yes,
+no, maybe?
+And, hence, you are paying that subscription in order to
+offset that particular cost.
+Let's say you are trying to build your own app
+where you're trying to have chat g p t like
+interface.
+Right? But whenever you send a message,
+whenever you send
+all your users,
+users
+ask
+for a prompt.
+If you want to use chat GPT servers, if you
+want to use chat GPT machines,
+can I say you'll have to pay some money to
+ChargeGPT because that is that doesn't come for free?
+If it's from your subscription, which is your consumer app,
+that is already taken care of. But if you're trying
+to bypass that and if you're trying to directly talk
+to ChargeGPT machine to get the answers,
+can I say this is something that will cost some
+money?
+And you will have to pay that money.
+anything that you're going to use or, you know, access
+to the chat reputing machines from your own machine or
+from your own app
+will be processed through an interaction called an API call.
+This is an API call,
+which is
+not
+which is beyond your subscription.
+So just because you have a Chargegbt Pro account or
+a Plus account
+does not guarantee
+you that you'll be able to perform the 2nd loop
+of operation because this is an external to your app.
+Makes sense,
+Now my question to all of you is,
+can I say there must be a way for Chargebee
+to understand who is talking to this particular
+machine in order to charge their account only for that
+Right? What is the fastest way to
+what what is the fastest way to do it? Let's
+say if I hand you over a particular secret code.
+Right? Think of it this way. If I hand you
+over a secret code,
+right, which will be verified, let's say, in another country
+through 1 of my peoples,
+right, matching that same secret code, can I say then
+you are an authorized person to make that transaction?
+Correct? So in this regard, can I say chat GPT
+has to give me
+an ability
+to generate a secret key
+that can be used?
+That can be used when I'm doing this particular conversation
+or transaction with it?
+Yes? No? Maybe?
+Only then Chargebee will be able to verify who has
+created that account, who has who has created that key.
+Hence, I'm going to charge only that particular account with
+that amount.
+Unlike the subscription, which is a prepaid subscription
+I mean, I mean, which is something that you'll use
+prepaid in the same way, you will also use API
+key prepaid.
+So just because you have an API key, we you
+can make an API call does not mean that this
+particular transaction will work unless you have some money loaded
+into your wallet that will be used for every single
+interaction. Am I clear everyone?
+Where will you generate all of this for the 2nd
+part? You will have to go to a platform
+dot
+open a I dot com.
+Platform dot open a I dot com is the place
+where you'll be able to generate.
+Asking a lot of verification today.
+I think this is
+now if you see this particular organization, everyone,
+I don't have any
+amount into my wallet,
+but I still have an ability to create an API
+key. So if you go to my API key section,
+I'll be able to create a new secret key. Just
+give it a name. I'm gonna say just n 8
+and,
+awesome coffee, something like that.
+Right? You'll be able to generate the secret key, but
+still the secret key will be of no use
+unless
+unless you have some amount loaded in your wallet. Currently,
+I have 0
+dollars in my account.
+Right? So if you go to, let's say, under settings
+or billing,
+you'll be get you'll be able to see a place
+where you can actually load some money into your wallet.
+Yes. Now
+the next question is,
+Akhil,
+what is the economics of this API key? How will
+I understand?
+It's straightforward. Again, use this AI to build AI.
+Or else I can use
+Google to say that
+I have to analyze
+5 to 10 lines of emails
+related to
+customer
+using
+OpenAI models.
+How many emails
+I can
+using GPT 5 family
+models.
+Give me
+how many emails
+I can send
+with 1 dollar.
+Well, it is not working.
+With 1 dollars, you can classify approximately
+14000
+emails using the standard cost of
+GPT 5.6 Luna model,
+Yes. And you can process up to 21000
+emails per dollar using GPT 4 0 mini model.
+So this is the clock cost breakdown.
+So using a GPT 4 0 ultra budget,
+you can send about 21000
+models. GPT 5.6,
+the lunar model, lightweight model, 14000.
+GPT 5.6 terra for 1400,
+GPT 5.6, all about 588
+units.
+Clear?
+Always use AI to build AI. That's always been the
+motto since the beginning that we have started with this
+session.
+Right? So once you generate the API key, all you
+have to do is get this API key to this
+particular credentials.
+Right? Paste that API key or save it, and it
+will perform a simple test. Once that is done, you'll
+be able to use it. I have another account that
+I can use
+with which has some credits. Are we clear?
+So far, everyone.
+Drop 600 in the chat if you're clear so far.
+Now now if you see, I have to select a
+model from this. I will use
+a mini model.
+I'm gonna go with GPT 4 0 mini. That's exactly
+what we have seen, the cheapest model.
+Now the prompt is ready for me.
+I already have the prompt.
+I already have the prompt. Where will I get the
+prompt?
+This is the prompt that I have to use. Right?
+And it in classification
+prompt.
+I'm gonna copy this,
+go back to my workflow,
+and paste it.
+On the top, I'm gonna remove this particular point.
+If I were to expand this, this is how it
+looks. We are an email classifier,
+etcetera, etcetera,
+and this is what it is. Now can I say
+this is just a static prompt which is not
+taking the input of this body of the email
+nor the subject?
+Correct? So all I have to do is you have
+a placeholder somewhere
+here. It says input.
+I'll all I have to do is remove this,
+remove that, and just take the subject. The if you
+hover onto the subject as a placeholder
+here,
+you'll be able to see the subject drag and drop,
+like drag and droppable.
+All I have to do is click on this. The
+moment that happens, you'll see a green
+line that is validating
+that this is where
+this is where the subject will be automatically loaded into
+the prompt. You don't have to lift your finger.
+And the same goes with body. Body is another
+word for snippet.
+Drag and drop the body into here. Now automatically you
+see that subject and body are automatically loaded in. Can
+I say this particular placeholders will remain the same, but
+the value inside this placeholders will change depending on the
+email at hand? Correct?
+I'm just playing with that.
+I'm just playing with the placeholders rather than the value
+than the value itself.
+This value will change every single email,
+but the placeholders will not. So all I'm trying to
+do is construct a dynamic prompt, which is going to
+utilize
+the placeholders,
+which will automatically
+replace
+the subject or the body of the email as per
+the email in focus.
+Is there nothing but more like a variables? I'm just
+playing with the structure here. Are we clear, everyone?
+Yes. Wonderful.
+All I have to do is click on this execute
+step.
+The moment I click on this execute step, it says
+the answer as yes.
+The model says the answer as yes. What does that
+mean?
+That means that it belongs to customer support. Correct?
+That means that it belongs to customer support.
+can I say here I need to have an if
+and else loop?
+If the answer is yes, then do this. If else,
+just ignore.
+Correct? I already have API key sorted, Puja. I've shown
+you the process already.
+Okay. Now coming back, all I have to do is
+search for if.
+Search for if. The 1st thing that you'll see is
+route items to different branches based on 2 and false
+conditions.
+Click on that, and now it is asking me.
+Now it is asking me, what is the value I
+need to select everyone?
+Can I say the this particular answer
+from the model that is the text part?
+This will either be yes or no depending on the
+input.
+The
+answer here will be either yes or no depending on
+the input.
+So I need to just check this value of this
+placeholder
+every single time. Correct?
+So all I have to do is drag and drop
+this particular into the value 1, and I need to
+check if this value 1 is equal to yes.
+Only if that value 1 is equal to yes,
+move it to a true statement.
+Else, I will just ignore.
+I'm going to execute the step.
+If you look into this particular if I come back,
+you will see that
+since the value of the model is belong to I
+mean, is yes,
+the conditional here is also correct, hence it moved into
+a true statement.
+Anything that falls comes into a false, I will leave
+it open handed. I will not care about it. Correct?
+Is this case sensitive? Absolutely.
+Anything that comes into the false statement, I don't have
+to do anything about it. Correct, everyone?
+As per our diagram.
+As per our diagram, anything that fall comes into the
+nor false statement, I will ignore.
+Anything that comes into the yes, I will just connect
+to the agent node. That's what we're gonna do.
+Here on the next part is connect an AI agent
+node.
+Agent node.
+If you just search for AI agent,
+you will see this AI agent populated. I'm gonna close
+this particular con configuration for a moment.
+Now if you see AI agent, as we said, is
+nothing but a brain with a good bunch of memory
+and tools, we can use it as we need it.
+But here, we don't need memory.
+Correct? We only need a brain and the tool part
+of it. Correct? Everyone?
+Why not filter for customer service in the email
+to save, trigger,
+credit usage? You can always put some optimizations to the
+optimizations to this chat, but here, I wanted to show
+you the different possibilities of when to use an LN
+versus an AI agent.
+Hence, the description.
+Now 1st thing 1st, I'm I'll have to connect a
+brain.
+Click on the chat model.
+I'm gonna select open
+AI. Chat model. Now here again, I'll have to select
+an account which has good enough of credits.
+I'm gonna select this account which have credits. And I've
+GPT 5 mini model, it should be fine. As long
+as it's a smaller brain, mini brain, it should be
+completely fine. We are done with the chat model.
+Now I don't need memory. I will not play with
+it, but I need a tool. What is the tool,
+The tool is to draft a reply. Correct?
+The tool is to draft a reply. Who is going
+to draft the reply, everyone? Can I say the brain
+of this agent node is going to draft the reply
+to me?
+I'm going to.
+I'm going to select on this tool.
+I will
+say
+Gmail.
+I'm gonna select Gmail tool. Now, again, since it's an
+external app, remember, we need to configure into our account,
+so we are actually asking Internet to use the right
+Now here,
+you have send operation.
+I don't want to send the email. I wanna draft
+the email. Right? So I need to select the necessary
+operations and resource.
+Right? So I'm gonna select for resource. And under resource,
+you will see something called as draft.
+automatically, when I selected resources draft, the operation has become
+create. Now this is essentially saying create a draft in
+Gmail. Is that clear, everyone?
+the best part about bringing on an agent onboard is
+you don't have to define what is the subject, what
+is the message. I want AI agent to handle this.
+Correct? All you have to do is click on this
+button, the magic sparkle.
+If you click on this,
+this particular field will be automatically
+defined by the model.
+Even for the message, this particular field will be automatically
+defined by the model. Which model?
+The model that we have configured for this agent. Are
+we clear?
+Are
+Now if I click on this AI agent if I
+click on this AI agent, it still shows an error
+It stores shows an error.
+It is asking here, Akhil, what is the prompt input
+as a user message?
+Right? Can I say the input to this AI agent
+is nothing but the email subject and the body?
+So I'm gonna define below
+I'm gonna define below what is the email and subject
+and what I'm gonna say,
+email subject
+drag and drop
+the subject from the left hand side.
+Right? And, like, again, email
+body
+drag and drop from the left hand side.
+We have given an input to this AI agent that,
+hey. Here's the subject and the body.
+Clear
+so far,
+everyone. We have the brain.
+We have the tool. We have given the inputs. Are
+we ready to execute?
+Are we ready to execute? Yes, no, maybe?
+For all of you who said yes,
+fantastic wrong
+answer.
+Did I ever
+did I ever
+tell my AI agent on when to use this tool
+or how to process this information?
+I never told my AI agent how to process this
+information
+and when to use this Gmail tool. Correct?
+So can I say I need to define the characteristic
+of this AI agent?
+I need to define how this AI agent is going
+to behave.
+Correct? So that's where I'm going to bring you to
+an attention
+of a new thing called system message.
+What is the system message?
+System message is nothing but how this system or this
+AI agent must behave
+given the inputs and the tools that it is configured
+to play around with. Am I clear everyone?
+Drop 700 in the chat if this point point was
+really clear.
+Fantastic. Now I'm gonna use AI again. I'm gonna say,
+I have attached
+an AI agent node
+that will
+interpret
+the incoming
+body and subject.
+But using the
+above
+FAQs
+and company policies
+to draft
+a reply to draft an email
+back to the user
+via Gmail
+create
+a draft tool.
+system prompt
+or system message
+for the AI
+agent in in it, and I'm exactly
+describing what my situation is so it is going to
+do the best of the job.
+Alright?
+So here you are the AI awesomes
+AI customer support agent.
+Your responsibility is to read customer email and draft a
+professional friendly accurate email response. You have access to Gmail
+draft tool. Your goal is to not send them messages.
+Your goal is to create a draft that a human
+can review.
+All I have to do is copy this particular prompt.
+Copy this particular prompt
+and paste it here. Are we clear, everyone? So far
+so good.
+So far so good.
+Are we ready to execute this?
+Yes. Alright. Let me execute this particular AI agent node.
+It is going to use this brain. Ideally, they have
+to probably use this also to create a draft in
+my Gmail.
+Let's see how that will fare.
+How did you get to the system prompt? Under options
+of agent, you will have something called a system message.
+So it says it has used this particular tool. You
+will see this particular green line in action.
+It is apparently working. Let's go and
+look into my drafts.
+Wonderful. Can you all see this, everyone?
+It says, hello. Thank you for contacting Awesome Coffee. I'm
+sorry here. This batch did not meet your expectations.
+To check your refund, order ID, brief descriptions, photos, whether
+the bag was opened, whether you prefer a refund or
+a replacement,
+and all of this. And regards awesome coffee support team.
+Can I say this is insanely good With regards to
+the language, with regards to what do I need, with
+regards to the company policies, of course, we didn't check
+through a bunch of things, but I'm sure the looking
+at the template or looking at the structure is looking
+really solid?
+Right. All I have to do is probably just have
+an attach a recipient to this to send it across.
+Because this is a draft, we don't need an email.
+We just need the particular thing in motion.
+How did you upload the effect in company policy? I've
+built that into the prompt itself
+of the system message of the AI agent.
+Right. I'm gonna share this conversation of chat GPT to
+you just in case you would want to do it.
+And
+here you go.
+You will get the
+whiteboard and the particular things also.
+On that note,
+I'm going to stop the magic show for today.
+On that note, I'm going to stop the magic show
+for today.
+Somebody says that's that this was too technical. It was
+absolutely not technical.
+It just requires you to go ahead and practice,
+and we will give you all of the material that
+will allow you to go ahead and practice all of
+these things as well.
+Wonderful. Thank you so much, Akhil, for being here today
+and helping everyone with automations. Folks,
+the best way to practice automations is to replicate
+existing automations. Right? You will be able to find a
+lot of templates available on any ten's platform itself and
+on the Internet as well that you could go ahead
+and use to replicate.
+Once you do that, you will master how you could
+build these kind of automations as well.
+Wonderful. I'm loving all the there's so many nice messages
+coming in for you. Akhil, thank you so much for
+being here and doing this.
+The whiteboard, once you share it with me, I'll go
+ahead and give everybody the access to it.
+It will be great if you could also drop in
+your connection links on the chat.
+Let me share that. Give me 1 sec.
+Yes. I have read that.
+Any piece of advice that you might wanna give to
+everyone, Akhil, before you drop off?
+I would strongly recommend
+the starters
+to pick out 2, 3 use cases that you have
+in day to day life that you think can be
+automated,
+and that's where your mastery begins. Again, remember,
+unless you practice, it'll be very good to listen to
+all of this like a Netflix binge watch. But unless
+you practice, you'll not be able to appreciate
+the ifs and buts and the nuances that you will
+learn in order to gain mastery over certain tool. Right?
+But by the very nature of an Internet is intuitive,
+but it is very important for you to put your
+hands
+dirt or get your hands dirty in order to ensure
+you're solving those personal use cases. Only then you'll be
+able to go out there and scout for
+the businesses,
+the local businesses or online businesses in order to solve
+for a problem to monetize the skill later.
+So many monetization
+opportunities available for people who are going deep into automations.
+I have a workbook as well that I'll be not
+a workbook, but a road map of sorts that I'll
+share with everyone that will help you understand what are
+all of the monetization opportunities that you could tap into.
+But, Akhil, thank you so much for being here today,
+helping us with automations. I'll take it forward from here
+now. Thank you. Thank you so much, everyone. I'm sure
+Fanny has a lot of things in store for you.
+All the best, and bye bye, Fanny.
+Bye bye.
+And, yes, everyone, I will be sharing the entire whiteboard
+as well. But now
+now what shall we all go ahead and do? I
+will quickly turn the chat off for a brief moment.
+For a very brief moment, I'll turn the chat off
+so that I can go ahead and drop in the
+link of this Google Drive folder
+for all of you to go ahead and access. This
+has your notes and this has a workbook that you
+can go ahead and practice
+with for you to be able to go deeper into
+NA 10. Right? So your session notes for NA 10
+are right here. All of the things that Akhil spoke
+about, all the terminologies
+that you should be aware of, We've gone ahead and
+put that up right here. Along with this, you have
+a workbook as well that I would want all of
+you to practice.
+Post the boot camp is done.
+Right? Not right away. Post the boot camp is done.
+Right now, we will be doing another activity. There is
+a road map as well that we have gone ahead
+and uploaded already. I will go ahead and explain all
+of these things to all of you. Before I get
+into all of this, I would want to give all
+of you a quick 5 minute breather break because we
+just learnt n a 10. All of you were super
+engaged on the chat, but it's time for all of
+us to get up from our seats slightly, grab some
+water,
+and come back in just 5 minutes. Shall we all
+do that? Do you all want a 5 minute break,
+or should we just continue? You let me know, and
+we'll take it forward that way.
+Yes. Yes. Yes. Yes.
+Wonderful. We'll go on for about 1 more hour from
+here, 45 minutes to 1 more hour. There are some
+incredible things that I would want all of us to
+do, and there are some bonuses as well that I'll
+be sharing with all of you before we wrap up.
+Right? So let's go ahead, take a 5 minute break.
+I'll put on a timer, and then we will resume
+with this.
+Give me a quick 2nd. There you go.
+Let's make that a 5 minute timer and
+Get up from your seats. Come back in exactly 5
+minutes, everyone.
+Brains buzzing.
+Look around. You're feeling the
+This is the moment
+ideas take shape. Rest is the rocket.
+Fuel in the next wave. So move, stretch. Feel that
+spark inside.
+Welcome in. Hey. Hey.
+Hey.
+Hey. Plug in. Hey.
+Log on.
+14 days.
+This is day 1.
+Shake it out.
+Sit up tall.
+Deep breath
+Shake the doubt out
+of your hands.
+You're the ones who change the plans.
+Every question,
+every test
+turns a rough sketch to what's best.
+Oh, look around.
+Alright. Is everybody back? Drop in back on the chat.
+If you're back from the quick break
+We all are back.
+Back on our screens.
+Yeah, Sharon. That's what AI does,
+you know, to to music. What is pending right now?
+Right now,
+bunch of things are pending. Right? What we are all
+going to be doing right now is, 1 is, I
+want all of you to go through all of this
+material that we have gone ahead and provided. I will
+talk more about,
+you know, this material and the next steps that we
+should all be taking after this entire boot camp gets
+over today. I will talk about the next steps as
+well, and we are all going to have an hands
+on hands on activity right now, which is
+if you go into
+the workbook section,
+we are all going to go ahead and build a
+personal portfolio website like I mentioned before. How many of
+you would want to build your personal portfolio website with
+me right now? Give me a heart if you would
+if if that excites you. I'm gonna walk you through
+the entire process. But before we get started with that,
+I would like to show you this that inside your
+Outskill LMS,
+which is platform dot Outskill dot com, dropping boom in
+the chat. You don't have to drop in a boom
+in the chat.
+Alekia, we sort of did that. You could you could
+go ahead and publish your automation as well.
+We did that already. Right? But
+on your platform
+I mean, when you go into,
+you know, platform dot Outskill dot com, I can drop
+in this link as well. All of you have already
+gotten access
+to this particular
+space on platform dot Outskill dot com. You just have
+to simply log in with your email address and your
+password. In case you do not know what your password
+is, you will have the option to go ahead and
+click on forgot password.
+When you go ahead and click on forgot password in
+fact, let me quickly show this to you itself.
+I'm just opening up an incognito window, and let me
+just make my screen slightly bigger so that all of
+you are able to see the URL as well. You
+go into platform dot Outskill
+dot com.
+Once you are in this kind of a space, you
+click on login that you find here at the top
+right corner. Once you click on login, you're gonna be
+finding these options on the screen, which is log in
+with the with your Google account or sign in with
+your email. Now in case you have registered into this
+boot camp with your Google account, the 1st option will
+work for you. In case you have used some other
+email ID, let's say a Yahoo or a Rediff or
+whatever,
+you will have to click on sign in with your
+email ID and enter your password.
+But you might not know your password or you might
+not have your password, for which you will have to
+click on forgot your password,
+enter your email address, which will then trigger an email
+to your inbox, which will have a password that you
+can go ahead and,
+basically put in or reset your password as well. Once
+you do that, you will be able to come into
+your platform. For whatever reason, you are not able to
+figure this out. For whatever reason, you are not able
+to figure this out. You can always write a quick
+email to highoutskill
+dot com, and our team will help you with the
+access of this. But everything that you see inside of
+this space is also there on your Google Drive folder
+just to make it easy for you to be able
+to access all of the resources.
+The only thing that the Google Drive folder does not
+have at this point of time are the recordings.
+The recordings are also going to be uploaded onto the
+Google Drive folder, and you will have access to the
+recordings on both the places. But those of you who
+were asking about the recordings of the previous sessions of
+the boot camp, all of them have been uploaded right
+here in this space.
+You click on it, you will be able to watch
+the entire video. And here, you have the opportunity to
+go ahead and increase the pace,
+all of that. Right?
+Everything has been put up. So if you remember, the
+1st session of this entire boot camp was led by
+Dileep. This was when we got started with the boot
+camp. You have the recording of that right here.
+Along with that, you then have AI workflows and connectors,
+image and video generation, white coding that happened, and today's
+sessions will also be uploaded right here. And these sessions
+will be uploaded
+onto your Google Drive as well. Now when you're 1st
+logging into the space, there could be an onboarding form.
+And inside that onboarding form, you will also find the
+option of skipping. In case you want to skip filling
+the details up, you can absolutely go ahead and do
+that. But
+my point right now is not for all of you
+to go ahead and figure out the access. That is
+something that we will certainly help you with, but I
+wanted to give you the confidence that all of these
+things are there and they will be there with all
+of you for the next 1 year from now. In
+fact, we are never going to be restricting the access
+or taking the access away. You will always have access,
+but due to legal reasons, we are only allowed to
+say 1 year.
+Yes. Do you all have the confidence that everything is
+already there? It's all saved. You all have access to
+everything. You will be getting the video transcripts and all
+of that as well, Jen. Don't worry about it. The
+video transcripts are not something that we have uploaded yet.
+We will go ahead and provide that to all of
+you as well. But right now
+right now, shall we all go ahead and build our
+own personal portfolio website? The personal portfolio website becomes important
+because
+of various reasons. Everything that you have learned in this
+boot camp is monetizable.
+There were a lot of people who mentioned when we
+spoke about the accelerator program as well that
+right now, you're not able to afford it even though
+we have gone ahead and discounted it. Right? What I
+would like to tell all of those people who feel
+that you're not able to afford 3000 dollars at this
+point of time is that you have learned enough.
+With whatever you have learned, you can step into monetizing
+your skills if you practice a little more. Right? All
+of these workbooks are given for that reason as well.
+In fact, should I go ahead and reveal a surprise
+to all of you? I am going to go ahead
+and reveal the surprise right away
+if anybody drops off the call, eventually, I would want
+you to listen to this. The boot camp does not
+end today.
+While today was technically supposed to be the last day
+of the boot camp, the boot camp is not ending
+today. We are adding a bonus session for everyone
+tomorrow, and you will be getting the recording of tomorrow's
+session as well. And guess what tomorrow's session is going
+to be all about? That is something that I
+was planning out as Akhil was teaching you because I
+felt that tomorrow's session would be very useful for all
+of you. Tomorrow, we are going to be doing a
+session on making money with AI.
+We are literally going to be teaching you or sharing
+with you, not even teaching, but we're gonna be sharing
+with all of you on what are the different opportunities
+that exist for people who are going deep into AI
+to become consultants.
+And all of what we are going to be sharing
+with you tomorrow are things that our community members are
+doing, things that I have been able to do myself
+because the beauty of going deep into generative AI today
+in today's world is that
+1, the the demand for AI generalists or people who
+can solve problems with AI is very, very high. The
+supply is very, very low.
+And whenever this is the case in the market,
+people who have that specific skill set can go ahead
+and create a lot of wealth for themselves, not just
+as working professionals or full time employers,
+but
+as consultants
+as well. Full time employees,
+you know, not employers, full time employees, but as consultants
+as well. And the beauty today is that
+you can be sitting anywhere in the world
+and serving clients from all across the world. For example,
+today I sit in India, here in Bangalore,
+a state called Karnataka here in India, for those of
+you who know, and I have clients from the US,
+I have clients from Australia, I have clients from UK,
+I have clients from Middle East. I serve all of
+these clients
+from my own laptop sitting here in Bangalore.
+That is something that you could do as well in
+case you are going deep into AI. There are so
+many things that people want
+to learn, want to build for themselves, but they do
+not know how to do that yet. So it all
+depends on whether you are able to use this time
+very well, whether you are able to go ahead and
+execute or not. Now for you to be able to
+move slightly closer to that of becoming a consultant,
+something that you will really need is a personal portfolio
+website.
+What is a personal portfolio website?
+You know,
+I'm I'm sure all of you have,
+you know, heard of all of you have resumes.
+Okay. I I'm not looking at the chat completely.
+I'm not looking at the chat completely, but all I
+see is a lot of love on the chat. Thank
+you so much. But, yes, what is a personal portfolio
+website? It's just a digital format of your resume or
+your CV. Now what is a resume? For those of
+you who are hearing it for the 1st time, a
+resume is basically a document that speaks about you.
+It talks about what your skills are, what your experiences
+have been, what your educational background is, what is it
+that you are passionate about, what are you offering to
+other clients. That is what a resume is. Usually when
+you walk into job interviews or when you are applying
+to, you know, freelancing opportunities,
+in the past, people used to look at resumes and
+CVs. Today, people are wanting to look at portfolio websites.
+I could show you all
+my portfolio website, which is connectwithfunny
+dot com. Right? Anybody who goes to connectwithfunny
+dot com, they will be able to get a glimpse
+of what I have done, what I am looking to
+help people with and everything else.
+This kind of a personal portfolio website has become very,
+very important for people as of today.
+And that is exactly what you have a workbook for.
+Now I will walk you through the workbook, but I
+wouldn't want anybody to do it along with me. I
+would want all of you to see what I'm doing
+then build this all by yourself.
+You have all the steps right here, so
+I'm not going to be doing anything different. I will
+follow these steps 1 after the other. And the reason
+why I'm doing it this way is because all of
+these other workbooks are also built in a similar format.
+So if you see me using 1 of these workbooks,
+you will automatically understand how you could be using all
+the other workbooks on your own as well. Sounds good,
+everyone? Are you all with me?
+Are you all with me? Perfect. Perfect. So have your
+complete focus. I will be showing you a thing or
+2 beyond of this workbook as well just for the
+excitement of it, and just to, you know, take things
+1 2nd. Let me just push this aside. Yeah. I
+will be showing you a thing or 2 beyond of
+this workbook as well, and those things you can very
+well note it down. Now this workbook, of course, talks
+about why should you even have a personal portfolio website
+and everything.
+And when you if you go to page 3, you
+have step by step instructions right here.
+And step 1 says get your resume ready. And it
+has couple of options in which or through which you
+could get your resume. Option 1 is you have your
+existing resume, you could go ahead and use that in
+case you already have 1. How many of you have
+an existing resume already? Drop in yes or no in
+the chat if you don't have an existing resume.
+Yes. Yes if you have 1. No if you don't
+have.
+I see most of you saying yes.
+I see most of you going ahead and saying yes.
+Some of you are saying no. Now if you have
+existing
+resume, you could simply use that.
+If you do not have your resume, you have 2
+options.
+Option number 1, you can literally export your LinkedIn profile.
+I will show you how you can do that. Right?
+You simply go to your LinkedIn profile. For this, your
+LinkedIn profile has to be completely updated.
+There you go. Whenever I go to my LinkedIn profile,
+I see some incredible stories from people like this. Insane.
+So I go into my profile.
+This is my LinkedIn profile, which is completely updated as
+of today. Right?
+I have my about section right here. My about section
+talks about what I specialize in, what should people really
+connect with me for, what are all of the things
+that I've done in the past. It also has all
+of my experiences,
+including the dates, the timelines, and everything.
+Why are we saving seeing different content building website dot
+pdf?
+No. It's the same 1 that you should be seeing,
+Suchitra.
+But this is what my LinkedIn profile looks like currently.
+If you don't have a LinkedIn profile, I would really
+recommend all of you to go ahead and create 1.
+And if you have a LinkedIn profile that is not
+updated,
+if you are not using the real estate on your
+LinkedIn profile very well as of today, spend the next
+12 hours to rework on your LinkedIn profile because in
+the AI 1st world, if you are actually going ahead
+and building in public, which is if you go ahead
+and always speak about what are the different projects that
+you're doing, what are the different things that you're building
+with AI, a lot of people will automatically start messaging
+you. You can see the kind of I mean, at
+this point of time, I'm not even able to accept
+the request that I'm getting on LinkedIn.
+All of it because of the kind of work that
+we're doing with Outskill. Right?
+Now once you have an updated LinkedIn profile like this,
+all that you could do is you don't need to
+have a paid version of LinkedIn at all. I'm using
+a free version, and the free version is absolutely
+fine. Now when I say real estate on LinkedIn, what
+do I mean
+by that? You have a cover picture.
+Lot of people don't use this space at all. Here
+is where you should put a banner about the work
+that you do so that when someone comes on to
+your LinkedIn profile,
+as soon in the in the 1st glance,
+they should understand what you do, whether you will be
+helpful for them or not.
+Treat LinkedIn as
+your website.
+Treat your LinkedIn profile as your website and speak
+and have your LinkedIn profile really speak well about yourself.
+This creates the 1st impression for everybody. Today, whenever we
+hire people at Outskill, whenever we, you know and this
+happens even when you are trying to get into consulting
+opportunities and all of that. Right? The 1st thing that
+people will see of yours is probably going to be
+your LinkedIn profile. You need to have a good profile
+picture. You need to have a good sub headline.
+And the sub headline should also be in a way
+that it's quickly searchable.
+Because if you note something called as SEO, it's basically
+the you know, if you have keywords that you use
+in your profile, your profile will start popping up in
+people search query.
+If your profile starts popping up in people search query,
+there the chances of you getting a DM from them
+will be much higher.
+That is the reason why I have so many, you
+know, profile visitors and all of that at this point
+of time. I'm not gonna be making this a LinkedIn
+1 0 1 class, but
+you need not create another profile. You need not create
+another profile. You can always update your existing profile itself.
+It's your mirror. That's absolutely right, Sameer.
+Now once you have this, you you will see an
+option called resources
+in your profile picture.
+I mean, see, in your profile page. Right? When you
+click on resources,
+you will find this option called save to PDF.
+When you tap on that, it's going to download
+as a resume for you. So it downloaded this particular
+PDF document
+and when I open it, this is basically my resume
+right here. All of it extracted from LinkedIn directly.
+Give me a thumbs up if you understood how I
+got this document.
+so
+step 1 of this workbook is completed, which is we
+have the resume ready. Now either we have an existing
+resume of us or I showed you how you can
+export your resume from LinkedIn. I'll also give you another
+hack because I'm damn sure that most of you have
+your resumes that are outdated at this point of time.
+If your resume is outdated,
+something that you can do is go into ChargeGPT,
+attach your outdated resume. Let us say that this is
+my outdated resume. Attach your outdated resume and then give
+it a prompt.
+In the prompt, ask Chargeeppity to take the role of
+an expert career adviser
+and ask it to review your entire resume. And what
+you could do is click on this dictate option right
+here and speak out
+about your experience completely.
+Speak out about your experience completely. What are all of
+the latest projects that you have done and everything? Have
+a conversation
+with Chargegpt.
+What it will then do or whisper
+flow as well, but for this particular case, I mean,
+you could use whisper flow as well. Right? I'm just
+stating this because if you don't have whisper flow and
+if you don't have a coupon code of whisper whisper
+flow, you might as well go ahead and use the
+dictate option. It works in a similar way. Everything gets
+captured,
+and you will basically have ChatCheapety
+redo your entire resume for you and give you a
+new PDF document.
+Now,
+once
+we are done with step 1, what is step number
+2? Sign up into Lovable or Bold. Now, Lovable or
+Bold, both of these are platforms that will give you
+free credits as soon as you go ahead and sign
+up. So you don't have to pay to
+pay for any tool to be able to create your
+own personal portfolio website. You can do it absolutely for
+free on Lovable and Bolt
+or Bolt. Right? Or even Replit or even Emergent or
+all of these platforms
+that you have gone ahead and learned already yesterday.
+Now yesterday,
+you all have seen Lovable already. So should we do
+this on Bold today?
+Because you have seen this on Lovable, I mean, you
+could simply do the same thing on Lovable as well.
+But because you already saw Lovable yesterday, Harshad did a
+beautiful job of going ahead and teaching you how you
+can build products inside of Lovable. Today, I will pick
+Bolt so that all of you get exposed to Bolt
+as well. Bolt is also an incredible tool. I'm sure
+a lot of you might want to go ahead and
+use Base 44. You could use Base 44 as well.
+Deepak, I could do it both on Lovable and Bolt.
+I will show you how I could be doing it
+on Lovable as well. Slightly later, I have something in
+mind which will,
+probably shock all of you. I will show that. But
+once you are into any of these tools,
+all that you need to do is go ahead and
+drag and drop your resume.
+Once you have dragged and dropped your resume into the
+space,
+you just give it a prompt and listen to the
+prompt that I'm going to go ahead and give it.
+Hey. I want you to go ahead and,
+take the role of an expert visual designer who has
+more than 20 plus years of experience.
+With all of this experience,
+always go ahead and design and build stunning personal portfolio
+websites.
+I want you to go ahead and do exactly that
+for me. This is a website that I will be
+sharing with,
+you know, people who might want to onboard me as
+their AI consultant.
+I have attached my resume as well for you to
+get a sense of my background, my educational background, my
+experiences over the last many years, and you will also
+get a sense of what I'm currently doing.
+Currently,
+I am completely focused on helping people
+learn generative AI and also apply generative AI. And a
+lot of the people who come to me to hire
+me as a consultant,
+they hire me for either of these 2 things to
+teach them AI or to build solutions for them with
+AI.
+Keeping this in mind,
+design a stunning website for me that I could start
+using as my personal portfolio website.
+I want you to use the Internet and do research
+about the latest design trends as well. I want the
+design to be stunning, so do research about the latest
+design trends and go ahead and incorporate some of these
+design guidelines in my website as well. Our design style
+that I really like is glassmorphism,
+so you could make sure that this website also has
+glass glassmorphism
+styles embedded into it.
+Right? Because I know a thing or 2 about design,
+I was able to go ahead and tell it things
+like use glassmorphism
+style and all of that, but you don't have to
+worry about this. If you want this prompt, I do
+not know if,
+Zoom will let me. Yeah. That's the prompt that I've
+gone ahead and pasted. Now you could go into the
+plan mode here like what Harshid mentioned yesterday,
+but here we are just creating a simple website. So
+I'm not going to hit the plan mode because that
+is going to take additional time. I'm just trying to
+show you all how you could build a very simple
+website, and then you could build on top of that
+as well.
+Glassmorphism, you will see what happens
+because of that. You will see it building the glassmorphism
+design style, and then I'll be able to go ahead
+and show it to you. Right? So what did I
+do? I 1st got my resume ready.
+I completed step 1. I went ahead and exported my
+entire resume from LinkedIn.
+Next, I went ahead and signed in to bold. New.
+You could use Lovable as well. I attached my resume,
+and I gave it a prompt.
+Now here in the workbook, we have gone ahead and
+given you in the workbook, we have gone ahead and
+given you this entire prompt as well. Oh, the prompt
+that I shared on the chat, is it
+cut out? Okay. Let me copy
+this once again, and let me paste it once again.
+Is it Zoom?
+Yeah. That's Zoom basically saying,
+my prompt is more than thousand characters. So what I'll
+quickly do for all of you is
+I will come to chat GPT, and I'll say,
+hey. This is a prompt that, you know, people want
+me to share on the Zoom chat, but it's beyond
+1000 characters.
+Can you compress it keeping all of the core value
+inside of it and reduce it to probably 900 characters?
+Okay. ChargeGPT will refine the same prompt for all of
+us, and then it'll be able to go I'll be
+able to go ahead and paste it. This is how
+I work. I always have I always keep juggling between
+multiple,
+you know, AI tools, and there you go. I should
+be able to go ahead and share this with all
+of you.
+There you go. But, folks, let me tell you this.
+While we are giving you the prompts right now,
+can't copy paste. It's okay. You understood this prompt. You
+take a screenshot of this. Go to Chargegbt.
+Give Chargegbt that screenshot, and it will be able to
+extract the text for you. But folks, is this rocket
+science? Can't I think if you try to speak Outskill
+you try to speak out using flow or using the
+dictate option,
+I'm sure you will be able to give a much
+better prompt because English is your native language for many
+of you. You should be able to give a much
+better prompt than what I have done. Right? So have
+that confidence in yourself.
+Give prompts that will get things done for you.
+Now inside this workbook also, we have gone ahead and
+given a simple
+or a similar prompt as well. You could go ahead
+and copy this also.
+I do not like people who copy prompts. I like
+people who create their own prompts. That is how you
+move forward, but this will help you as a starting
+guide. So we have done all of this. Bolt currently
+is cooking for us. It did its own plan right
+here, and it's going to spin up a website for
+us. Are you not worried that you're relying on AI
+so much every day that it'll be an issue later
+on in your life?
+I do I mean, I don't know what's gonna happen
+in the future, but right now AI is helping me.
+It's helping me save a lot of time.
+As long as I'm not
+becoming dumb, I would say. You know, you should not
+offload your work. You should use AI as your assistant
+so that you can get better at what you're doing.
+That should be the thought process. I
+do speak to a lot of people who end up
+asking things like, hey. Are you not worried that AI
+is taking creativity away? Are you not worried that you
+will lose,
+original thought process? I'm not losing my original thought process.
+I'm retaining my original thought process, but I'm executing faster
+as of today. In fact, if I tell you the
+truth, I do not even create my
+websites and all of that like this. I use my
+agent to go ahead and create websites and all of
+that for me. Right? This little agent, Saltman, that you
+see, Saltman does all of these things for me. I'll
+give you a demonstration of Saltman as well as we
+get into it. But there you go.
+Website, everyone.
+And where is the glassmorphism?
+I don't think it got the glassmorphism right. Glass glassmorphism
+is basically,
+you know, it'll it'll give a nice little, you know,
+translucent
+color.
+That is what glassmorphism is. Even if it's a little
+blurred,
+I'm sure you're able to see the website. I can
+make it bigger as well.
+Yes. I help people make friends with AI. I'm Fani
+Krishna, an AI educator, builder, and learning systems designer.
+I turn intimidating ideas into useful momentum. Explore my work.
+You click on that, and you will be able to
+see what are all of the things that I've done
+was pulled up from my LinkedIn profile directly. Now what
+this does not have is my picture. I forgot to
+give Bolt my picture so I could simply go ahead
+and iterate on this website itself. I copy this picture
+from my LinkedIn profile. I come back and I give
+this picture to Bolt.
+And here, I say this.
+I love the 1st look of the website that you've
+gone ahead and created.
+What I want you to do is I'm giving you
+my picture as well. Include my picture in my website.
+And the the next thing is I do not see
+that you have I don't see you using glassmorphism
+at all. Maybe it is because of the light colors
+that you've gone ahead and chosen to use.
+So make sure that there are gradients and all of
+that to make this website even more peppy.
+Right? So it's gonna go ahead and make that change
+happen. The copy will put a lot of writers out
+of work. It will it it's amazing. You know,
+it it is amazing. This time, Bold did a wonderful
+job with the copy. But usually, when I'm building websites,
+what I do is I use a chat GPT or
+a codex
+to work on the copy
+when you ask it to spin up an agent that
+is like a copywriter,
+it will write the copy in a much better way.
+You can take all of that copy and dump it
+into a lovable or a bold, and that way your
+website copy will be much more optimized. This looks fancy
+for sure, but this might not be optimized for good
+search results and all of that.
+For your personal portfolio website, you should ideally go with
+a very highly optimized copy.
+Now while,
+Bolt is doing this, let me give you all a
+hack or
+or an upgrade
+from here. Right?
+These days,
+there are
+no, Sameer. I mean, not a lot of people have,
+you know, their personal portfolio websites. People want I mean,
+they build it if they want to build it. Right?
+Has actually finished this before I even show you the
+next step of it.
+Okay. It says it has added it.
+Go ahead and give it a refresh.
+I don't see it getting updated.
+And all of this could happen when you are going
+ahead and building as well. Right? And there you go.
+It got updated. I love the way it has gone
+ahead and put in my picture. I think because the
+color of this entire website is light, the glassmorphism
+is not something that we are able to see. It
+does say add the portrait and strengthen gradients in glassmorphism,
+but we are not able to see it because of
+the way the color is. Screen is hazy.
+Is it?
+Okay. Let me let me share my screen once again,
+I'm not sure what's with Zoom today. Is it better
+now?
+Is it better now?
+But you all understood the process. Right? I'm not I
+don't want you to, you know, see my website. I
+would want all of you to,
+you know, be happy about the website that you are
+going ahead and building for yourself. My website does not
+matter at this point of time. So even if all
+of that was blurred out, it's okay. My screen is
+fine. Right?
+Okay. The the upgrade that I wanted to talk to
+all of you about was
+there there are multiple websites from where you could go
+ahead
+and take design inspirations.
+1 such website is called Super Design. Are you all
+able to see this?
+Is I I'll tell you where to host my host
+the website and all of that. I'll I'll get to
+that. Let's not jump the gun. But are you all
+able to see the super design? Is my screen fine
+Yes? Okay.
+So there are these,
+incredible websites
+that or platforms that help you with a lot of
+design inspiration because a lot of us are not designers.
+We we do not know the d of design. Right?
+So how can we take inspiration?
+Well, if you go into super design and if you
+actually scroll down let me zoom out slightly. I've gone
+ahead and zoomed in way too much. But when you
+go ahead and slightly scroll down, you will come to
+this section called discover design prompts. And here, you have
+multiple options. There are new styles that have come out
+every week. There are new styles that they go ahead
+and launch.
+There are animated
+styles as well. If you particularly
+like any specific style, you can go ahead and pick
+that. For example,
+let's say I like these light rays in the background.
+I don't think this will go very well with my
+light colored,
+you know,
+website that we have or, yeah, light colored website that
+I have created. But in case you have a dark
+1, you could go ahead and use all of these.
+Let me pick 1 and show you all how it
+could fundamentally
+change the complete design. Okay.
+Let me see this.
+Okay. So here, if you look at this particular website,
+you could basically,
+you know, take all of these design elements and implement
+it directly to your website. I'm just picking an example.
+Recordings will not have this issue. I am sharing my
+screen. Can you all see my screen?
+No?
+Give me a 2nd, everyone. Why is this happening?
+Why is Zoom not allowing me to teach you?
+Yeah. My screen yeah. You are able to see my
+screen.
+Screen is fine. So what you could do is you
+could just simply click on copy full prompt from here.
+If you like this design, that is.
+You could pick any design from this entire site. Of
+course, some of the designs, they have logged it in.
+If you have a paid account, you will be able
+to access all of the designs. But if you don't
+have a paid account, they have a lot of free
+ones as well. You just simply copy the design style
+from there. I pick this. I clicked on copy full
+Once I've done that, I come back in to bold
+and I simply paste that entire prompt right here. You
+see all of this prompt is copied
+from that particular design.
+And then I give Bold this ops I mean, this
+prompt saying,
+hey. I'm going ahead and giving you a very specific
+design centric prompt.
+Please read through the prompt very well and
+change or redesign my entire website based on the design
+guidelines that I've mentioned in this particular,
+you know, prompt.
+And I go ahead and paste it.
+Understood,
+Shweta? Even though my screen even even though you are
+not able to see the screen very well, did you
+understand the process?
+What did I do? I built 1 website.
+I wanted to make the design
+better, and that's the reason why I went into this
+platform called Super Design. There are many such platforms that
+you will be able to find on Google.
+All that I did was I clicked on 1 design
+here
+that I like and that I picked just to save
+time right now, and I clicked on copy prompt. So
+these give you premade prompts.
+You could just simply take that prompt
+and give it to your white coding platform,
+and it will go ahead and redesign it completely.
+If I have a website that was created with Wix,
+can I upload this and update it in these different
+apps? You will not be able to
+act yeah. You will not be able to completely,
+you know, take your Wix website and give it to
+Bolt. What you will have to do is you take
+a screenshot of your Wix website completely and recreate it
+using Bolt. Because what Wix and a lot of other
+platforms do is they are all,
+they're all drag drop based websites. Right?
+Here, you
+code is getting written. Code is getting written here for
+your website to essentially get built out. As I'm speaking
+to all of you, like it happened yesterday as well,
+a lot of this code is being written by Bolt
+and the underlying models, which is again anthropics models that
+Bolt uses.
+All of this code is being written for this website
+to go ahead and get built out.
+Yes. When you do that, you could go ahead and
+cancel your Wix subscription.
+Wix does not have a connector from what I know.
+It's w I x.
+Oh, base 44 is now a part of Wix. I
+didn't know that. I don't use base 44. I have
+been building things on codecs.
+But if Base 44 is now part of Wix, then
+you should be able to, you know, directly import your
+Wix website into Base 44. Base 44 is also
+a tool, an incredibly powerful tool like Bolt itself. You
+can simply go ahead and click on start building and
+you should be able to import from Base 44 as
+well. I'm not very sure if it allows you to
+import things from Wix. You could try that out or
+you could go ahead and ask Chargegbt as well. What
+about GoDaddy website? GoDaddy is a platform where you can
+purchase domains.
+So when I showed you my personal website, right, when
+I showed
+you this website, how do you think I got connect
+with funny dot com? Because I went into GoDaddy or
+a similar platform like GoDaddy, and I purchased this.
+These are domains that you need to purchase. You could
+purchase them on a monthly level or you could purchase
+them on a yearly level, annual level as well, and
+you need to pay every year to keep this domain
+with you.
+Right? Now you and that depends completely on availability. There
+are multiple platforms that you could go to to purchase
+your domain. But once you purchase that, you could simply
+go ahead and link it up inside of Bolt or
+Lovable or any of these platforms that you're going ahead
+and using.
+I will show the publishing option as well.
+Perfect. So this is gonna take some
+time to go ahead and build this out for us.
+But as soon as it does, the entire design of
+this website is going to fundamentally change.
+Now, folks,
+I did tell you all that
+the way I operate with AI as of today is
+like is is different is slightly, you know,
+is different. Right? Like, my agent right here does everything
+for me. Do you all want to see a demonstration
+of what this agent of mine could do?
+No. I I don't think it's the,
+is my screen still blurred out, guys?
+Is my screen still blurred out?
+It's fine now?
+Yeah. There's literally nothing for you to see at this
+point of time. It's just my comment browser that you're
+all seeing.
+Okay. Perfect. And
+right now, you don't even have to see anything because
+we are going to listen to Saltman. Right? So what
+I'll I'll tell you all what salt how I built
+Saltman as well. I will tell you that. But before
+I tell you how I built it, let me show
+you all what Saltman can actually go ahead and do.
+Right? So I have a hotkey on my system. Whenever
+I go ahead and
+click on that, Saltman gets activated.
+I mean, every time I mean, all the time Saltman
+is actually active. It's like my digital partner. It's always
+on my screen somewhere on the side doing a bunch
+of things that I'm asking it to do. You see
+this tool right here? That's basically
+a daily workshop CSV sync that it had gone ahead
+and done. So this
+app this agent of mine literally has access
+to everything that I use, including our database,
+including our meta accounts, our Google ad accounts, literally everything.
+So because I lead growth at Outscale today, a lot
+of work that I do
+involves
+me having to look through data. Now before I had
+built this agent, I used to go into that data
+I mean, I I had to manually,
+you know, make those reports for myself and then sit
+through those reports and understand what data is telling us.
+However, with this agent and if you remember, Venmo also
+spoke about this, that a few days back, we were
+in our office. We were trying to,
+use AI to go into our data. That was all
+because of Saltman itself.
+Right? That was when I had gone ahead and given
+Saltman the access to our database, and the way it
+pulled out things was just incredibly amazing. This is my
+personal agent as AI assistant. Right? Now here here is
+how it works. It does a lot of things. I'm
+gonna show you all a few things so that you
+get a sense. And I'm not gonna be showing the
+basic things like
+know,
+doing an email ads, going into my inbox, going into
+my Slack threads, going into my,
+calendar and all of that and pulling out information and
+giving me a summary. That's not what I'm talking about.
+It can, of course, do all of that as well.
+That is how I start my daily mornings by asking
+Saltman what are all of the things that I should
+be looking at. But here is what it can do.
+Hey, Saltman. Are you there? Are you able to hear
+me?
+Yep. I'm here. I hear you just fine. What do
+you need? I have been given this task by Webhub,
+wherein I had to do
+research
+about how AI upscaling looks like in the LatAm LatAm
+regions, Latin America,
+Mexico, and all of that because Webhub, who is our
+founder,
+wants to go ahead and launch
+Outskill in the LatAm regions as well. However, I have
+been very occupied in these trainings since the last 2
+to 3 days like you know, and I've not been
+able to do this research. And WebHav, my founder, is
+asking me to share a presentation,
+that summarizes
+what Outscale should do to be able to launch itself
+in the LatAm region. Could you help me out here?
+What I would want you to do is
+do a thorough research
+using the Internet abilities of yours. Do a thorough research
+what the LatAm market currently looks like, what AI adoption
+in LatAm looks like. If Outskill was to go ahead
+and launch itself in the LatAm regions,
+what are some recommendations
+that you you would go ahead and give? You already
+know the kind of programs that we have at Outskill.
+If we were to run these programs
+inside
+of LatAm regions Let me look into this for you.
+Yeah. No. I've not done yet. You know, if you
+if you were to or if Outskill was to go
+ahead and launch itself in the LatAm regions, what are
+some steps that we should be taking? Go ahead and
+do all of this research
+create a presentation for me that I could then share
+with Webhub, my founder. Make sure that the presentation is
+in the Outskill design style that you already know. Once
+this presentation is ready, you could send the Google,
+your Google slides link on my Slack, and let me
+know once it's ready so that I can review it.
+Make sure that this presentation is exhaustive, and it tells
+us exactly what we need to do to launch ourselves
+in the LATAM region.
+Thanks. Got it. Pulling that together now.
+Okay. So I you know, it's my digital buddy. Right?
+So it's always on my screen. Every time I'm doing
+something, I
+I mean, I give it multiple tasks. It completes those
+tasks and reports back to me.
+Now it does not have to I mean, it it
+not only does 1 task at a particular give at
+any given point of time, it can handle multiple parallel
+tasks as well. For example, I could while it's doing
+all of this research,
+I could go ahead and ask it for something else
+What is that? Well,
+now okay. What what is it that I could do
+right now? Let me go ahead and, you know, give
+you a very practical example of what I do with
+whenever we have to launch a new workshop. Right?
+Hey. While you're doing this research,
+in parallel, I want you to spin up another agent.
+What I would want you to assign to this agent
+is that we are wanting to launch an AI tools
+workshop,
+for people in India. This is going to be a
+beginner to intermediate level workshop for people to get get
+exposed to multiple AI tools and truly understand
+the power of AI.
+This would be a 2.5 to 3 hour workshop. I
+would want you to go ahead and do competitor research
+for me, and I would want you to put all
+of this competitor research, extensive competitor research that you would
+be doing in a Google document.
+Create a folder inside my email.
+Inside that folder, put up this, Google document. And inside
+this Google document, go ahead and give me this competitor
+research. Along with the competitor research, I would want you
+to create a marketing brief that I can go ahead
+and share with my performance marketing team.
+The marketing brief should contain things like who this workshop
+is targeted towards, what are the kind of ads that
+we should be running to promote this workshop, what are
+the kind of copy that you think would really work
+well for this kind of a workshop.
+Take inspiration from other such workshops that are already there
+on the Internet and suggest me 5 to 10 different
+ad copy,
+you know, ad copies.
+Also,
+you could take it 1 step further. In the same
+Google Drive folder, you could actually go ahead and create
+5 different static ad creatives
+that I could then share with my performance marketing team
+for them to take the ads live. The static ad
+creatives that you create, make sure you are using direct
+copy because from my learnings,
+direct copy works very well for such workshops. So make
+sure that the creatives are attractive.
+They should be square shaped so that we can use
+them on Instagram as ads and make sure that the
+that all these 5 creatives have direct copy. Put all
+of this in a Google Drive folder and send me
+the link of that Google Drive folder once
+it is ready.
+Alright. I'll take care of that too.
+There you go.
+So it's doing 2 activities at this point of time.
+And see.
+It basically
+you know, it'll it'll take some time, of course. It
+will take some time for it to do all of
+that. Meanwhile, let us go ahead and see what has
+happened to our website.
+Oh my god. Something else only came up right here.
+I do not know what was that prompt that I
+went ahead and copied. What was it?
+Alright. I think Bolt hallucinated right here when I gave
+it the prompt. This could happen with you as well.
+So what is it that you need to do? You
+need to go ahead and clarify.
+How do you clarify?
+Hey. I like I I see that you have changed
+the design completely, but the entire copy of the website
+also got changed. Can you go back to the previous
+copy that spoke about me while retaining this new design?
+Can you please do that for me?
+And there you go. You ask it to go ahead
+basically, you are just talking. Right? You're talking to how
+you talk to your interns or your employees.
+You're giving feedback, and it will be able to understand
+that feedback and then again make all of the changes
+that,
+it needs to.
+All of this could happen with you as well when
+you're going ahead and building. And I'm very happy that
+this actually happened right now so that you understand that
+in spite of having
+so much experience of building,
+you can run into things like this.
+Now it says, I have to be straight with you.
+I don't have the previous copy anymore. When I did
+the full redesign,
+I overrode the entire app dot
+tsx file and the project is in the git repo.
+So there's no version history.
+So I can't restore anything right now is what it
+says. So I'm gonna say, here is my
+alright. I understood what you did. I'm gonna go ahead
+and give you my resume once again. This time, I
+want you to retain all of the design elements.
+Only change the copy, update the copy.
+Right? So it's gonna go ahead and do that while
+it is doing that. Let me show you something else
+as well. Meanwhile, I'll go ahead and take a quick
+update from Saltman.
+Hey, Saltman. Where are you with both of the tasks
+that I've asked you to do?
+Let me check real quick.
+could you spin up a design agent for me
+and a copywriting
+agent for me? What both of these agents should do
+in parallel is that the copywriting agent should Let me
+check that too. Yeah. The copywriting agent should go into
+my LinkedIn profile.
+And Quick question. What specific deliverables should they create?
+Yeah. So,
+what so I would want you
+to spin up an agent that goes into my LinkedIn
+profile, understands complete context of what I have done.
+Once it understands everything about me, I want you to
+have the visual design agent open up a Google Chrome
+and open up this tool called lovable dot dev.
+Go into lovable dot dev and put in a prompt
+along with all the information that you're capturing from my
+LinkedIn profile and build out a personal portfolio website for
+me on
+Lovable and go ahead and publish it once the website
+is ready. Once it is published, send me the link
+of the published website on my Slack channel. Along with
+this, you had 2 parallel tasks that were running. I'm
+not sure if you finished it and sent it to
+my Slack already.
+Oh, actually, you did. Oh, you did. You didn't even
+tell me that you finished it. Okay? But,
+you finished 1 of the tasks. Where where are you
+with the,
+creatives that you were trying to build?
+Hang on. I'm checking it now. Okay. But will you
+be able to build the website as well for me
+like I told you?
+The India workshop creative pack is still being assembled.
+Got it.
+The portfolio
+copy specialist has been asked to turn your LinkedIn profile
+into a public facing story and the site structure,
+and the portfolio design specialist has been asked to build
+and publish the lovable site from your LinkedIn context.
+I'll send that link to your Slack once it's verified.
+So it's it's I asked the India workshop specialist for
+a concrete progress update on the creative pack while the
+remaining portfolio work continues.
+So it's going ahead and doing all of this. Right?
+on my Slack just now, it's about about 6 minutes
+back And the workshop folder and marketing brief are complete.
+The 5 square creatives are in their final copy overlay
+pass, and they'll be uploaded together before I share the
+verified folder link. Someone's like my agent sounds a little
+impatient.
+Right? But here, this is my Slack. Right? And are
+you all able to see my Slack? I hope this
+is not blurred
+out. I hope this is not blurred out. And it
+actually delivered it 6 minutes back itself.
+Is it blurred out?
+Damn.
+Damn. Okay.
+Okay. I will try to zoom this in. Give me
+a 2nd.
+The portfolio copy agent couldn't access your LinkedIn session, so
+it avoided inventing achievements and prepared an interim positioning that
+we can swap with verified roles and case studies once
+your LinkedIn is accessible.
+Meanwhile, the site build is ready to proceed as soon
+as the profile
+details are confirmed.
+Oh, okay. Maybe my LinkedIn profile is locked out. You
+could use my Comet browser. Maybe in my Comet browser,
+I have my LinkedIn profile open. Would that work out?
+Let's check that. Okay. So
+Comet can work. So I've redirected the portfolio workflow to
+use your already open LinkedIn session there, and the copy
+specialist is picking up the verified narrative and case studies
+now. The designs
+specialist has also been redirected to Comet and will continue
+the lovable build from verified LinkedIn and and do that
+work, everyone. But here, I you know, while it's doing
+that, it it sent me a message saying your
+Your LinkedIn is visible in Comet, but it's currently
+I'm going to go ahead and pause that, right, so
+that I can speak to all of you and you
+don't have to wait for it to do its work.
+But it's doing its work in parallel. So here it
+says your LatAm launch recommendation deck is ready for review.
+Open the Google Slides deck, and it gave me this
+link as well. Are you all able to see this?
+Yes, Deepti. We will be done in the next, probably,
+15 to 20 minutes from now. Right?
+So I click on this,
+and I should be having a deck right here.
+A focus route to a LatAm LatAm AI upscaling
+launch, and it went ahead and created this entire presentation
+for me. It says
+it says
+start narrow Mexico plus Brazil, then scale the playbook.
+Demand is real. Value capture is the gap.
+LATAM is not 1 market.
+Sequence it. I'm not sure why my screen is blurry,
+but you see all of this. Right? You will get
+the recording as well, and I hope that in the
+recording, you will be able to see all of this
+very well. But you get the sense.
+All of this all of this has been created by
+Saltman.
+Understood, everyone,
+what this agent is essentially doing. And, ideally,
+should go and give me the link to the creatives
+Ideally, it should go ahead and give me the link
+to the creatives as well. But right now, I'm just
+pushing it it to the boundary by giving it 3
+parallel tasks wherein I've also asked it to go ahead
+and use my LinkedIn profile. Once it is ready, I
+will probably go ahead and show it to all of
+you. It will be ready in the next couple of
+minutes itself. Now for all of you who have been
+asking, what would it take for me to go ahead
+and build something like this? Don't worry about the blur,
+Don't worry about the blur at this point of time.
+But what would it really take for you to go
+ahead and build something like this?
+Okay. It says it's complete, and there you go.
+I'll I'll show this to you as well right now.
+I'll share my screen once again. Give me a 2nd.
+Give me a 2nd. I'll share my screen once again,
+and you will get a sense of this.
+Is my video clear at least?
+This is what
+happens when you spin up too many agents.
+You said I myself is also blurred.
+Okay? Wow.
+Yeah. It gets blurred out when I'm running too many
+agents,
+but there you go. Now AI is accessing my screen
+as well. I wish all of you could, like, really
+see this.
+I hope all of you can see my screen right
+now at least.
+It's just a common browser.
+Okay. This is not supposed to be small.
+Okay. Any which ways, let me quickly show this to
+you. Let me quickly show this to you. I am
+not sure what I can do about the blur, but
+I will quickly show you. And whoever can see it,
+you can see it right now. Others, try to get
+a sense. There is nothing that we are essentially learning
+here, so I'm gonna keep it very, very quick, and
+then I will close all of this. Right? I hope
+okay. I'm gonna stop this. I'm gonna stop this.
+I think you have done enough. I'm gonna close a
+couple of things right here. I'm gonna close this as
+well for now.
+Give me a 2nd.
+Okay. I've closed this.
+Let me share my screen once again.
+It should get better. It should get better because I
+have closed everything. I've stopped the agents as well.
+Now can you all see the screen?
+Much better.
+Okay. Perfect, everyone.
+Thank you. Thank you.
+Okay. Yes. I don't know why flow got opened up
+right here,
+but yeah.
+So all of this was created by Saltman. You see
+all these creatives that it went ahead and created for
+Outskill using Chargebee T only for emails.
+Learn 5 AI workflows in 1 live workshop.
+AI is becoming
+part of every job. I don't really like the colors
+that it got. I can go ahead and ask it
+to redo the colors.
+Not techy. Perfect. Learn AI tools for real work. Already
+tried Chargegbt.
+Turn random prompts into repeatable designs. So it went ahead
+and created all of these things, and it gave me
+this brief as well.
+Now, how did I go ahead and create Saltman?
+Well, all that I did was I used codex to
+go ahead and build this out.
+People who are mentioning on the chat that, oh my
+god, I would love to go ahead and build something
+like this, but I don't think I will ever be
+able to build something like this. Let me tell you
+I built it using codecs.
+I connected my codecs to literally all of my different,
+you know, applications.
+Now I didn't just use codecs to build this. I
+also used n a 10. I also used Relevance AI,
+and I also host this particular
+I mean, my agent. I host Saltman in a private
+cloud space.
+So there's a private cloud space that I've gone ahead
+and created because, of course, I wanted to go ahead
+and give it access to
+access to OutSkills DB,
+which basically has a lot of,
+you know, PII. I, of course, did not want to,
+you know, play around with privacy of anybody's information.
+Hence, I hosted separately in a separate cloud space.
+All of this is what I did, but I used
+codecs as the base for all of this. Now, this
+is also a self learning agent. So every time I
+give it a task,
+it can do it and it can also learn from
+that task.
+So when it learns, right, any type of feedback that
+I give it, it saves that feedback in its memory.
+All of the things that Webex told you today, it
+does all of that. And this agent can run for
+hours and hours for me.
+Hence, these days, I just keep it active all throughout.
+Now, if you're thinking that I have something to do
+with tech, hence, I've been able to build this, that's
+absolutely not true. If you know about my background, you
+will realize that I've always been very, very far away
+from computer languages and all of that. I did my
+undergraduate
+in biotechnology.
+Biotechnology
+is a
+field that is very far away from all of these
+computer languages.
+After doing my undergraduate in biotechnology,
+I went ahead and started teaching children
+low income private schools in India.
+I used to teach English, science, math, and all of
+that. And then I moved to some rural parts in
+India to continue teaching children. So I used to lead
+a school there and eventually
+happened to help
+people like all of you also go ahead and learn.
+So if you are thinking that I'm tech savvy,
+I'm not at all tech savvy. And if I have
+been able to do it, you should be able to
+do it as well. The only reason why I got
+so curious
+about all of these things and started exploring since the
+last 2.5 to 3 years is because of having people
+like Vaibhav around me, having these AI evangelists around me
+because when I see them doing some cool, incredible things,
+I obviously want to go ahead and do that also.
+So I spent that time. It does not happen overnight.
+All of the people who mentioned on the chat as
+well that, hey, I joined this boot camp thinking that
+I'm going to be able to do this. I'm going
+to be able to do that.
+It does not happen overnight.
+All these things take time for you to learn.
+Right? Even for the people who have joined the accelerator
+program, the 14 days are going to give you a
+lot of hands on practice.
+But is that hands on practice going to help you
+monetize all of these skills or from the 15th day?
+Probably not. Probably not for many people because it still
+takes practice
+and that's the reality. So that is the grind that
+you all have to put in for yourself.
+And that practice needs no technical knowledge at all. In
+fact, generative AI has democratized the landscape between
+technical and non technical people. And for
+after a very, very long time, the playground has come
+to the I mean, all of us are essentially at
+the same level. It does not matter if somebody has
+gained 25 plus years of experience or somebody has 3
+plus 3 years of work experience today. Whoever is able
+to use AI well, whoever is able to guide AI
+well and orchestrate all of these tools will have all
+of these advantages.
+So, yes, a tree does not grow up in a
+day. It takes time. And I would want all of
+you to go ahead and try to do all of
+these things all by yourself as well.
+Understood, everyone?
+Yes. Anna, be
+Anna,
+so my team actually got back to me,
+about your query since it's a duplicate payment that you've
+gone ahead and made. My team is going to process
+the refund for you by tomorrow morning since it's quite
+late here in India. My finance team was not available
+as I was going ahead and trying to contact them,
+but they will go ahead and process the refund to
+you by tomorrow.
+Yes. I quit my job in biotech to learn all
+I can about AI. Outskill is the answer to my
+prayers. It is all wow. Okay?
+Andrew.
+Perfect, everyone. With this, we come to the final
+the boot camp. For many of you, it's quite late
+in the day, so I'll keep it quite fast. There
+are some insane bonuses as well that we wanted to
+go ahead and share with you. There are a few
+people who are currently asking for the AI Accelerator programs
+payment link.
+I will go ahead and share that in case you
+want to go ahead and join in. But I have
+a couple of bonuses that I want to certainly talk
+to all of you about.
+Give me a quick 2nd, and then I will spend
+more time answering questions in case you have any specific
+questions. But, Andrew, whoever's asking me for the accelerator programs
+enrollment link, I've shared it on the chat. You could
+go ahead and block your seat like people have done
+so previously.
+And all the people who have blocked their
+seats in the accelerator program, our team will get in
+touch with you tomorrow morning 1st thing to onboard you
+into the program. But can we all clap for each
+other for completing this boot camp, completing the main agenda
+of the boot camp that we have had so far?
+Whatever is going to be happening over the course of
+the next couple of

@@ -1,0 +1,3340 @@
+Perfect. Let's get started, folks. Let's get started for day
+2 of generative
+AI boot camp. Can we have ready
+in the chat? Can we have ready in the chat?
+Ready from Pittsburgh, from California.
+Okay. Perfect.
+I see a lot of thumbs up and ready is
+coming in. Perfect. Let me turn my camera on as
+well because,
+I don't know if,
+Fanny told you about me.
+But,
+Fanny is going to join us after lunch. He's,
+you know, occupied with something. We are
+at 7 30 PM, in India.
+It's a Saturday evening for us. Good morning to everybody
+from USA. Good morning from everybody who's in UK. Where
+is everybody joining in from in the chat?
+I see people from Vancouver, Florida,
+London,
+New Jersey, Bahamas.
+Perfect. Perfect.
+Interesting. And everybody in the room to learn something called
+AI that just came in about a couple of years
+back.
+Perfect. Let me share my screen and get started for
+day 2. Perfect. We'll turn the chat to host and
+panelists so I and the mentors will be able to
+see your messages.
+And, that's how we'll keep it. We'll keep it on
+and off as we go deeper into the session. And,
+perfect. Let me share my screen and get started for
+the day. Okay?
+Okay.
+Okay. Okay. Okay. Where is my screen? Perfect. The audio
+seems to be
+low. The audio seems to be low compared to yesterday.
+1 2nd, folks. Let me try to be slightly closer
+to the mic.
+Perfect. Are you all able to hear me and see
+me? Perfectly fine? Audio is fine? Perfect. Let's do it.
+Let's do it. Let's do it.
+Where is
+my deck?
+Got it. Perfect. So what we are going to do
+is
+I'm, anyway, seeing there are some people who weren't there
+yesterday. So what we are going to do is how
+we are going to get started today
+is recapping a little bit of what we learned in
+level 1 yesterday, and then we'll go deeper into today.
+Right?
+I'm going to take about 1st 10 minutes to tell
+you, what had happened, and we'll recap it together. Right?
+That's what the activity is, and, then we'll go deeper
+into the further levels of what we are here to
+do. 1st of all, once again, welcome everybody to day
+2 of generative AI boot camp, and I'm so happy
+to see a lot of you from about
+wow. We have people from about 35 countries so far,
+that I've been able to note. Okay. Perfect. Now answer
+me this question.
+Answer me this question. What happened today?
+Yep. Did you try building a web app after yesterday's
+session on foundations of AI? How many of you tried?
+Yes. How many of you tried? Not tried. No.
+How many of you tried?
+Not tried. Yes. Yes. Yes. Wow.
+It was too late. Yeah. I understand. But yeah. Just
+in case
+we told you we'll you know, these 3 days will
+be a challenge for you, and,
+I want I went to sleep past 11. Too late.
+Got it. I was exhausted. I totally understand. No worries.
+Got errors. It happens.
+Interesting. No worries if you weren't able to do it.
+We're going to do, something interesting today as well, so
+make sure you are good.
+You have next 10 minutes. Make sure you are joining
+in from laptop or a desktop available,
+or I you know, iPad will work as well. Don't
+be on your phones. You won't enjoy this, couple of
+days, and, we want you to have the best experience
+for yourself. So let's do that. But who is this
+person who's come and started talking and telling us about
+and checking us,
+checking on us on what happened yesterday? So, folks, I
+would like to welcome,
+yourself and myself also. You know, my name is Om
+Asnani. I'm head of community at
+Outskill, also part of the founding team. I'm practitioner and
+teacher of AI. I lead AI for engineers, AI for
+tech professionals vertical.
+So a lot of you, if you are in tech
+and data fields, you'll see me, you know, in multiple
+sessions as we do forward. And, I also implement AI
+processes at Outskill and multiple brands globally,
+outside. Right? So that's who am I. I think if
+you want to check out who am I, what I
+can do is also give you 1 2nd, folks. I
+just had to stop my screenshot for a bit.
+My bad. Perfect. I'm sharing my screen again, folks. Yeah.
+You would be able to see it. Yeah. So this
+is me. Welcome, everybody. I'm going to be here for,
+today. Fanny will join us also with me, So you'll
+not miss him, but you'll have me also. So that's
+a bonus once again.
+Who am I? This is me. I'm an AI consultant,
+to a lot of companies Outskill, an educator helping a
+community of over 10000000
+learners Outskill
+with generative AI. And a lot of you are going
+to be part of it as well.
+And, you know, this is what my LinkedIn shows, and
+this is, you know, a big creator's group in India
+and outside who sort of, you know, keep being on
+participating in our trainings. This is me. I've been awarded
+as 1 of the top mentors by global platforms,
+Topmate, ADB list, and a couple more, that, you'll understand.
+But, yeah, that's very quickly about me. Just just in
+case if you want to learn more about me, you
+have my links in the chat as well. Now let's
+get into quick recap of everything that we learned yesterday.
+We'll go everything we'll cover everything that we studied yesterday.
+So for even if you weren't able to attend yesterday,
+for some people of you,
+pay close attention. And for 95 percent of you were
+there yesterday,
+be the most active person in the chat. All your
+logistical questions will be taken care of at the break
+that we are going to take, the lunch break that
+I'm talking about, and, we focus on the learning for
+most of the time. Perfect. So the 1st thing, we
+understood that the purpose of this training is to think
+like an AI journalist and be an AI orchestrator. Do
+you understand this word called orchestrator?
+Do you understand this word called orchestrator? How many of
+you do? How many of you know now?
+In the
+chat?
+Why isn't the author not enabled yet? Everything is enabled.
+We have not served anything. You can send in note
+takers as well.
+Perfect. Did you all understand what an AI journalist
+is in the chat?
+Okay. That you do. That you do. That you do.
+That you do.
+I don't think this word was particularly used yesterday.
+Yeah. Yeah. That that that's the reason. That's the reason
+it's on this slide. So an orchestrator you understood what
+an AI journalist is. Right? We spoke about 5 levels.
+We spoke about 5 levels of how do you become
+an AI journalist.
+Right? And
+the training is to think like an AI journalist and
+AI orchestrator. How many of you know what's an orchestra?
+How many of you have seen opera and orchestra?
+It's an easy way to understand what that is. Right?
+An orchestra is a person standing in the center
+and guiding all the musicians with 1 stick as to
+what the tunes will come out. The music in sync.
+The music happens in sync. An AI journalist is nothing
+but an AI orchestrator
+who has his set of own AI agents or AI
+tools or AI workflows,
+and you are the person
+who's guiding those workflows as to what to pick, when
+to use, and how do you get your outcomes. What
+are these outcomes? How do you make your work better,
+faster, cheaper? And that's basically how you turn into becoming
+an orchestrator. Orchestrator is also a term that a lot
+of technical people use, which is how do you orchestrate?
+How do you manage multiple tools and workflows and make
+it work? Right? That's basically what it means. But, yeah,
+if it's a new term, don't worry. You'll see being
+an orchestrator in action today and tomorrow. That's what it's
+for. Right? No matter where you are, you need to
+be a rock star AI journalist to win in the
+AI 1st world. We'll understand
+what the kind of people do we have in the
+room. We have entrepreneurs who are trying to run a
+start up, running a business, or an agency maybe. A
+lot of you are also freelancers and consultants, right, who
+are trying to figure out, okay. I have a decent
+amount of experience. How do I go forward? And in
+the AI field, what can I do? Right? What kind
+of service that I could, perform, or what is the
+value that I could give to my customer? So that's
+1 segment. The 2nd segment, which is the highest chunk,
+also about 50 percent,
+and I was surprised to look at that data also.
+50 percent of you are working for 50 percent of
+you are
+entrepreneurs or trying to do something on their own, are
+working at a job and want to be the best
+at it and grow faster than most. And how do
+you do it? By making your work better,
+faster, or cheaper than currently how you do it. And,
+definitely, a lot of people were
+trying their best to be at a job, do their
+best, and also build something on the side that they
+can take forward. And that's what we call hustlers. So
+welcome and congratulations if you are a hustler.
+We already see that, you're spending a whole weekend learning
+AI and building with us. So welcome once again. So
+that's what we spoke about yesterday.
+This is how a core specialist looks like. Right? Till
+today, this is how the jobs that have been have
+existed. You either are expert in 1 field, expert in
+data, expert in tech, expert in product.
+What an AI journalist means is how do you gain
+AI skills? 1st of all, try to implement it in
+your own domain. For example, how can I be an
+AI journalist in product,
+AI journalist in design, and then I'll spare my wings
+and go to other domains? What do I mean by
+that? Okay. I'm product manager. I'm a design
+I'm a product designer or I'm a marketer.
+I know how to run campaigns. I know how to
+do research. What's my bottleneck?
+Building landing pages. With help of AI, can I build
+landing pages? That's a little bit of product development happening,
+product design happening.
+So with AI skills, how do I I'm able to
+operate across every function of the business, and that's what
+an AI journalist is. Right? So that's what the graph
+shows also. Right? We saw that there are 5 levels
+that we can break things into,
+and we focused on basics of level 1 yesterday.
+Can someone tell me what is level 1 in the
+chat? What was level 1?
+What was level
+1? What was level 1?
+What was level 1? What did we spoke speaker order?
+Level 1 was the roots of AI. Level 1 was
+the foundations of AI. And we covered multiple things which
+cover
+which are included in foundations, and let's go through them.
+This is this is what the road map was to
+become an AI journalist, and that's what you'll see, How
+the sessions are structured and scheduled as well so that
+we hold your hand
+throughout these 3 days and leave you to become an
+AI journalist and through the skills that it requires. So
+level 1, we spoke about foundations.
+We understood how can how you can sort of look
+at AI models, how do they work under the hood.
+Talking to the AI the right way, which is what
+we call prompting.
+There are multiple kinds of prompting techniques, about 25 to
+30 that, you know, people use, and we looked at,
+some of them going in details of it. Right? We
+also look at how do you reduce hallucinations. Right? How
+do you pick a model? How do you actually
+tweak the chat, tool, whichever you're using, maybe chat, GPD,
+maybe cloud, or other ones? We also looked at how
+do you set right expectations with the platforms that you
+use and understands how tokens, credits, money works while you're
+using these AI tools. Right? So that's what we covered.
+Now
+the next steps are these. Level 2 is where you
+become the workflow architect. Where you go beyond single prompt,
+you create advanced prompting systems and connect tools
+tools
+to your workflows. For example, if I'm someone, I'm using
+5 tools as a human. How do I create a
+workflow so that I become a reviewer and the workflow
+that I'm building has access to the tools that I
+use as a human so that it can be automated?
+That's what a workflow architect means. Right? How do you
+do that? We call some we call it something a
+concept like MCP,
+which we'll go deeper into. This is where you truly
+master text text form of AI and
+everything that comes along with it. Level 3 is where
+you get into creator's playground.
+Okay. I am an HR. I am in finance. Why
+do I even look at creator's playground? I'm not a
+creator. I am not
+creating content. No. That's not what this talk about. Level
+3 deep dives into generative AI for images,
+for videos, and audios.
+Does only marketer deals with audios? No. As a finance
+or HR professional or someone who doesn't interact anything through
+with content,
+you build dashboards. You build visual form of data of
+any kind. You build tutorials maybe for your team and
+any form of thing that you want to do. So
+that's what creator's playground
+means as level 3 and how
+to bring imagination.
+Okay. I'm thinking this is how my dashboard should look
+like. This is the insight that I want, or this
+is how my content would look like. This is how
+my ads should be built, and you sort of bring
+them to action. That's what level 3 is. Level 4
+is an agent builder. Right? All of you understood what
+an agent is. Can somebody tell me in, layman terms
+what is an agent?
+What is an agent?
+When you become an agent builder, you move from using
+AI to managing it, and you build and control AI
+agent that can now think
+and act on your behalf.
+And
+what does that mean when you be when you are
+able to do that?
+You it means you become 10 x to hundred x
+more efficient depending on the work that you deploy your
+agents into. And the final 1, level 5, is where
+you look at building products with AI, which is bringing
+it all together
+using no code plus AI tools to design full stack
+solutions for real world problems that you face today in
+your life, and you solve big challenges
+end to end without writing a single line of code.
+Right? So that's what the road map is. Take a
+screenshot.
+Right? Anyways, this is the format that we're going to
+follow. Now what did we exactly learn in level 1?
+We learned foundations, but what exactly? The 1st thing that
+we learned yesterday is how exactly a model works. What
+exactly is a large language model? Right? We call it
+LLM, and we use this term in everyday language.
+But what this entails, right, when you write 1 prompt
+in an LLM, maybe g b d 5.6,
+what happens in the background for it to generate an
+answer for us? The 1st thing
+is text is broken into tokens for model to process.
+Everything that you give is a prompt.
+The system,
+the GBD, the platform, and breaks your text down into
+tokens.
+Each word is 1 token. Right? Let's say if there
+are 25 characters,
+and there are 5 words inside it, it's anywhere between
+5 to 7 tokens for each word. And we looked
+at tokenizer
+as to how it happens.
+Once the text is broken into tokens,
+it is then converted into numerical vectors. Right? Numerical vectors,
+what do you mean by that? Let's say you have
+given large amount of text.
+How will LLMs remember that
+there is a large amount of texture?
+It 1st broke it broke breaks it breaks it down
+into tokens. Now once these are tokens,
+systems remember them as tokens. Right? Now these tokens are
+converted into numerical vectors. Imagine this. You have a book.
+Right? The book's 1st page.
+Right? You have 300 page of a book. Now if
+you want to ask a question
+if you want to ask a question, how will you
+go? And if you if you want to find some
+information from the book, how will you go into the
+book and find that information? What is the 1st step?
+You will go to the index,
+and you will see what is the chapter, what is
+the topic, and which page number that is. So the
+topic
+and the page number, the chapter, that's what an embedding
+means.
+Tokens.
+The information
+is broken down into tokens, which is small chunks of
+paragraphs, which is in books.
+Right? Let's say the full book is a textbook.
+Right? In textbook, you have 300 pages,
+and all of that is is broken down into tokens.
+Token is page numbers.
+And then once it is in in form of a
+page number,
+it's an index. Index tells you exactly which information to
+find on which page number, and that's what embedding means
+in a very simple term. Right? We'll see this in
+action anyways, but just in case to sort of, you
+know, make it easier for all of to understand. Once
+you have it it the information and point of index,
+the model uses attention
+to focus on the most relevant parts of the input.
+Right? The input that we have given,
+the question that we have given, depending on each word,
+it looks at it own its own data.
+Its own data.
+The 3 200 pages where the information lies and makes
+prediction
+that whatever a person is asking in a prompt, let
+me search it.
+Let me search it in the 200 pages and make
+predictions
+as to what where this information would be and let
+me go fetch it.
+So tokens are then converted into numerical vectors that represent
+meaning.
+Text,
+text to tokens,
+tokens to embeddings.
+Now embeddings
+helps you find right information at right place, which, again,
+get translated into meaning, that what is the meaning of
+this particular token.
+And based on all of that is pulled,
+all of that predicted information from the book,
+It takes all of it, all the pages that it
+it fetches.
+The model generates then sentences by iteratively predicting words, maintaining
+relevance and coherence.
+Right? It does not give you a full paragraph at
+once. It keeps on writing 1 word after the another,
+and it self predicts
+based on what it is writing, how it is thinking,
+and based on the prompt. That's how a model works.
+Can you imagine
+just writing a 1 single prompt to chat GPT? Does
+these 7 things in the background?
+Now why this is important to learn? This is important
+to learn so that you can tweak these things as
+you want may want to use it in your own
+use case, and that's what these 2 days are for.
+Right? So we'll go deeper into that. In case if
+you did not go through yesterday, it's completely fine. We'll
+go deeper into each levels of it. We also spoke
+about something called as
+context window. Right?
+We saw the context of con
+context window, which is increasing as newer versions of AI
+models are getting launched. What do you mean by context
+window? Can someone explain me in the chat?
+What is context window? What is context window? What is
+context?
+Whiteboard concept.
+Okay. Memory accuracy, short term memory for AI, it is
+essentially memory.
+Short term memory.
+How many how many of you understand
+RAM, r a m?
+How many of you understand there's a clipboard on your
+laptop? R a m, RAM, random access memory.
+Folks, I'm trying to speak as loud as possible. I
+am this close to my,
+you know,
+laptop.
+If the voice is still low, just join back once
+and it should help,
+reset it.
+Yeah. So context window is exactly how a RAM works.
+It is a random access memory.
+LLMs can't remember everything that you do with it. If
+you are on 1 chat on chat g p t
+and you are doing it for 20 days, it won't
+remember the full context of the chat. It it has
+limited memory
+to remember what's happening in the chat. The memory of
+that chat is called context window. As simple as that.
+Right? And it's been increasing as newer versions of AI
+models are coming in. GPT 3 had only 6 pages
+of information, right,
+that it could remember.
+Now with GPT 4, it
+came to 64 pages. And right now with Claude Opus
+or GBT 5.6,
+it is about 3000 to 4000, which equal which is
+equivalent of a 75
+to 80 book or a full series of Harry Potter
+and lot of other ones that you might have seen.
+Right? So context window, memory of an AI tool to
+remember
+the amount of memory it can store is increasing as
+new models are coming in. That's what context window is,
+basically. Right?
+We understood also prompt engineering. We looked at the better
+your prompts are, the better your outputs would be. Right?
+What if your prompts are worse?
+Answer me that. What if your prompts are worse?
+What if your prompts are worse? What happens to the
+output?
+Outputs are worst?
+Garbage in, garbage out, hallucinations?
+So
+a fundamental thing
+you have to remember is this,
+AI's job is to
+10 x whatever you are doing.
+Right? Whatever you want it to do, whatever you ask
+it to do, its job is to 10 x. If
+great at prompting, it will 10 x that. If you
+are worst at prompting, it will worsen that.
+Right? So that's how you need to think garbage and
+garbage out is a great example, but it is exponential
+output that you sort of generate with it. Now these
+are the 5 components of context engineering that we looked
+at yesterday because
+if you are looking at large chats or large amount
+of tasks to happen through AI, you need to look
+at context engineering. We're always way past prompt engineering. We
+understand what prompts are. And models itself are,
+intelligent enough today to understand what kind of task this
+is and how to behave. So context is what matters,
+and that's what we understood. We understood 1st part of
+context as memory. What are previous conversations?
+What are any preferences or references made? What is the
+long term knowledge does the AI already have? Right? Because
+1 is your chat memory. 1 is the platform memory.
+Your chat window of Claude has memory
+and your Claude
+has memory about what you do. So what is that
+reference? That's memory. 2nd is retrieval.
+What relevant documents,
+files, knowledges, or search results should AI fetch,
+right, for you to get that particular outcome? You might
+have seen a lot of times when you upload a
+document into ChargeGPT
+or into cloud,
+you will see it coming on the right hand side
+as these are the sources of information.
+And that's where it retrieves the information if it's already
+given. Right? That 2nd. We look at prompt.
+What instructions
+that you should tell
+to AI to use available context?
+Hey, AI. I have already given you 5 documents. Can
+you find this particular information
+from this file? And also look at our previous conversation
+and give me in that format.
+That's what the prompt is. You ask particularly
+what do you want,
+where do you want it from, and if there are
+any references
+of already done so you don't waste a lot of
+tokens and your context is managed. Right?
+And what
+tools do does the tool need? Does the platform need
+in order to do your job? What external tools, APIs,
+or applications
+should the AI use? For example, I'm writing in Claude,
+and I say, hey, Claude. Can you use browser use
+plug in? Go to my Chrome and open LinkedIn for
+me and check how many people have sent me request.
+Once you find it out, can you go to my
+knowledge document and look at this is the outreach message
+that I should send it to them. Pick it and
+send it to them. And look at the format that
+we had in previous conversation so you understand what am
+I trying to achieve.
+Right? That's what tools mean and the output.
+What final result
+should AI generate and what should be retained
+for future
+use. Right? And this is what you have in a
+single
+prompt when you now give it when you have this
+conversation. The 5 components of context engineering, we'll come back
+to this also. Make a note or take a screenshot.
+This will come very handy in today's and tomorrow's, sessions.
+We also looked at 5 years of effective prompting. Right?
+Do I need to talk about this? Prompting is, you
+know, the base. A lot of us already know what
+prompting is and how do we do it.
+How come I only have chat and panel chat for
+host and panelist? How do I get to the general
+chat? Folks, the chat everybody who has joined in you,
+the chat is kept to host and panelist, which is
+me and the mentors. We'll be able to read your
+messages and respond,
+and there are your note takers also which are bombarding
+the chat. We don't want to keep it disturbing. So
+we have kept it to host and panelists. You'll be
+able to see your messages and our messages. We'll be
+able to read it and go ahead. You want me
+to go to previous slide? Here's, previous slide. I'll keep
+it for 5 seconds. Take a screenshot now. 5
+4
+3
+2
+1. Perfect.
+We look at 5 years of vector prompting.
+1st of all, who is AI acting as? The identity
+that you need to provide in order to do a
+particular task. Right? If I'm a marketer,
+act as a senior marketer
+who excels in research. That's what, let's say, the task
+that I want to give. Now 2nd is world context.
+What does AI need to know about your business, audience,
+or situation? Let me add that. I am a senior
+marketer.
+You are a senior marketer with 20 years of experience
+who excels in
+education business,
+specifically for people who are in 10 to 20 years
+of experience range working in FMCG companies,
+who are right now trying to learn AI. That 2nd
+part, world context. 3rd, what exactly needs to happen? What
+exactly needs to happen?
+Help me perform a market research
+for launching in LATAM market.
+Examples. What does great output look like?
+Give me this report in form of a BCG 4
+by 4 matrix, and what is the target opportunity and
+white space that I can tap into? What should be
+avoided?
+Please do not give me long 25 pager,
+text answer, which I cannot read. Only give it to
+me in either presentation or an artifact format, which should
+follow the exact,
+task steps that I have given you. Constraints, what rules,
+boundaries, and nonnegotiables
+must the AI follow? I don't want you to look
+at any other market apart from LATAM. Look at these
+5, 6 references, maybe Wall Street Journal, maybe look at
+Huffington Post. Look at what the market is saying, and
+don't read anything else apart from these 2 sources for
+the report that you're trying to make. That's a constraint,
+and that's what we learned. What is it what an
+effective prompt is. The 3 habits to save your tokens.
+Right? We move slightly faster. A lot of us have
+already done this today.
+Habit 1. Edit your prompts. Whenever you are starting a
+chat,
+when you are you are starting a chat, edit your
+prompts. If you like the output, continue. If you don't
+like, do not follow-up. 2nd habit.
+You know, create a new chat. And whenever you are
+working on a new topic, create a new chat anyways.
+Right? Because the more follow-up
+prompt that you give, if you don't get a decent
+output
+from AI, you are just burning more tokens. Because every
+time you write a prompt,
+AI reads the whole conversation to understand what happened and
+give you an output. And if that is not working
+or the output is not accurate, you are just burning
+more tokens and getting nowhere. So better start a new
+chat, right, with a new topic and edit your prompts
+before following up. Right? That's what you do. Habit 3
+is tell AI what you do not want. A lot
+of you are right now telling us in the chat.
+What are you want to learn? But also it's important
+to tell AI that this is something that I do
+not want, and this is in a way that I
+wanted, and this is something that I do not want.
+Right? More clarity that you give, the more better and
+faster and easier the responses get. Right?
+Match the model to the task. We understand we understood
+that not every job needs the most powerful model. Using
+a heavy reasoning model for a grammar check is like
+using a sledgehammer to hang a picture, frame, and matching
+model.
+Thus, save time,
+efficiency,
+cost, better, faster, cheaper concept. Right?
+So save time, cost, and often gets better result. Right?
+So 1st year model is Haiku. If you have quick
+questions, if you want to do any grammar checks, simple
+brainstorming, reformatting of data content, you go to Haiku. Right?
+That's what it's best for. Mid tier model, if you
+have any
+slightly more detailed work, writing, reports, email, drafting, any sort
+of kind of creation, summarization, going slightly more detailed into
+professional tasks, that's what Sonnet or GPT 5 is great
+at. If you want to do something very heavy with
+help of AI, that's where you go to Opus or
+GPT thinking mode where you go deep into analysis
+looking at strategy, nuance, reasoning, multistep problems using when the
+quality of your work is nonnegotiable
+and a lot of strategy conversation that happens. Right? Look
+at multiple tools. Whisper flow. What is Whisper flow used
+for?
+What is Whisperflow used for in the chat?
+Whisperflow
+speech to text
+app. But is it just a speech to text app?
+No. It is an app which understands what you say.
+It listens to all that you say and formats it
+for you and writes it for you. That's what it
+did. Right? The 2nd tool that we look for is
+Fireflies. How many of you have Fireflies in the chat?
+How many of you have Fireflies in the chat? I
+could already see it.
+I was just checking how many. 1 2nd.
+Fire yeah. Perfect. We have at least 20 Fireflies that
+I could see. Fireflies AI
+definitely can connect to a lot of your meetings and
+sort of, you know, understand the meeting, send you the
+notes, do the action item.
+It is also a tool. You can connect it on
+cloud and run all of your meeting notes analysis through
+cloud itself. You don't even need to log in there.
+So we understood a concept called connectors.
+Right? And how do you connect your tools with AI,
+maybe GPT, maybe cloud, and how do you operate
+from cloud
+to multiple tools that you connect with it. That's a
+concept of connectors. We look at notebook l m. Notebook
+l m, why did we look for it?
+What was notebook l m for? Notebook l m is
+an open source rag
+available from Google's AI ecosystem
+which you can use. And,
+yeah, you can do a lot of summarization,
+research ways. You can sort of, you know, do learning,
+and, it does a great job at that. It's an
+open source rack, 1st available from Google, free to use
+as well.
+We also looked at deep research.
+Right, how do we actually go deeper into any form
+of research. We looked at models, but what tasks are
+available into these models? How do you get to get
+to any complex reports that you want to prepare? And
+that's what we looked at deep research feature as well.
+We look at Supergrow also. Supergrow is basically where we
+went deeper into how do you build content.
+How do you sort of look at content archetypes? How
+do you look at, you know, building personal brand? But,
+holistically, in terms of AI, how does AI help you
+look at content, generate the archetypes, follow a couple of
+people in terms of research, and do that content pipeline
+for you? Right? And, then we looked at happenstance. Why
+did we look at happenstance?
+We have about almost thousand people that we are going
+to cross.
+Right? Why did we look at happenstance? Because we all
+wanted to connect with each other. So happenstance is a
+platform which helps you connect with the right kind of
+people as per the need,
+and that's what
+we looked at it for, networking and connections and any
+specific use cases. Right? We also looked at this tool.
+What is this for? There's an AI for that. There's
+an AI for that. There's an AI for that.
+There's an AI for that.
+There's an AI for that is a library of AI
+tools. It has almost more than 60000 tools available.
+You can go search,
+I want an AI tool for real estate, and it
+will give you a list of AI tools that are
+available for real estate. That's it. That's what it does.
+There's an AI for that. Right? So there's an AI
+for any task that you want, and that's what the
+platform does. Now
+should we get into this was what we covered in
+level 1. This is what we covered
+yesterday. This is what we spoke about a lot of
+things today. Shall we get to level 2? Shall we
+get to, the day 2? Shall we get to
+the next steps
+in the levels of becoming an AI generalist? Should we
+do that? Can we type in yes or let's do
+this in the chat? All of you who are here.
+And all of you have joined a new welcome once
+again. We just finished the recap. So if you watched
+it yesterday, great. If not,
+hang around for the day. You will see these concepts
+coming in multiple times.
+Folks, even if you did not understand, we are going
+to cover these concepts multiple time. It will be etched
+on your brains. Right? So don't worry about that as
+Perfect. I'll explain back when the time permits. We'll try
+to do that. We'll try to do that.
+Make sure
+make sure you're joining in from laptop or desktop.
+Right? Make sure you are taking all of the notes,
+and,
+the chat will be kept to host and panelist.
+I and the mentors will be able to read your
+chat, so make sure you are active there as well.
+We'll keep we'll sort of keep opening and closing that
+as well as we go deeper into. And let's get
+started with day 2.
+What we
+have let me invite our 1st man for the day.
+See the name. Type in welcome in the chat. Let's
+welcome
+let's welcome
+someone who will be helping us getting into becoming the
+workflow architect. Right? And that's what who I have, today.
+I have Vishwas. Can we type in welcome Vishwas in
+the chat? He's an AI consultant and, Shrino, he's been
+doing this for a couple of years now. He has
+helped millions of people like you
+go from having no clue about AI to automating their
+work like magic.
+Right? Vishwas,
+in Hindi means,
+trust if you translate it to English. And, he's the
+person who can, you know, give your trust in order
+to help you automate your workflows. Can we type in
+welcome, Vishwas,
+in the chat?
+And I want all the thousand of you to do
+that, and that's how we get started.
+Pull in all your energy of that early morning breakfast
+that you've had today,
+and, let's give it all that we have for Vishwas.
+Let me see.
+Perfect. Vishwas, do you see the screen?
+Do you see the chat?
+Yes. Yes. I definitely do. And I love the energy
+that people have.
+And I'll make sure that they can genuinely trust me,
+trust my workflow, and trust my teachings.
+Perfect. Rishwaj, welcome. I think I won't take a lot
+of the time. I help people recap what we,
+covered yesterday. And I think they are excited,
+to see as well. So I think the the room
+is over to you. Cool. Pretty cool. I'll quickly share
+my screen and give me a quick check if my
+screen is visible, my video is perfect, and my audio
+seems good to go.
+Perfect. Folks, in the chat,
+are you able to hear him, see him, and see
+his screen?
+Perfect. Just a good thumbs up. Perfect. Perfect. All good.
+Now another request that I would like to do to
+you guys is, 1, please don't I'll I'll zoom in
+my screen. Don't worry. Please do not spam the chat
+when I'm actually teaching. I have a multiscreen setup, so
+when my neck is like this, I am not able
+to read your chat. I'll give you instances in between
+where I take confirmations, where I take a lot of
+doubts, and I'll give you times to actually type in
+everything that you have in your mind on the chat
+section. But apart from that, please try not to spam
+anything in the chat and have full focus exactly here.
+Alright? I hope now the screen seems bigger and the
+font is readable enough.
+Perfect, guys. Perfect.
+I have a proper proper design story for today.
+I'll imagine that you guys have joined in a brand
+new company by the name of Meridian
+Travel, and you are an intern. You have just joined
+it. You are an intern.
+And in 3 days only, you'll do
+almost a month's work. And after 3 days, you would
+say, like, I don't see enough growth in this company,
+so it's better if I actually switch.
+It's better if I actually switch from being an intern
+to being an actual employee who's paid his worth.
+So what we'll do is we'll try
+understand what Meridian does,
+try to automate their workflows, try to do as much
+as we can with just Claude and Claude's capabilities,
+connectors, MCPs.
+Every single thing will turn out to be like magic
+to you. And after that, we'll actually see what our
+portfolio and what our CV says and how to actually
+hunt for better jobs. Okay. This is not cloud code,
+guys. This is not cloud code. I'll show you. I
+have a lot of tabs open.
+I know this might feel intimidating, but don't look here.
+Don't look at the top layering of tabs.
+Okay. We'll start from the very scratch, very basics. I'll
+go to a new tab and I'll open cloud. Okay.
+That's how a cloud window looks. Which was returned, and
+this is my chatbot. I can type in anything. This
+is a normal chatbot. That's it. That's how we see
+it. Right?
+So instead of typing anything here, I have made a
+project.
+For anyone who's wondering how to make a project, just
+go here, go to projects,
+create a new project, and you can write in any
+name of the project. And similarly, I made this project
+called Meridian company work.
+As we imagine,
+Meridian is a company that you have just joined as
+an intern.
+Guys, do you think this dark screen looks very intimidating?
+Should I switch to light mode?
+Okay. Wait. Wait. Wait. I'll switch to a light mode.
+Memories.
+There you go.
+I don't remember the last time I was in light
+mode, but no worries. If that feels better, if that
+feels more comfortable, we'll go with that.
+So the there's nothing,
+comp very different in desktop version or web version. Right
+now, whatever we are doing is the same. I'll come
+to desktop version and show you what exactly can be
+done there. But right now, don't
+we have very mixed opinions on dark or light mode.
+Dark, please. Dark, please.
+What should we do here? I I find
+a very equal balance 50 50.
+I think I think we can keep it to dark.
+I think majority of people said dark. It's fine. We
+can slightly,
+zoom a bit more, and that should help. Okay. Okay.
+No worries. I'll zoom in a bit more.
+Yeah. This is the max I can go guys because
+beyond this, the context
+on the right side that you can see will get
+cut.
+So,
+right now, like, guys, let's please get over this dark
+and light mood. I have a lot to explain here,
+and we cannot get stuck here. Right now, what I
+I was about to tell you that imagine that you
+have just joined a new company as an intern, and
+that company is actually Meridian company, Meridian travels, anything. It's
+a travel agency, basically. That's it. Okay. Nothing special. So
+instead of going on a normal chat that you see
+right here, instead of going on any random normal chat,
+you go to a project.
+Now very basic, very level 1 thing. A lot of
+you might also know this already. Having a project
+gives you a shared context in all your chats. Because
+now being an intern, I have this as my project
+name, and I have these 2 files, which are context
+files. 1 is the company brief, which tells everything what
+is Medigrain Travel Group, and what is the team, what
+is the destinations that we usually take people to, what
+are the package tiers, and every basic detail about my
+company. And we have something called Meriden brand voice.
+How the brand actually talks to its customers over mail,
+over Instagram, or over anywhere else, like the customer voice.
+So these 2 context files make it very, very easy
+for every single chat to keep up to the baseline
+detail that we need to have.
+So the very 1st piece of advice of this class,
+very 1st detail that I would like to give you
+is that
+always make projects
+or
+tasks that you know will, keep on continuing in longer.
+Okay?
+Denice, you can convert charts into projects. Yes. I'll I'll
+come to that also. But if you are starting with
+anything fresh,
+go and make a project
+and then give some context. Now this context actually came
+from a cloud chat only before this class, I actually
+managed to design an entire scenario,
+design an entire fake scenario with this company. And I
+asked Claude only to give me some context files so
+that,
+it actually
+fills my context and it fills my instructions as well.
+Now we are telling Claude that, hey, you are operations
+and marketing assistant at Meridian Travel Co, a small London
+travel agency.
+Context, you should always assume we are a 3 person
+team. Nobody has spare hours. Give me an answer, not
+the essay. That's it. Okay. We are a very small
+team, and we work on tight hours. So whenever I
+ask you for anything, give me to the point answer,
+not extremely detailed something. The currency always flows in pounds.
+Use k for thousands above 10000. Okay? When you give
+me numbers, give me a number 1st and reasoning 2nd.
+So these are bit instructions for every single chat to
+follow.
+Whatever we are doing, it does not really matter.
+Okay. Whatever we're doing. I can definitely share the instructions
+here with you, but that won't really help guys because
+this is not the actual project that you're working on,
+number 1. And this is not something that you're actually
+going to follow.
+Imagine and understand what exact is the type of problem
+that you're working on, what is your project, And what
+kind of instructions do you want your chats to follow?
+It might not be the same. This is just an
+example. And every single thing that we are going to
+do in today's class
+is just an example.
+I have nothing to do with Meridian Travel Co, and
+I don't even want you to have anything to do
+with Meridian Travel Co. All I want you is to
+take it as an illustration and see if you were
+to do this. This is the approach you would have
+taken. And, guys, if you don't see instruction field,
+when when you open project, on the right side, you'll
+see memory, context, and instructions. Click on this pencil icon
+and do this. So now just to give you an
+example, in a new chat, in a brand new chat,
+I'll ask,
+how do we usually
+talk to
+consumers
+or customers?
+What are
+the brand
+voice rules
+of Meridian
+travel? Cool.
+So very basic thing. I'll,
+keep the very basic high commode,
+and I'll go. And in this meanwhile, I'll go to
+chat g p t where I don't have any project
+ready. Okay. I don't have any project ready. I'll go
+to a new chat, fresh chat, and I'll ask the
+same thing.
+Let's see what Chad GPD has to say.
+Just to show you, the context genuinely matters. Right now,
+it has all the answers. Meriden brand voice. The tone
+is warm, direct, no jargon, no mood promising, the rules,
+and what we never say, the model complaint. Okay. This
+is it. So every single thing is fed into the
+project
+beforehand. Before you even start the chat,
+every single thing is fed. Okay. This is the 1st
+step that I would like to give you is make
+projects for everything that you feel needs to be done
+again and again and again, and every single thing that
+is a long due task.
+Now we'll actually move ahead,
+and we'll go to explore connectors.
+Okay. We'll go to explore connectors.
+I'll click on this plus icon here. By connectors, what
+I really mean is that you can let Claude and
+Claude is just an example. You can do the same
+thing with chat GPT as well. Claude is just an
+example.
+I can let Claude actually go and control a lot
+of my other tools.
+A lot of my other tools.
+These tools can be if I go to connectors, this
+can be Canva. You all know that. It can be,
+Gmail, Google Calendar, Google Drive. It can be Meta Ads,
+Notion.
+A lot of tools. A ton of tools. Okay?
+A ton of tools.
+So we'll begin with our example. This is our brand.
+This is our brand, and you are our new intern
+in this company of a travel agency. So what all
+do you need? You definitely need a Gmail. Yes. We
+do need. You definitely need a Google Calendar. Okay. You,
+guys, please, please don't spam. I'm getting distracted slightly. I'll
+explain you everything and I'll give you time. I'll give
+you an opportunity to actually answer your questions, to actually
+ask and spam whatever you need to. But right now,
+please let me finish 1st. Okay. I was saying that
+connectors actually allow Claude to work in any way possible
+in a lot of my tools. And to explore what
+all tools do we have, we'll go to settings. We'll
+go to settings and we'll go to connectors.
+In connector, these are the tools that I already have
+connected. If you want to explore more, go to settings,
+go to connectors, and click on this add button here.
+You can browse connectors and Claude automatically
+has partnership with a lot of connectors here. You can
+just see anything you if you feel like you need
+to add Slack, click on this plus button. On the
+same browser window, it'll ask you to log in into
+Slack and you're done. That's it.
+Whenever you click plus for example, whisper flow is a
+tool that I use very frequently.
+And this is the tool that I don't have, added
+right now. So I'll just click on the plus button
+to show you how it is done. I'll click on
+the plus button.
+It'll retry
+and
+it'll
+log in. It'll ask me to log in. And once
+I log in, it's done. It's sorted. It's that easy.
+So I won't for now because
+my Gmail would get leaked. So, yeah, that that's that's
+how easy it is to connect any single tool that
+you have. That's 1. 2, you can only connect 1
+Gmail at a time, 1 Google Calendar, 1 Google Drive,
+1 account per tool at a time. So if you
+want to,
+connect anything else, you need to disconnect the 1st 1.
+Right now, let's just see
+and let's ask,
+the project to actually
+read our meals. Okay. So as you know, I use
+this for flow. So I'll just speak to actually ask
+him, I'll say.
+Look through my recent emails, like, 4, 5 emails that
+landed maybe today. Today is,
+8th of August, 8, 9 PM right now. Check all
+the mails that arrived in the last 2 hours.
+Pull out every travel inquiry that has come in for
+Meridian.
+And for each 1, give me the customer name, destination,
+number of people,
+and roughly what exactly is it worth, and also how
+urgent it is. Then tell me which ones have not
+been replied to and the total value sitting unanswered.
+Okay. So I'm just asking Claude to go through my
+mails because
+I if I check characters, I have my Gmail turned
+on. I have my Gmail connected. I have a lot
+of other things connected as well. If you don't want
+to waste a lot of tokens, you should turn off
+every single thing that you feel is not used in
+the given chat. But I know what else will be
+used in the coming chat, so I'll not turn off
+this. And I'll just ask to actually go through my
+mail, check it, and let's see what we get. In
+the meantime, if you remember, we actually ran the same
+query on chat GPT about Meridian Travel Co. I don't
+have reliable record of our established Meridian Travel Co brand
+voice rules in the context I can access right now.
+So it has nothing. It has just declined straight away.
+The only thing that I wanted to make clear with
+this 1st example, 1st illustration, which might seem very, very
+basic to a lot of you, and which is a
+good sign that you guys have stepped up in the
+game of AI, and you know how to make projects,
+why to make projects, and the base context setting in
+every chat is very important. So every chat that we
+open in the project here of Meriden company work, you
+as an intern open every chat. You'll have a basic
+context about the company. You won't need to over explain
+every single thing again and again. Now this is actually
+going through my emails and checking the exact unread emails
+or unreplied emails, which I also specified,
+should have come in the last 2, 3 hours.
+I'll show you another thing. Before actually starting this, I
+went to my mail and I mailed myself from other
+mail accounts. This is Vishwas Vishwas subscription work. These are
+the 5 mails that I sent myself. Santorini, honeymoon trip,
+and refund not received, revised rates, Tokyo. So these are
+the 5 mails that I've sent to myself on this
+Gmail and Claude is actually accessing this.
+Claude has just completed
+reading my mails and this is the detail. Let's go.
+Travel inquiries in the last 2 hours since 6 0
+9 PM. 8 people 2nd week of September 5 nights,
+Gatwick flights worth 11.6
+k pounds and 8 people. So it's almost,
+sorry, 8 people into almost 1500 pounds per person
+coming to a total of almost 12000 pounds. Your own
+Santorini rate example matches this almost exactly.
+Your own Santorini
+rate example, this would have come from the project memory.
+How how does it know what my own Santorini rate
+example is? Let's go and understand this. Do we have
+anything here in the company brief?
+In the company brief, do we have anything? Okay. No.
+In the brand voice, do we have anything here?
+We must have. We must have. Wait.
+Okay. We don't have it in the company brief as
+well. In the instructions,
+we do have money is in pounds,
+we do not have a Santorini example.
+Let me search for it.
+Here it is. Inquiry. 2 examples. Inquiry. Hi, Daniel. 5
+nights at Santorini for 8 in September works out. Add
+this purpose and including 5 from Gatwick. So this was
+the example that I actually gave in the context. And
+in the chat, it automatically
+identified what my example said. So this is the 1st
+inquiry from Daniel Okafor.
+If I actually go to my email to see if
+it fetched it right let's see. This is the mail.
+Hi. We are a group of 8, 4 couples looking
+for Sandro in the 2nd week of September. 5 nights
+decent hotels flight from Gatwick if you can do them.
+Cost per person, we are comparing 3 agencies, so please
+come back by the weekend. Thanks, Daniel Okafor.
+It read the entire mail. It made sense out of
+it, and it gave me a summary. Urgency high comparing
+3 agencies wants to reply by weekend, and today is
+Saturday. This is already a weekend. Amalfi Honeymoon, this is
+another inquiry.
+Tokyo, this is another inquiry. Not a new inquiry, but
+flagging. Sofia Marchetti emailed 0.333 time about her Maldives refund,
+and no amount stated in this email, but Tom has
+not returned her calls. This one's complaint not new business,
+but it's the most urgent thing in the inbox
+because Claude understands in a good normal terms,
+business's responsibility towards the customer who have already paid money
+lies above
+than business's responsibility to cater to new and upcoming customers.
+Your customers should be very satisfied.
+So unanswered all 3 inquiries plus the Sofia complaint. Total
+value sitting unanswered is this 15 k pounds Santorini plus
+Amalfi. Tokyo adds to that, but I cannot size it
+without a quote 1st because
+the project context has nothing to do with the Tokyo
+inquiry
+word is not stated in the mail as well. So
+we have nothing to actually count on it.
+Okay. Now
+what we actually saw was a capability
+of Claude to go and
+go through my emails, actually. Go through my emails and
+see whatever we have. So what I'll say is
+alright, Claude. I understood all of them. Now do 1
+thing for me. Draft the replies to Santorini group inquiry
+and to Maldives refund complaint.
+The re the refund 1 is very urgent, and the
+3rd time it has been flagged. So
+ignore
+ignore Tom and actually escalate the matter to me, to
+Vishwas.
+Give her my contact number that is 1 2 3
+4 5 6 7 8 9 0. Give her my
+contact number and ask her to call or WhatsApp directly
+on this number and ensure her that her refund will
+be completed in the next 48 hours. Also, reply
+to
+reply to the Santorini Group with an additional discount of
+1000 pounds because I want to win that deal over
+the other 2 agencies,
+and reply to the Amalfi Honeymoon
+client
+with
+a quote of 3200
+pounds.
+So see how I've actually handled all the queries. For
+Amalfi, maybe in my company, I've understood that 3000 seems
+a bit less. So quote her with 3200
+and see what happens.
+And on the refund case, I've given her my own
+contact number and asked her to contact me. And on
+the Santorini group, I've given an additional discount of 1000
+I have already Claude already knows what is my standard
+rate, so Claude will automatically apply that discount.
+that's it.
+Draft all the mails to their replies. Don't send them.
+Just draft them, and I'll manually check and send them.
+Now what will actually happen, Claude will understand the context
+which it already has. It'll write all the replies, and
+it'll have them saved in my drafts. Right now, if
+you go to my mail and you see my drafts,
+I have none. I I don't have any drafts. Okay.
+Drafts will actually come right now as Claude will keep
+on working.
+for the next 2 minutes, if you have any doubts,
+come to the chat.
+Meanwhile, Claude is actually working.
+2 minutes only, guys. I have my stopwatch on.
+Can I connect multiple Gmail accounts? No. You can have
+1 at a time, then disconnect, connect again, and get
+the work done.
+Why Claude? Because I find Claude very easy and very
+good to go.
+Claude feels very comfortable. You can do the same things
+with chat GPT as well, but I've been using Claude
+for, like, 2 years now, and I don't feel like
+an effort
+to switching to chat GPT.
+Got the phone number wrong. So they no worries. That
+might be a mess with loading, and you need to
+recheck your phone number. I actually want to
+let go of any phone number as random.
+How to connect with Wishart to Claude? I do not
+really understand what you are trying to say. You can
+just go and browse connectors whatever you want to use.
+That's it. And we're using a lot of tokens here.
+Yes. We are, definitely. But this is not a postpaid
+plan where your tokens directly convert into money. This is
+a prepaid plan. And as you can see right here
+at the bottom, I have
+5 hour window of limit. Like, I have, this window
+of 5 hour, and I have used 33 percent of
+that window, and this will resend in the next 2
+hour, 1 minute. And I also have a weekly limit.
+I've used 38 percent of my weekly limit, which will
+reset in 3 days 1 hour. So this is a
+prepaid plan of cloud, which come for 20 dollar, hundred
+dollar, 200 dollar. You can choose as per your usage,
+and that's it.
+Can you actually show how we can connect to email?
+I just showed you guys. You can just go to
+connectors, and you can go to add connectors, browse connectors,
+and log in with your email. That's it. That's done.
+Okay? A lot of people are saying kindly slow down.
+I'm really sorry, guys. I'll try to be as slow
+as possible from now.
+And let's see now.
+Let's let's stop with the chat. Okay.
+Yes, Sudhi. Hundred percent. You should always double check the
+phone number. I actually said a complete 10 digit number,
+but it took only 8 digit. But, yeah, this is
+just an example prompt. But, otherwise, if you're actually doing
+a real task, you should double check this.
+How do you downside the usage?
+I do not actually because I downside the user only
+by choosing the right model for the right task. For
+this task, if I wait for
+Opus 5, that would have been an overkill, which is
+not needed. So I'll go with Sonnet 5. This will
+get my task done perfectly well. We'll come to that
+by the end of the lesson to actually see and
+understand which model is required for what type of task.
+All 3 drafted and sitting in Gmail as a replies
+to the original threads. Nothing said. Let's check our drafts.
+We have our drafts. And as we can see, I
+just
+I just showed you the mail of Santorini
+couple by opening it so that's an open 1. Otherwise,
+these 2 are not even opened.
+Claude came. Claude read the mail. Claude drafted the response,
+and these are not even open. If I go to
+Amalfi Coast, Freya, congratulations. 6 nights in Amalfi for 2
+transfer included. Come for this amount, all in. And there's
+a little lower your budget, but it's full package with
+nothing added later. I can hold these dates until 15th
+August while you decide. Let me know. I'll get it
+confirmed before you're ready. That's it. This is good to
+send me. Okay. If I go to Santorini,
+this again says
+Santorini, and September
+comes for this price, including flights and all. That's an
+already 1000 pounds discount
+on the group rate. It's based on confirming before 20th
+August, after which the airline fare man shift as the
+price can go up. That's it. Send me the passenger
+name, then I I'll get it locked today. This is
+another mail drafted and ready to send. And the last
+1, the actual refund. Sofia Sofia, you're right to chase
+this. 3 minutes is way too many, and I'm sorry
+it dragged on this long. And taking note personally from
+here, not Tom. Your refund will be completed by 10
+August, 48 hours from now. As you all know, today
+is 8th August. Call or WhatsApp me directly on this
+number anytime, and I'll pick up Vishwas.
+That's
+it. These are these were just 3 mails. Right? 4
+mails, actually.
+You can have, like, 50 of them. You can have
+Claude read 50 of them. You can have Claude give
+you the context of 50 of them, and you can
+have Claude reply
+to the 50 of them in 1 go. And whoever
+was asking token usage,
+yes. For this, tokens will be used.
+But if something if some magical tech is helping you
+automate your tasks to this extent,
+you better spend slight amount of money on it. That's
+completely worth
+it. How did this sound, guys? How did this sound?
+Like, I know this is basic. We are going up
+and up from here. We are going intense and intense
+and advanced and advanced from here, but how did this
+sound? Claude actually went to my Gmail, read it, drafted
+replies. I just have to go and click send.
+I can also give powers to Claude to send that
+mail, but 1, that is not something that you can
+do right here in the web app.
+2, that is not something I would honestly recommend until
+and unless you are a pro and you have prompted
+and managed everything hundred percent perfect. Because right now, there
+are slight chances of errors even though it's 1 person,
+but that can mess up your work really bad. So
+I would not recommend
+going with that part of automatically
+sending mails without having them as draft. Right now, when
+you're beginning, you should just have them as draft. And
+once you can see and understand the draft, you just
+have to go and click send. That's it. It's all
+done.
+let's see and add 1 more thing in parallel.
+1 was the connector that I just showed you that
+is Gmail. Let's go to Google Calendar. If I had
+to show you my Google Calendar where is my Google
+Calendar? Here it is.
+This is my Google Calendar for the next week. I
+have 3 random,
+items planned.
+Supplier call, team review, and Instagram shoot. Random items. Okay.
+What I'll do, what I'll do is I'll go back
+to Claude,
+and I'll see and then I'm asked the scenario, random
+scenario. Let's go along.
+Hey, Claude. I now actually want to call the corporate
+off-site lead,
+for about a 40 percent trip.
+Find me a free 45 minute slot in my calendar
+next week,
+avoiding anything already booked, and draft a short email
+proposing that time.
+Also,
+make sure that 45 minute time slot should have 20
+minutes
+free on both sides before the meet as well as
+after the meet, and I would really like to have
+that meeting in the 1st 0.5 of the upcoming week.
+This is a very small example of my, week. Right?
+My week can be as jam packed as you can
+imagine. Let's let's do it right now. Okay. Let's just
+talk about Monday.
+I have,
+like,
+this.
+I'll I'll add random stuff
+no
+titles.
+At nobody works 6 30 in the morning.
+So do we have a 45 minute slot? Let's not
+even leave a space for a 45 minute slot.
+My day starts at 8 30. I do not have
+a 45 minute slot.
+Let's see.
+I would really prefer if that happens on Monday,
+and I would not like to take any calls before
+8 or after
+7. Sorted. So what it'll do is it'll actually go
+to my calendar. See, Monday is actually not possible, so
+it'll automatically
+send it over to Tuesday or Wednesday.
+I'll also try to fill in my Tuesday and Wednesday
+a bit so that it actually makes an informed choice.
+Let's go back here, and let's send it over.
+What I'm trying to show you right now is you
+can use multiple connectors at once. And there's not a
+limit on 2. You can use 5 also. You can
+just have them on here,
+and it can automatically work in parallel. Found tools, list
+calendar events in the given calendar. It's automatically reading my
+calendar. Okay. Then it'll go to my Gmail. It'll draft
+the Gmail, and that's it. Okay.
+2 apps can control can be controlled automatically
+simultaneously with a single prompt.
+Are we ready for something more intense? By the time
+this is getting done, I'll show you something called a
+notion.
+For any of you who has no clue what Notion
+is, I'll I'll use a definition which might not be
+the most accurate 1, but I'll try to explain it
+with that. Imagine having Google Sheets.
+Imagine having
+MS
+Docs,
+MS Word, Google Docs in 1 place. This is a
+notion. This is a database management, and this can go
+as basic as you want, and this can go as
+complex as you want. On the most basic level, you
+have something called this,
+a basic doc. Okay. This is Meridian's brand voice and
+this sorted. If I go to Meridian Travel, this is
+my basic Google Sheet. I have a basic stuff in
+bullets and pointers, and then I have multiple
+sheets beyond that. Okay. 1 sheet is called inquiries
+CRM. CRM is basically a customer relationship management
+based database where I'll have name, destination, estimated value, follow-up
+notes, person, source, status,
+how I'll actually manage all my trips going simultaneously. As
+a brand, I need to have a database management. So
+I have this ready, and I have nothing in it.
+I have nothing filled. But the fun part,
+Notion can also get connected with cloud.
+If you have heard of the term called MCP,
+MCP is actually the back end process
+of anything connected
+with anything. So Claude is accessing my Notion. That's a
+Notion MCP in work. Claude is accessing my Gmail. That's
+a Gmail MCP in work. GPT is accessing my, calendar.
+That's a calendar MCP in work. So don't get confused
+when you hear the term MCP. That's model context protocol.
+We won't go deep into the definition of that. Just
+understand that cloud on the back end can work.
+Okay. So that's what I was telling you. Monday does
+not work. Every gap in your calendar, that day is
+only 30 minutes, and you need 85. 20 buffer plus
+45 meeting plus 20 buffer. Tuesday's 1st opening is 8
+to 10 10 30 before your 10 30 meeting has
+room to spare. 9 to 9 45 gives you clear
+20 minutes on both sides and still leaves 25 minutes
+before your next call.
+So it has automatically
+fetched everything in my calendar, and this is the draft
+email. Because I did not give him a destination address
+like the Gmail, which has to be sent to anyone.
+For example, let's say it has to be sent to
+Amit.
+So if I give him a, address of Amit, it
+would have added that in the draft as well. Right
+now, it is in the draft, but it might not
+have a recipient.
+Okay. It's not even in the draft. By draft,
+it just means it's here. If I'll give him a
+Gmail address, it will send it to the draft.
+Now I was about to show you Notion.
+So I'll actually say I I should go like,
+super cool.
+Let's
+block that on my calendar,
+and send the mail to Amit 1 2 3 at
+Gmail dot com.
+Let's see if it has identified ad perfectly. It has
+identified that perfectly.
+Now, also,
+understand 1 thing. Like, take every inquiry you found in
+my inbox and add each 1 of them as a
+new row in my inquiries CRM database in Notion. Fill
+in the destination,
+packs, estimated value,
+source as email, status as new, and set a follow-up
+date
+2 days from now. Like, today is Saturday. Set a
+follow-up date for Monday for the 2 most important ones
+and Tuesday for the 1 that was at low priority.
+Add 1 line note to each, whatever you feel,
+relates
+best to the context.
+Now I have made all 3 of them go to
+work at once.
+It'll go block that in my calendar. It'll go draft
+the mail to Amit 1 2 3, and at the
+same time, it'll go
+fill all the data from the earlier tasks to Manush.
+This can go as complex as you want, guys. This
+is just the basic. This is just the beginning. As
+I told you in the beginning, we have nothing to
+do with meridian. We have nothing to do with travel
+agency. All we have to do is understand and think
+from the mind of a person who knows how to
+put AI to use, how to solve your own problems
+with the AI we have today. Also, it might ask
+for permissions.
+Always choose always allow only if you want to allow
+access to everything of that tool. I use that because
+I don't really believe it can do any harm to
+my calendar. If I actually go and actually go to
+my connectors
+wait a 2nd. Always allow. If I go to my
+connectors, manage connectors,
+you'll see what we have. For example, if I go
+to Gmail, I'll click this. Even though it is connected,
+the status is ticked. If I click this again, I'll
+see a lot of settings. You see? This means always
+allow.
+This means needs approval, and this means blocked. You can
+never do that. This. Read only tools, get email message.
+Do you allow Claude to read email messages? I have
+set it to always allow. You can go for need
+approval. So it'll always need an approval to do that,
+and you can block it, like, never do it. These
+things are set to need approval. That's why it has
+been asking me again and again. And I do not
+have anything as blocked. I want Claude to ask me
+everything before it actually does that.
+Now let's get the CRM rule sorted. Now the interesting
+part is that because we have notion connector okay.
+I could use notion here, but it's turned off for
+this chat. Oh,
+if you remember, I had notion turned off.
+So I it's asking me to turn on. Turn on.
+No worries. Use. It'll use it. What I was telling
+you that in my Notion, I have a lot of
+pages, a lot of databases, a lot of, documents, sheets,
+everything. It'll automatically find the most suitable 1, which is
+the CRM for my Meridian company work. Actually, I don't
+own anything like Meridian. My own Notion is filled with
+everything but Meridian. I just made the CRM today before
+this class, and it'll understand that we have Meridian travel.
+We have an inquiry CRM under that, so it'll fill
+it here right in front of your eyes. Okay?
+In the meantime, do we have a our thing blocked
+on calendar? Yes. Call 40 person corporate off-site with Amit
+9 to 9 45. Do we have it in the
+drafts? Yes. We have it with Amit 1 2 3
+proposal and the entire mail written.
+Is it crazy, guys? You can control as much as
+you want with just 1 prompt if you know how
+to utilize your connectors the right way. And everything is
+set to source email status new. Okay.
+Yes. It's done. It's done right in front of your
+eyes. We have estimated values here. We do not have
+it here. And see how it actually reduced the value
+from to, 11 600
+pounds to 10 600 because in the reply mail, I
+actually sent that 1000 pounds discount.
+We have destination. We have default view. And the reason
+in the beginning why I said that it's a mixture
+of MS word and Excel or Google Docs and Sheets
+because in this sheet, you can actually open any tab
+and write as much as you want to. This is
+another page of your writing. You can write anything. So
+this feels very comfortable to a person like me who
+wants to have everything sorted in 1 place instead of
+using
+sheets for anything else and docs for anything else. We
+have name, destination value, follow-up by dates, notes,
+persons, source, and status.
+That's it.
+How does this feel, guys? How does this feel?
+Is it interesting? Is it crazy? Or does it feel
+very basic? Be very honest with me.
+I'm waiting for your replies in the chat, guys.
+Okay. Okay. Okay. Awesome. Interesting. Crazy. Overwhelming. Basic. Basic. Lovely.
+Interesting. Difficult. Okay. Okay. Okay. Guys, repeat. Wait. Wait.
+To everyone, it feels interesting and amazing. You have no
+clue what all the world of AI has for you.
+Okay? To everyone, this feels overwhelming.
+This might because I am doing a lot of thing.
+When you'll actually get on get on your hands dirty
+to do a lot of things, You'll understand everything. Guys,
+don't try to follow. Don't try to follow. Please focus
+on my screen. Don't try to do it side by
+side, and you'll have recordings. You can see and understand
+and practice on your own. And to everyone,
+this, seems very basic. We'll try and explore some connectors
+which are not as basic as Gmail, Calendar, or Notion.
+I'll actually go, and I'll think of,
+improving my business. I'll think of getting more clients to
+my business. So I'll do a research.
+We'll close this chat. We'll go to a new chat.
+Okay. And I'll I'll I'll make a deep research thing.
+Since we are an intern, I would like to impress
+my managers. I would like to impress my,
+supervisors,
+my seniors. So we'll run a deep research. Before that,
+I'll just take 1 question.
+Screen that shows Google Doc, is it a different AI
+or connector, or is it Claude itself?
+This Google Doc, if you are watching,
+like, if you are actually okay. I don't have any
+Google Doc open here.
+If you mean this 1, which we actually get to
+see in between, like, the pop ups like this where
+I actually allow, that is cloud screen only. You get
+click yes, no, allow, don't allow, everything on the same
+chat only. Cloud does not want you to go anywhere
+else.
+If you actually have the Google doc open in any
+other tab or Gmail or calendar, you can see it
+for your own confirmation, for your own understanding. And I
+am showing that to you so that you understand how
+everything is happening in real time. But in real life,
+when you know how to do and you are not
+teaching someone, you are doing it for your own self,
+you do not need to have them open in a
+new tab.
+You can just message Claude. You can just prompt to
+Claude, and it'll get it done in the back end
+without even you needing to open that. Okay. Now let's
+go to a new chat, and let's think of research.
+Okay. Again, I'll,
+use this peripheral. I talk. You'll listen to that. Let's
+listen to that.
+Alright, Claude. Let's do a research.
+Research which short haul destinations are trending for October to
+December 20 26 for
+UK and European travelers,
+specifically aged 25 to 40. For the top 5, give
+me, approximate idea of typical 4 night package price per
+person,
+what competing agencies are charging,
+the peak booking window, and 1 risk for each. Cite
+all your sources.
+This is a very basic, very level 1 prompt. You
+can go as deep as you want to. You can
+go
+even more intense. The research will take more time, and
+you'll get a better idea of what exactly it is.
+So as an intern, I want to impress my seniors
+by suggesting them new
+strategies, by suggesting them new openings that we can have
+for our consumers for the last 0.25 of 20 26.
+So what I'll do is I'll actually have it run
+at SONNET 5 high. Now
+see basic detail about Claude models. You have all these
+models. Haiku
+is plain level 1. You can talk to it like
+Google. You can search anything. You can understand the meaning
+of anything. You can fix grammar. You can take opinions
+on your scripts or anything like that. If you want
+to go more in the depth of the subject, always
+use Sonnet. Sonnet has multiple models like 4.6
+and 5. Right now, there are only 2. 4.6 a
+bit is a bit,
+base. 5 is a more upgraded version, and it understands
+everything else about your everyday tasks. This is more than
+enough. Do not move to opus for your everyday task,
+and this comes under the category of everyday task. In
+this, you can also decide the effort, low, medium, high,
+extra max.
+Now what does the effort mean? Effort means how well
+will the model
+self contradict
+if the model actually read from a place that competing
+agency is charging 1000 pounds for any specific x y
+z thing.
+Haiku will give that to you.
+SONNET 5 at a low will actually check it from
+1 more area and give that to you. SONNET 5
+at max
+will never ever trust its own self.
+Okay. This service is offered at 1000 pounds. Let me
+check to 10 other sources. Okay. Someone else is also
+offering at 1200
+pounds. What is this? What are their sales?
+How will our customers appreciating that? Some other agencies also
+offering it at 800 pounds. So are they getting good
+share of market or not? It can automatically
+go layer and layer and layer deeper into it to
+get you the most
+thought through answer
+to get you the most well researched,
+well known
+and something which has been self contradicted. Because understand 1
+thing, if you set anything to max, that'll, of course,
+consume more credits, more tokens, take more time, consume more
+cost, but
+that is the most under confident thing an AI model
+can be. And what do you do when you're under
+confident?
+You self doubt, and you reach again and again. The
+low version is over confident. Okay. What I found is
+what I found. I'm cool. I'm good to go. What
+I found is perfect, and here is your answer master.
+So Outskill just answer to me in the 1st query
+itself. That's why it's fast. It's cheap. So that's how
+you decide between the model and the effort. Right now,
+I'll go with sonnet 5 and high because that feels
+fine to me.
+Also, the risk for each cite all your sources sources.
+This read it as a problematic,
+narration, so I need to correct it as
+cite all your sources and the risk for each 1.
+So I'll send it over. And in the meantime, because
+this will take some time, we'll move ahead. Okay. We'll
+move ahead and we'll come back to the research after
+some time, like, after 3 to 4 minutes. I want
+to show you something called gamma.
+We have something called gamma
+dot app. We can actually convert this entire thing into
+a presentation to show to our seniors
+because I am an intern. Who is going to take
+my thing seriously? Like, whatever I have to say, who
+will take me seriously? Nobody.
+If I present it with a proper
+slide deck, my thing will have way more weightage.
+Whatever I'll be seeing, it'll have way more weightage. Okay.
+Just give me a 2nd, guys.
+I'll log in to gamma 1st,
+and I'll show you how actually to get started with
+this. Yeah. We are ready.
+So this is Gamma, and I'm on a free plan.
+Claude, everything that I've showed you till now,
+that can be done on a free plan. You do
+not need to have a paid plan necessarily.
+So I can go here. The research is ongoing. You
+look at this. It's understanding Lisbon holiday plans
+and easyJet holidays,
+Budapest holidays. It's scrolling through multiple sites at once, like
+8 results, 7 results, 7 results. Everything is happening in
+parallel,
+and it's reading articles, understanding the pricing, and we'll get
+a refined result. In the meantime, I was about to
+tell you that we were at Gamma.
+Gamma has a lot of pre generated templates. You can
+all also go on their platform to create a lot
+of presentations. This is a very
+easy way to create presentations. This is a very go
+to way to create presentations, and this uses AI, of
+course, to make everything that you want.
+The interesting part is we have an MCD for gamma
+as well. We have a connector for gamma as well.
+If I go to connectors, I can connect gamma, and
+I'll turn it on for this chat. Now when the
+reply of the deep research is done, this actually is
+not the deep research, guys. If you go here,
+you can click this button of research. This will take
+it into a more layered research, which will take at
+least 2 hours,
+1.5 to 2 hours, anywhere between that. And it'll give
+you, like, a proper thesis of document. Like, hey. This
+is all what I found. This these are resources, everything
+else. I'm not going that way. This is a basic
+research.
+So I'll connect gamma, and I'll ask it to
+convert this entire thing into a presentation for me. Again,
+using a connector.
+Taking it to a level up,
+convert it into a presentation,
+give me that file here in the chat, draft a
+mail to all my senior management team,
+asking for their dates of a meeting,
+and block that on my calendar. We'll do this. Okay.
+We'll do this right away. But right now, we are
+working
+on
+the costing. Okay. Here we have the top 5 short
+haul picks for October to December.
+Is Santorini, Amalfi Coast, Coastal Croatia.
+Okay. These 3 are shut down. So these 3 don't
+make it to the list.
+What we have is Prague. We have, Marrakech. We have
+Lisbon. We have Budapest, and we have Iceland.
+We have these 5 locations
+and, peak booking windows, main risk, what competitors charge, and
+approximately 4 night price per person. We have everything.
+Okay. 1 thing worth flagging as an assumption, not a
+fact. The 4 night price column is built by scaling
+the 3 night and 7 night figures I actually found.
+Since exact 4 night October to December quotes were not
+consistently available. This is a very, very good thing about
+Claude because I don't get this in GPT enough, which
+might be my personal experience as well. But Claude is
+very honest with everything that's also negative.
+What it's trying to tell that it found most of
+the places, it found either 3 night prices or 7
+night prices because packages might be planned in that way.
+So it automatically,
+applied some basic maths and gave me 4 night prices,
+but that might not be the case. There might be
+some booking agencies or companies or hotels which are only
+capable of giving discounts on 3 nights or 7 nights.
+So 4 night might not be exactly very close to
+what it has quoted.
+It's very honestly telling me that or flagging that to
+me.
+So I'm not wasting time reading this because I'm not
+an actual intern in this company. What I do,
+understand that you have to read this. It's your job.
+It's your work, whatever work you're doing. And you can
+ask any questions. You can do any changes. You can
+talk to Claude here. You have all that raw data.
+And then after that, when you're ready with it
+okay. Perfect. So I want to actually pitch it to
+my senior management and ask them that, hey. We should
+also have these packages on our website because these are
+the things that can attract more audiences. These are the
+things in trend and fashion.
+Make
+a detailed deck on gamma. You have gamma MCP connector,
+and make a detailed deck on gamma,
+which explains everything
+in explains everything in good enough
+depth and shows the positive
+monetary value behind it.
+Show that there is an actual demand.
+And if we actually go forward with this, we'll get
+good enough clientele. We'll get good enough sales for the
+last 0.25 of 20 26.
+That's it. Make that deck. Give me the downloadable link
+of the deck right here in the chat.
+Draft a mail to all my senior management team. I'm
+mentioning their mail IDs below. And
+schedule that in my calendar
+for
+Wednesday,
+3 PM. Give it a 1 hour window.
+Is it sorted?
+Meals can be anything like this at Gmail dot com.
+This at
+Gmail dot com, and this at
+Gmail dot com. These are the mails. I'll send it
+over. It'll automatically
+work with Gamma,
+and we'll, parallelly,
+move to the next step,
+which is very interesting. I love that step, guys. In
+every single class, that's my favorite part.
+Okay. This is doing the work. We remember this. We
+are not forgetting this. I'll quickly tell you what we
+did. We did a deep research on what are the
+short hauls that we can do in the last 0.25,
+everything that's in trend. And because what we usually offer,
+Santorini, Amalfi, and Coastal Croatia is not something that we
+can go in winters. So we need to find other
+ventures, other avenues to actually offer people with.
+And then we are making a deck via gamma to
+pitch it to our senior management.
+Cool? Now in the parallel,
+I'll actually go to a new chat. I'll open Claude
+in a new chat.
+Here it is. In the project only, I need to
+have it in the project only. It'll show my past
+chats here.
+Yeah. Here we have 39 minutes, 14 minutes, and just
+now we have the context all set.
+And before this class, I actually made a fake Excel
+sheet. This is meridian bookings raw. Oh my god.
+Look at how messy this is.
+Would you like to read this? Would you like to
+give your time to actually read this? This makes no
+sense. This this is a literal headache on paper.
+What I'll do is I'll actually clean it up. I'll
+actually clean it up without
+going
+anywhere else apart from this page.
+What I'll do is I'll just go to extensions on
+top of it. We are on Google Sheets. Nothing new.
+Most of the people in this class use this almost
+daily in their workflows. And even if you don't, you'll
+need to use this anywhere or the other. You will.
+We'll go to extensions.
+And in the extensions, I have something called chat g
+p t, and I can open sidebar. Now you might
+not have it, so I'll just show you how to
+add it. I'll open sidebar,
+and I have a chat g p t sidebar open
+right here with me. I'll say any command to chat
+g p t, and it is sorted it for me.
+So for example, I'll say, you can see you have
+a detailed sheet of meridian travel company booking master data,
+and it's a complete mess with no tagging, no color
+coding, nothing sorted, nothing feels easy to read. Make sure
+you design it well. Make sure you color code it
+well. Make sure you align it well. You format it
+well,
+and delete all the duplicate entries which you feel.
+If you're dicey on any duplicacy, do not take an
+action. But if you are sure if a perfect entry
+is duplicated,
+delete that on purpose.
+So for now, what I'll do is I'll duplicate some
+entries so that chat GPT
+can identify them. I'll duplicate it right here. Okay.
+And in the meantime,
+while my chat GPT is working,
+I'll take you to the process of how to add
+this into your Excel. You just go to a new
+tab. You go to chat GPT. Okay. You go to
+chat GPT, and you go to something called apps. You
+open their sidebar.
+You go to,
+library
+no. Not library.
+Sites.
+They have changed it. Wait. Go to marketplace
+of
+chat GPD. Search this.
+They have changed it. We'll go we'll go to Google.
+We'll go another easy way down. Don't worry about this.
+I'll just search for
+sheets
+chat g p t
+connector.
+Google Sheets chat g p t connector and yeah. Here
+it is. Apps and spreadsheets. This is the exact link,
+guys. I'm dropping the link in the chat as well.
+Chat g b t dot com slash apps slash spreadsheets.
+Earlier, this used to be a section in the chat
+g b t window, but right now it's not. Just
+come to the screen and click on install chat g
+b t for Google Sheets. You can do the same
+for Microsoft Excel as well. But when you go and
+click this install ChatGPT for Google Sheets, it'll ask you
+to log in, and I already have it installed. I
+can uninstall. It'll add as a Chrome
+extension or your browser extension, and you can have it
+work simply by going into extensions, and and then going
+into chat GPT and open sidebar. So right now, it
+has read everything. Allow chat GPT to edit your spreadsheet.
+I am allowing now because this is not a confidential
+or important data. If you have that, just 1 tip,
+guys. Always make a duplicate.
+Always just go to file and make a copy. And
+in 1 specific copy, run chat GPT.
+Then by the end of it, match the copies either
+manually or if there's a huge dataset, match it through
+AI. And once it's done,
+you can delete the previous copy. Because even though it's
+messy, AI can read it very well. Humans cannot. This
+is a literal headache for humans. We'll let it run-in
+the parallel for this as well.
+Now what I'm about to show is very interesting. We
+are about to convert this entire data into a very
+clean looking
+dashboard.
+This is getting done. We'll clean it, and
+and let's see what we have. In the meantime,
+are we done with this?
+No. This is asking for my permission. Cloud wants to
+use generate from gamma.
+Always allow.
+And this is working in gamma. Where does the error,
+guys?
+Okay. There's no error. It's still working. This is the
+detail. Have a look. Thinking, orchestrating, verifying, weighing, structuring, architecting,
+structuring, structuring, architected,
+streamlined card sections, and it's still working with gamma. Something
+is happening. Okay.
+This is getting done here. In the meantime,
+we have it ready. Look at this. It's it's still
+working. It's not completed. It's still working with the color
+coding and with the dates. Look at this. We have
+multiple,
+formats used for dates. Sometimes
+date month here, sometimes something else, and everything is sorted
+to some the similar thing.
+Look at this. This law also get changed
+right in front of your eyes. Okay.
+Booking reference number, booking date, customer name, phone number. Everything
+will be so clean that you can fetch it in
+a glimpse.
+Confirmed has multiple spellings. Sometimes c is small, sometimes c
+is capital. The same goes for pending, sometimes all is
+capital. This feels very uncomfortable to the eyes. This will
+also get sorted
+right in front of you. Wait for a 2nd. It's
+working.
+Yeah.
+Okay. No. It's not corrected.
+So with just 1 prompt, I was able to restructure
+my entire Excel sheet. I was able to color code.
+I was able to make it look not just aesthetically
+beautiful, but readable also. Like this is easier to read.
+This is sorted enough. That 1 was a headache.
+And now I'll also show you how to make sense
+out of it, how to analyze this, and then convert
+it into a dashboard. Again, guys, I'm just an intern
+trying to impress my manager.
+And by the end of it, we'll try to find
+a new job because we're done with this company.
+It's
+still working. Let it work.
+Let it do its task. In the meantime, are we
+ready with this? No. It's asking another permission. We've given
+it a permission.
+Generating gamma, this should only take a minute or 2.
+We are here.
+This is the entire Excel sheet.
+This is working. In the meantime, if you have any
+doubts, you can start asking in chat. We'll have only
+stopwatch has begin.
+How does that work with Excel with more than 1
+tab? That works fine. You just need to have chat
+g b d pro, of course, because having multiple chats
+in parallel will slower the usage, but that works fine.
+For connectors, will cloud provide and connector to basically have
+anything installed? No. Not anything at all. The other party,
+which is the Gmail calendar notion or any other party
+or the gamma should have that permission.
+So only after that, you'll be able to do that.
+My company has access to cloud code only, not desktop
+slash online version. Can I still do this on cloud
+code? Yes. You can. But that might feel, 1,
+not very user friendly, and 2,
+not
+very easy to begin with. Like, if you have been
+a coder or if you are not very intimidated by
+that coding interface, then it's all fine. Is gamma free?
+Yes. For a lot of extent, gamma is free. After
+that, you can definitely consider buying a paid plan, but
+you can make a lot of templates for free.
+Can you show the prompt again? Okay. My
+GPT prompt, that was a very basic 1. I just
+blabbered anything out. You I can definitely write a better
+1 with
+exact details. Okay. How is the extension working? Is it
+accessing the content on the HTML page, taking control of
+actioning on my behalf or via API calls? Nothing. It's
+not that complicated. The extension has already been added to
+my Google Sheets with my login and on this specific
+browser. That's it. It's reading this sheet and working right
+here. Notion is for database management of anything else that
+you, are working with. Okay?
+is it safe to give access of Gmail to AI?
+Again, that's something you need to answer for yourself. 1,
+what is something so confidential that you do not want
+to share? If there's something like that, do not go
+with that. Do it manually. If there's something that is
+supposed to give do mass work,
+for consumers or to reply to such customer care mails,
+you definitely can. There's nothing there's no harm. 2 3,
+when I showed you the customize button, like, if if
+I go back to cloud, I click on the plus,
+I go to collectors, I go to manage collectors,
+and I show you Gmail here. Always see what permissions
+have you always allowed, what permissions need approval, and what
+permissions have you blocked. This is a very important step.
+And,
+I have to click and hold the control window used
+to whisper flow, but you're not doing that. I just
+have a main shortcut on my mouse.
+I have this button on my mouse. Wait. This is
+not being in focus. This button.
+Please be in focus, bro.
+This Outskill. I just click this button, and I can
+speak for as long as I want. And once I
+click that button again, it's done. So you can also
+customize the shortcuts. Okay. We'll we'll get back to that.
+We'll get back to that.
+our research, I hope it's done. Okay. It's almost done.
+It's finishing up. And in the meantime, we have our
+Excel also done.
+I'm not really happy with how confirmed has multiple spelling
+the spellings
+spellings. Sorry.
+Spellings.
+I'll I'll go back and say,
+convert everything in status to a drop down menu with
+which everything has a similar name, like, confirm somewhere has
+c, capital c, small, or all caps. That should not
+be the kind of inconsistency
+inconsistency that I want. 2nd, every single amount should just
+be in pounds.
+3rd,
+the in the persons, I just only want to see
+numbers,
+not numbers with text somewhere. 4th, And the package type,
+I only want to see a drop down menu with
+similar
+type of spellings and entries. In the destination, again, I
+want a drop down menu, and
+I want the same formatting
+of all the dates. Everything should sound like a number
+for date, 3 lettered
+text code for the month, and then the year. And
+I need the lead source to again be a drop
+down menu, consultant to again be a drop down menu,
+rating make should make sense. Like, 4 6 1 4
+6 is never a rating. So make sure you flag
+that in a different color,
+give me the entire thing in a tabular format with
+borders.
+So this was my request. This was my specific request
+on how to change everything. Earlier, I did not be
+I did I was not this specific. Right now I
+am. So I'll let it work. And in the meanwhile,
+we'll go back to our clock chat. Do we have
+our deck ready? Let's see. We have our deck ready.
+done. We have our deck.
+Email
+is drafted to all 3 addresses not sent. This is
+a subject. I left a your name placeholder on the
+sign off since I don't have it because this understands
+Vishwa's name is actually the owner of a Meridion company.
+But I'm an intern, so it it does not have
+the intern's name. And calendar, 1 thing to confirm before
+I set this up, you said Wednesday without a date.
+I'm assuming you mean the coming Wednesday, 3 to 4
+PM, with all 3 addresses invited since creating this will
+send calendar invites straight to the inboxes. See the word,
+and I'll put it on calendar. Because it was confused,
+it has asked me for con confirmation. Now if I
+click edit in gamma, I can actually see what it
+has created.
+Let's go and have a look.
+Winter 20 26, short haul opportunity, adding trending destinations before
+q 4. Okay. It has photos the gap in our
+current catalog. We have Santorini and Amalfi Coast, but most
+of them actually close in winter.
+Okay. Then we have, why now? The market signal is
+real, not a guesswork. Now this has a lot of
+corrections to make. Definitely. You can work better on the
+text. You can remove this AI blabber. You can make
+it less text heavy. You can go for as many
+iterations as you want. You can do that manually as
+well. You can add anything. You can, type in anything
+as you want. But, again, I'll go to Claude and
+ask it to correct a few things for me. This
+feels good,
+and I'll just see.
+Alright. I've read the deck.
+Just make a few changes for me. 1, make it
+a little less text heavy,
+because this should just be like something with speaker notes,
+not with speaker notes. I have to explain it to
+them, and I should just get the guidance. That's more
+than enough. 2, make sure, I have good enough photos,
+and I have good enough real proofs of the proven
+demand that other agencies are doing well in this space.
+again, the same. Make it less text heavy. And for
+the email, perfect. They are drafted. For my name for
+your name,
+choose,
+Tanya. Choose Tanya. And for calendar,
+yes. 12 August, 3 to 4 PM. Perfect. Now do
+everything. Give me the downloadable PDF here. Choose that entire
+gamma deck and turn it into a PDF for me.
+Give me the downloadable PDF link here without any excuses,
+and get it done for me.
+That's it,
+guys. We'll have it sorted. In the meantime, we are
+getting done with this.
+Okay. My usage limit is reached, guys, because I'm on
+a free chat GPT plan. So what I'll do, this
+is what I have. I what I wanted to explain
+you is done. You can get it done just with
+a sidebar.
+Now I won't take much time, and I'll actually go
+to this drive folder, which I already have in the
+beginning, which I already had, and I'll download this. Meriden
+bookings raw. This is downloaded.
+Yeah. This is downloaded. I'll go back to Claude. I'll
+go to a new chat. I'll upload this file that
+I just downloaded.
+And now we'll actually go
+and let Claude analyze this because we are a bit
+short on time, and I have to cover something else
+as well. I would not, like, just go log out,
+log into another GPT, get this done.
+I just say,
+alright, Claude. 1,
+I need a cleaner sheet out of this, which makes
+sense, which has all the formatting right, which, is easier
+to read, which is rightly color coded.
+Add it to my Google Drive.
+Give me the link right here. You have access to
+my Google Drive. Also, in the parallel,
+analyze that. Do not just clean. Analyze that. Give me,
+give me the 5 numbers of the owner of this
+agency that actually needs to see, and tell me why
+each 1 of that matters. Tell me the single most
+uncomfortable thing hiding in this data.
+Tell me which salesman needs a raise, which is converting
+very well or which is getting best ratings.
+Give me the most valuable top 3 insights which are
+good for our company, and give me the most valuable
+top 3 feedbacks which we can definitely improve going forward.
+So that's how I can actually analyze a sheet. Again,
+this is very basic. Oh, it says let Coburg clean
+and merge your data. If I download Coburg, which is
+something new, I can let it work in my Excel
+just like I was letting GPT work. So right now,
+I'll need that. So I'll go with this. I'll use
+Sonnet 5 high. I'll let it run-in the parallel,
+and we'll build the dashboard out of this.
+Right now, this will take time.
+This was,
+allow once. Okay?
+Let's let's go to the next step.
+Because after this, I'm done with the idea of you
+being an intern in Meridian.
+You you are you are more than that, mate. You
+you deserve more than that. You are way too smart
+to be an intern in such a company.
+Let's go and find you a job somewhere else.
+Because now you feel that you deserve better.
+You you your name is Maya Fernandez, by the way.
+I'm also reading for the 1st time. I had all
+this fake data just before this class. This is Maya
+Fernandez resume,
+and this is the job description of another company, which
+is Voyager JD. This is a digital marketing executive.
+Your role is now digital marketing executive of Voyager named
+brand,
+and this is your CV. So I'll have both these
+things downloaded,
+and we'll go to a new chat. Okay. We'll go
+to a new chat.
+Now you have to remember that we began with something
+named project. Guys, don't forget, by the way, we have
+2 things running in parallel. We have this, our deck,
+to be aligned with the senior management that you have
+to impress, by the way, and we have a sales
+data analysis going in parallel. We have kept them on-site
+because you now feel very confident that you deserve better.
+And now I'll get you I'll tell you better ways
+to find a job or look for a job or
+maybe improve your resume because that matters a lot.
+A lot of companies these days also have
+resume AI,
+detectors.
+The 1st step to shortlist your resume, they have some
+AI detectors. And if that feels completely AI generated,
+they'll reject it straight away. They'll reject it like in
+the very 1st
+scan, and you won't even reach a real human reading
+your resume. But
+the 1st things 1st, we began this conversation
+with you
+making a project named Meridian company work.
+Okay. Now when you're about to find a job somewhere
+else, that does not make sense to talk here. That
+does not make any sense to talk in this project
+because the context of this project has nothing to do
+with you finding a new job.
+So so why why would we do this?
+Why would we ever want to do this?
+Now what we'll do is we'll upload the
+resume and the job description so that we
+help ourselves
+stand apart from the crowd.
+I'll just go. I'll add files.
+I'll go to Meridian Travels. I'll add resume and the
+JD.
+And we will actually
+try to
+restructure the resume specifically
+customized for JD. Okay?
+Let's let's go something like
+here is the job description of a company that I'm
+interested in.
+You have that as a 1st attached file.
+Score it out of a 10 for someone like me.
+My name is Maya Fernandez, by the way. This cloud
+account might belong to Vishwas Nader, but forget him for
+a 2nd.
+Score it out of a 10. Score it out of
+10 for someone with a business degree,
+1 marketing internship
+at a small d 2 c brand, and another marketing
+internship at Meridian
+Travel Company where I have proven record of increasing their
+sales, bringing in better ideas.
+And I also have a personal Instagram page. Tell me
+honestly whether it is worth applying,
+and what exactly would make me a stronger applicant
+in the next 2 days.
+So, basically, this is how I begin. And the line
+that I added that forget which was because my Claude
+already has some context about me. All that I do
+when I use Claude like crazy, I spend 3 to
+4 hours of my day here. So it has a
+lot of pre fit context. I need him to forget
+that for a 2nd. So this is about Maya Fernandez.
+We have a resume,
+and this is about Voyager. We have the GED as
+well. 1st of all, we'll begin with
+Claude understanding
+about the GED and my resume. And since we don't
+need Claude to actually go on the Internet, read a
+lot of things, everything has to be understood here and
+made sense out of here. So I'll
+reduce this to low, low effort. Okay. And I'll send
+it over.
+This will get,
+planned. This will get this will make sense actually.
+And we get we got an instant reply.
+Fair fit. Worth applying. Scores sell out of 10. White
+lines of business degree clears the bar. They need a
+business degree, and the personal Instagram page is listed as
+more important to them than your CV. Okay? We have
+this in the GD. Marketing internship by d 2 c
+brand plus travel sector experience at Meridian is close to
+a direct hit. This is a travel platform selling to
+a similar demographic.
+You are not translating your experience for them. You are
+handing it over pre matched. Okay?
+Why it is not a 9 or 10? No meta
+ads manager experience shown anywhere. I don't have a meta
+ads manager experience, but they need that.
+No cap cut or premier, no video editing. They list
+briefing, reuse, and on screen copy as core daily task,
+and I don't have that experience. Like, Maya does not
+have that. I my entire day goes into anything.
+What would move the needle in 2 days? Get meridian
+onto the resume properly with a number that does not
+help you with sales figure, increase x by y percent,
+nothing like that. We need a proper number. Send the
+Instagram handle without being asked twice. Spend 1 evening in
+a free trial of meta ad manager or Canva ad
+templates and get literally anything like even a boosted post
+on your own page,
+because this becomes a nice to have. If you have
+any old footage of photos, cut 1 15 2nd ring
+in cap cut does not need to be good needs
+to exist. So you can say you have touched the
+tools they use daily.
+Cut career objective from the resume entirely.
+It's generic and every recruiter skims past it to replace
+that space with 2 lines summary that names the travel
+and DTC experience upfront. Now what do we have here
+guys? We have 1
+that is needed.
+2, that is not needed. Specifics for the JD. If
+I say,
+okay. Let's say I have to apply for this role
+2 months later.
+What all skills can I focus in the coming 2
+months in order to be a perfect fit for this
+company and make sure I get this job? This is
+my dream job.
+It tells you what you need to do in the
+next 2 days. Like, just open the software. Just make
+any video. Even though that's not good, that would work.
+Just boost any of your own post on your own
+Instagram.
+That would give you an idea on what meta ad
+manager looks like. Okay? And,
+don't go with increased x by y person. Give me
+the actual numbers. If we have 2 months,
+2 months is enough to close every real gap on
+this JD and walk in as near perfect match instead
+of a hopeful 1. Here's where to put the time.
+Meta ads manager, you can go with that. Video editing
+in CapCut, you this is how you can go with
+that. So these are just the insights and advantages
+of what you can actually work upon.
+Now let's do 1 thing.
+Okay. Ask me all the questions that you want to
+know about me and redraft my resume.
+Imagine I,
+did everything required in the next 2 months, and we're
+talking after 2 months. Now I know about video editing.
+I know about SEO and keyword. I know about meta
+ads. I know about
+Instagram page, metadata, everything. I have all the numbers sorted.
+Ask me everything that you want from me, and then
+give me a revised resume
+ready to apply to this JD.
+Why am I doing this? Because
+all the AIs, all the elements work on patterns.
+And the pattern,
+in the JD
+is actually something which demands a specific type of thing.
+And your resume, if it fulfills that specific type of
+thing, your resume is neither going to be rejected by
+their software
+nor by their human HR setting.
+Our resume says, to secure a challenging and dynamic position
+in a reputed organization where I can utilize my skills,
+knowledge, and abilities for the growth of the organization as
+well as for a while. This is this is a
+lot of fluff.
+I honestly don't think companies would appreciate this. This is
+just wasting
+the time of the HR. This is just wasting,
+the
+space that you have on your CV. Just get straight
+to your achievements, your capabilities, all these things should be
+left to the interview. This is
+very polished
+sentence that nobody likes to hear because they know this
+is made up.
+Coming to the degree, we have this internship experience,
+worked on the social media handles,
+assisted the marketing team, made reports, and helped with content
+creation. It has nothing conclusive.
+What did you do? How many leads did you get?
+How much business,
+did they get because of you?
+And did you train someone or not? Anything like that.
+You were a sales assistant. Okay. Again, no numbers. Numbers
+are very important in CV. These are very generic advices.
+The more you research, the more you work with Claude,
+the better you'll get on these advices around making the
+CV. But right now, my attempt is to show you
+that
+let Claude ask you all the questions. And when you
+answer them, Claude will give you a customized CV
+for that JD. So every JD that you get, make
+a project, add your original resume, which has everything that
+you have done, and just give it a JD. It
+can customize the resume for you for every JD, and
+that's how you maximize your chances of landing a perfect
+job. Now,
+okay. I'll just quickly go through all these questions and
+answer it randomly.
+My job title was,
+digital media executive, and I worked there for
+6 months.
+I brought them actual business of 1 lakh pounds.
+I increased their bookings. I launched
+5 new city tours because they were only concentrated to
+3 city travel tours, and I
+I pitched the idea of moving to more 5 cities
+on the last 0.25 of 20 25. And then that
+brought in
+over 1 lakh pound of sales.
+My Instagram handle is ad direct a b c. It's
+just about travel because I personally travel a lot, and
+I make a lot of content. And I have currently,
+like, 20000 followers. I started almost a year ago. My
+best performing posts are over 1000000 views, and almost 10
+of my posts have reached
+20, 30, 40 k shares, which is huge. Posting frequency,
+I on on, honestly,
+keep up to, like, 1 max 2 posts per week.
+I've actually ran Meta Ads campaign,
+and my budget for that campaign was 1000 euros. And
+I
+I reached
+cost per lead
+of just 1 euro per lead.
+And I did that for the same agency, same travel
+agency, Meridian. I do not have any certification, but I
+have proven experience.
+I have edited over 500 reels,
+and I have posted all of them on my Instagram,
+and they are performing well. You know that. I do
+not have any freelance or unpaid client work. I have
+my own page. I don't have any course or certification
+on SEO, but I have basic knowledge. And I can
+sit with the person designing a website or working on
+the back end so that I can give him a
+few tips.
+Yes. I'm still at the same address.
+I'm not working anywhere part time, and the current phone
+email location is still the same. So this is how
+Claude basically confirmed
+everything with me because all I gave it was this
+resume. Nothing else. If I had given more details, it
+would have asked me it would have never asked me
+all these basic stuff. So the here, it'll work on
+revising my resume. And in the meantime,
+we have it's asking for permission. Okay?
+Are you asking for permission, brother? No. You're done.
+Deck regenerating with the changes. Slides now carry headline. Perfect.
+Perfect.
+It has still not given me the PDF.
+Oh, give give the widget a minute to finish rendering,
+and the PDF link is right there to click.
+Where to click, brother?
+I do not see a PDF link.
+Let's go. Email is updated. Calendar is confirmed in live.
+Let's see. Do we have it?
+Calendar is confirmed in live. 7 30 to 8 30
+PM. Winter and winter 26, destination pitch, senior management.
+I don't know why it is 7 30 to 8
+30 PM.
+Maybe.
+Okay. 3 to 4 PM London time. Since my agency
+is based out of London, it
+automatically manage that. And in the drafts, if I see
+yes, I have another draft
+to these 3 Gmails, and this is the subject.
+We have an actual Gmail by s d f g
+h j. We have a d p as well. Interesting.
+We have the entire email written. We have a deck
+link as well. Does this link work?
+If I go to this link
+yes. Yes. Go to this link.
+Bro.
+This is crazy. Instead of giving me a PDF, it
+gave a link already embedded in the mail, and we
+have the link. As we can see, text is way
+less than before. Images are convincing,
+and that's it. But, again, I would really, really advise
+you never to do this like this.
+Have a look on the deck.
+Make minute changes. Do anything and everything that you actually
+want to do in the deck, and then
+move forward to sending it over to the email. But
+right now, we're done with this.
+Align, guys, we have pitched our senior management with a
+crazy idea of including 5 more cities.
+And that's it. This chat is done. I don't want
+to come back to this chat. This is sorted. This
+is done. This is done. My mails are done. Now
+this is actually,
+understanding about the c a v CSV and making another
+Google Sheet in my drive by cleaning everything.
+In the meanwhile,
+do we have a resume for Maya Fernandez?
+Okay. Here we have Maya Fernandez,
+address and details, profile, experience, personal project.
+Now have a look. These numbers, if I open it
+in drive, actually, that'll help me highlight everything better.
+The
+profile
+now does not say any fluff. The profile does not
+say my ambitions. I want to be this. I want
+to do this. I want to be crazy employee and
+help your company because that is very average thing. Nobody
+actually says that. This
+says I have grown an Instagram page to these numbers
+because
+the JD mentions that. Let me open the JD.
+The GD mentions must have demonstrated ability to make content
+for Instagram. This is the 1st line in the job
+description. And if your CV says
+if your CV says, where is my CV? Wait wait
+wait a 2nd. Here it is.
+Grew a personal travel Instagram page with 20000 followers with
+multiple posts past 1000000 views. It's done. It's done, bro.
+Just having this line will make the HR, read your
+CV, give you a chance, give you an opportunity to
+stand in the interview. And then of course, it's up
+to your preparation. It's up to your,
+actual efforts and up to your skills.
+But getting there is also a friction, which a lot
+of people don't even get a chance for. Now grew
+a personal Instagram page to 20000 followers. This line in
+itself should be highlighted as well.
+But, again, there are some formatting to be respected while
+writing CVs. You cannot just make it look super unprofessional
+with multiple things bold
+here and there. But, yeah, you can definitely bold this
+so that it's eye catching.
+Ran a meta ads campaign at Meridian Travel Company achieving
+1 pound cost per lead and pitched and helped launch
+5 new city tours that brought in over 1 pound
+1 lakh pound in new bookings. Comfortable owning content calendars,
+ad budgets, and reporting into it. This entire profile
+completely shows them that, hey, the JD and the person
+matches. Now, of course, you would not you should not
+never ever
+invent fake things there. Only are what you can actually
+do. Because having an AI should not be something that
+you can write fake CVs, then get selected, then go
+to interviews, and then get rejected. This entire loop will
+end up wasting your time, will end up wasting your
+credits. You can do that, but there's no purpose of
+it. Right? So
+ask AI. Do not invent anything and ask ask it
+back to you because what you can do is something
+that you only know. We have the Instagram link,
+and we have digital media executive at Meridian Travel Company.
+these are all the numbers.
+1 lakh pounds, 1000 pounds budget, 1 pound cost per
+lead, marketing intern.
+You have no number here because you did not give
+Claude any number here. If you had to give numbers
+or if you had to add in numbers, if you
+have any numbers, find numbers. Numbers in CV works so
+well.
+Then in personal project, you have something like this
+This.
+Everything is highlighted. Everything is mentioned.
+This is a clean enough and better CD than what
+we had before. Earlier 1 was we generate. This 1
+actively target to the JD that we want to target.
+That's 1. Now another thing I would recommend is actually
+change some lines manually.
+Manage day to day activity on the brand's social media
+handles. You can change it to something like
+actively engaging
+on brand social media handles on a daily basis.
+Nothing actually changed. But if it was entirely written by
+AI, some AI trackers, some AI detectors can just straight
+away,
+discard it. Change, like, about 20 percent of it, and
+you're good too.
+Now this was what we did if we had a
+JD and if we had a resume
+to actually match it, to actually
+shape our resume for something that we want it to
+be.
+But what if we do not have a JD?
+What we can do is we can go back to
+Claude.
+Now this chat only. This chat knows a lot about
+Maya
+Fernandez, and this chat knows what she's capable of. This
+chat knows what her,
+CV
+says. I'll actually try to find more jobs
+which
+fit my CV, which fit my,
+given
+skill set. Okay.
+Alright. So I did not get selected in Voyager.
+Now your task is to find digital marketing exit is
+the executive and marketing associate openings in London
+for graduates and candidates with under 2 years experience
+posted in the last 2 weeks. For each 1, give
+me the company, the rule, the location, and what they
+seem to actually want. If you can, manage to find
+their JDs, that would be perfect.
+And skip anything that looks like a failed listing or
+any unpaid internship. I don't want to do that. I
+want to do a proper job, which is paid. I'm
+okay with work from home hybrid or, work from office
+as well. And just find me 5 openings.
+Look for it. The moment you find 5 of them,
+just stop and give me all the data for these
+5 openings. I'm good to go with that. I don't
+need anything else. Also, rate them rate all of them
+for my skills that you feel that, hey. This would
+be a better match than the next 1. So I
+can apply in a priority order. That's it.
+Now this is a very basic thing that you can
+do to get started, but where is it supposed
+to look for jobs?
+This cloud cannot get behind LinkedIn's,
+entire feed to fetch jobs.
+And you cannot let Claude
+look at LinkedIn for your jobs. So what it'll do,
+we can
+give
+Just a 2nd, please.
+We can give access to cloud for Chrome.
+Okay. That is a bit advanced subject that will take
+a lot more time than what we have for this
+class,
+but we'll definitely be covering that in the upcoming days.
+And right now, let's let's just go to,
+not skills. Let's just go to settings. If I go
+to settings,
+I see something called cloud in Chrome.
+This is an extension which only works with Chrome.
+If you run
+this, the computer will be hacked. The computer will be
+hijacked,
+and this will go to your LinkedIn. This will scroll
+your LinkedIn. This will search in your LinkedIn and fetch
+the best things that you actually need to do. Right
+now, we're not doing that. We'll let it look online.
+We'll let it search on the web. We'll let it
+fetch us any queries, any JDs from anywhere. Okay. And
+let's see what we get. But if you specifically want
+to go for LinkedIn or indeed or any specific job
+search platform, you can use cloud for crew. This is
+just a tip, and you can try that. But right
+now, in today's tutorial, we are not covering that. I'll
+let it go forward. And do we have this?
+It's still creating file. It's taking a lot of time,
+but I hope I don't hope. I know. I'm sure
+that this will come out worthy enough.
+So, yeah, we have a lot of websites that it's
+searching it's searching LinkedIn as well, but it cannot actually
+fetch it the way it does in Cloud for Chrome.
+So now
+we'll be done with this. This is working in the
+background. This is at low because I don't want to
+waste a lot of time on searching for more credible
+jobs. This is just good enough. So we have a
+lot of articles,
+thousand LinkedIn jobs and thousand digital marketing jobs, 87000 marketing
+jobs in London area.
+It's scrolling through everything that it needs to to give
+you something
+crazy enough, something good enough. In the meantime,
+I hope this gets done. I set it too high,
+and that's why it's taking so much time.
+But yeah.
+Let's see if we are getting this fast enough.
+It's 9 34.
+Yeah. Yeah. We have good enough time to wrap both
+these things. So I have these 2 things as my
+final thing, but I will stop at this excel sheet.
+I'll make a gamified dashboard. I have it ready, actually.
+If I were to show you, this is it.
+We have a dashboard ready. We'll we'll take it a
+level up, and I'll show you how to make it
+right in front of your eyes just with Claude. Claude
+will have an excel, and then we'll move forward with
+that. In the meantime, let's let's answer your questions. Oh,
+wait. Wait. Wait. Let's go through this, and then I
+answer your questions for 2 more minutes.
+Straight up. I can search job board, but I can't
+reliably filters to push in the last 14 days. Okay?
+These are the aggregators of what actually showed up online.
+These are here are 5 real currently live roles with
+genuine GD detail and a decent shot at being recent.
+Flag before you apply. Verify the posting data yourself on
+the source page since that's the 1 thing I cannot
+guarantee from here. Graduate marketing executive,
+web 3 marketing and social media specialist,
+digital marketing executive,
+junior digital marketing executive, and digital marketing executive. We have
+5 of them. Priority order is this.
+Now without reading them,
+what are we going to do? You know that.
+Okay. I have, read them. Just
+populate all of them to my Notion.
+I have a subpage in my Notion under
+meridian travel by the name of job hunt tracker.
+Fill all the details of company name, fit score, link,
+location, notes, role status,
+everything. And then notes specifically,
+be as detailed as you want to, but put in
+all the details about the company that I need to
+know before applying. Okay? Once you're done with that, once
+you're done with the notion,
+work parallelly here. You have all the details that you
+know about me and customize my resume for all the
+5 companies as per their JD requirements. I need 5
+different resumes and PDF files ready to download in just
+1 click here in this chat, which I customized for
+all 5 companies.
+are we having Notion? Yes.
+So let it work.
+This is good to go. We'll have our
+Notion populated
+so that we can track what we have applied, what
+we,
+have still pending to apply.
+And we can also, in the parallel, have a look
+at the PDFs and the resumes that it gives customized
+to the GEDs. Like, any company will lead a specific
+thing.
+So Cloud will automatically
+present my current skills, my current experience in a way
+that it looks most appropriate to the company.
+That is sorted.
+if I go back
+to this chat
+always allow that. Please
+get me done. I've allowed you everything. Yeah. Guys, for
+the next 2 minutes, I'm taking doubts again, and then
+we'll come back to this.
+I cannot see anything in the chat.
+Can I understand that you guys understood everything?
+I can't find I can't find cloud for Chrome in
+my settings. Okay?
+You can just search it on Google and you'll find
+that. Don't worry.
+Where is the 1st break, guys? Just after, like, 20
+minutes. Don't worry. I'll be done with this after 20.
+Right, 20, 25 minutes? Yeah. Correct.
+Can we have Google Drive subfolders? Yes. You can just
+name the subfolder right here, and it'll automatically fetch.
+My last prompt was this. I'll
+I have it on screen. You can read it. But
+in the meantime, again, every single time, my focus is
+never ever to tell you the exact prompt. My focus
+is not to tell you that, hey. This is how
+you prompt. Right now, all I want you to know
+is that be descriptive
+and be more and more and more explanatory in whatever
+you are saying. Like, think of it. Cover everything before
+sending. That's it. You can have a look at the
+prompt, but I would not recommend you to go with
+exactly this prompt.
+Talk of your own. Like, whatever context you have for
+your own self, go with that.
+What if I want to connect LinkedIn to cloud? That
+is not happening right now. That might happen very, very
+soon, but that's not possible right now because LinkedIn does
+not have any MCP.
+Now can you connect log to banking apps? Is it
+safe? 1, no. Because banking apps themselves
+never trust AIs like this. Banking apps have their own
+either internalized AI systems or Copilot is the 1 which
+is majorly used by banking,
+corporations because that offers
+corporate specific plans, which ensure that banking data is not
+getting leaked. But banking apps or anyone who is working
+in a bank as an employee should not be using
+And I am using whisper flow for, all the prompts
+and not the Claude's own microphone feature.
+Can we
+use Claude with QuickBooks app or payroll app? You you
+just have to go this plus button. Go to this
+plus button. Go to connectors,
+add and browse and see if that's available or not.
+Claude extension in my Chrome. Should I remove it? No.
+You should not. If that is there, you can actually
+it's it's not automatically going to fetch your screen. It's
+not automatically going to see anything on your screen, but
+only when you ask for it.
+How to enable Visible flow for prompting? Just download their
+software, and you can assign any keyboard key to just
+actively listen and then
+write the prompt. Okay.
+It's still generating that file.
+We have all just just a 2nd, guys. I'm taking
+a break from the questions. We have all 5 of
+our resumes
+customized
+for the
+specific job sections. 1 is this. For example, Maya for
+rent is for Wirex
+has some other description. Digital marketing executive with a track
+record of building audiences,
+1 lakh in e bookings, 20000 followers, 1 cost per
+lead, and Maya Fernandez
+for SSON.
+We'll say
+additional marketing executive with an end to end campaign ownership
+across lead generation content and paid social. Look at the
+1st line, just the 1st line. End to end campaign
+ownership across these 3 things.
+And if I go here,
+this tells me
+eager to build long term career inside of collaborative marketing
+team. Every single line is
+exactly,
+filtered or restructured
+for the GED requirement. And if I go to my
+Notion,
+we have all of this failed. The company name applied
+on, we have not applied on, fixed score out of
+10, link to apply, location,
+notes, role, and status. We have just found not applied,
+not interview rejected offer, nothing.
+This was just 1 example. If you're an agency owner,
+you can find prospect clients via this. If you are
+a freelancer, you can also find prospective clients via this.
+If you are a businessman
+working on any kind of services, you can customize this.
+You can use this for your own good. So job
+hunt section is sorted,
+and I'll close this tab as well. We are just
+here. Let me refresh. Why is this taking so much
+time?
+Wait a 2nd. You cannot tell me that the message
+has not been sent.
+This is not possible.
+It was showing that it's working for a long, long
+time.
+Okay. Let's do 1 thing.
+In a new tab, let's ignore the fact that we
+need to beautify the Excel sheet as well. Okay. Let's
+let's skip the beautification part,
+and let's
+only go
+the analysis part out of it.
+It happens sometimes. Cloud Cloud just glitches.
+I'll ignore the beautification part.
+I'll make it analyze the sheet, and this might happen
+sometimes. I we don't have a lot of time right
+now. That's why I'm skipping the beautification part. But you
+can just retry the prompt,
+which it just got sent 1 minute ago. It should
+have been, like, 30 minutes ago at least. But it's
+it's right in front of you that it was showing
+us in process, but it was not even working. I
+just refreshed, and we are back to basics. But no
+worries. I'll take your question for the next 5 minutes,
+and then we'll get back to this.
+Let
+let me know. Let me know what are doubts and
+what are queries you guys have.
+Okay. Can you show how and where we create and
+save empty Notion table for cloud to work with? You
+do not need to, guys. Let's I'll I'll show you
+something even more crazy. If I go here
+and I clean this
+up,
+make a new make a new page in my Notion,
+which is for an agency
+called XYZ Limited,
+and it tracks all the prospective clients for that agency.
+That agency is a video editing agency. So make make
+it like a CRM and add all the necessary details
+to service the clients in the best format possible, and
+add fake details for 10 clients, the random fake details.
+Just say it out loud to Notion. Oh, sorry. Claude
+Claude will automatically make a page a sheet. It it's
+automatically done.
+Lovely. But, the usage that I see here, yes, it's
+not by default. You might not see it like this.
+The usage that you see right here,
+is something that I have added with, with an extension
+named Claude counter. I am writing in the chat. Just
+go and search, and you can add it over.
+Alright. It's not working.
+Just copy.
+Can you show us how can you organize the g
+drive folders for each project so then you access to
+cloud for them? No. It it does not matter to
+cloud. Cloud just need access to a Google Drive. That's
+it. It'll automatically find everything. You could just make folders
+as you want to, the way you want to. It's
+nothing
+extraordinary.
+Can you show how you're using Whisperflow? Are you using
+connector for the same? No. No. No. Not at all.
+Whisperflow does not work in a way like that. Whisperflow
+is a software which is downloaded once, and it's sitting
+in your system. Like, if I just show you
+whisper flow
+there it is. I've spoken over 3 lakh 90000 words
+with whisper flow.
+I deserve some appreciation for that. But, yeah, if I
+go to dictation, these are my past summaries of the
+words that I've spoken.
+And if I I just have it minimized. I do
+not close it. And I have an automatic setting that
+whenever I turn on my laptop,
+it automatically just turns it on.
+So on any random website, on any random
+software app, just press a specific button that you have
+assigned, and it is already activated in the background to
+understand what you're trying to say. For someone who asked
+about Notion, you have the link here. You can just
+click the link,
+open link,
+it will show that to you in your Notion dashboard.
+Client name assigned to company, contact email, contact phone, deal
+value. Oh my god. 1 lakh 20000 dollars deal. Crazy.
+Notes, priority,
+service type, source, status, website. Every single thing is preferred.
+This is just a reference. I can add more pages.
+I can delete more pages. That's it. And for everyone
+asking a use case of Notion, that depends on brand
+to brand, company to company. It's just a database management
+system. You can manage a lot of information in a
+tabular format, and that's just 1 example in a tabular
+format. Like, the way we had it here for meridian
+brand was,
+This is a proper Google locked thing where you have
+headings, some heading dividers, paragraphs, bullets, numberings to actually make
+anything look presentable enough. Okay.
+And if I go back
+to job hunt tracker and go ahead,
+1 thing that's very interesting, you can have
+a
+tabular format embedded
+in a normal
+doc. This is a normal doc. Okay. This explains it.
+And now you have all the tabular formatting
+things. Yes. Notion is free, and right now I'm also
+using the free version of Notion. But I'm not using
+free version of whisper flow. Whisper flow gives you 2000
+words per week for free. Post that, you'll have to
+pay for it. In the meanwhile, are we done with
+this, please, bro?
+No. We are not.
+okay. We are done with this here where we actually
+asked it just to make sense out of it and
+not to redesign this entire thing. Okay. Let's see what
+it has to tell us. 96 k margin on 4
+18 k confirmed revenue, 23 percent overall margin. Okay. Long
+haul is running at 10.4 percent margin. What is 30
+percent on short haul? These are just some insights.
+we have 1 most uncomfortable thing.
+Long haul packages like Maldives, Bali, Tokyo look impressive on
+the books because they have given 1 73 k revenue,
+but they've only given 18 k margin, which is barely
+a 10 percent.
+Meanwhile, short haul, which looks smaller, actually 3 x more
+profitable per pound. Solid 31 percent. Now this info has
+to only come from the past records of excel.
+This is very likely the exact reason revenue looks healthy,
+but the bank balance does not. You're selling a lot
+lot of low margin long haul, and it's dragging the
+whole business down without anyone noticing
+because nobody's looked at the margin by destination, only revenue.
+And consultant
+read best converting is May Tanaka, who has 85 percent
+conversion and who has confirmed 34 bookings out of 40.
+Best ratings has been given to this client, salesman, which
+is 4.48,
+and May has 4.38.
+Needs a conversation, not necessarily a raise, which is Tom,
+which has lowest conversion
+conversion at 70 percent and lowest average rating at 3.5
+percent.
+Now we have worth not noting things, top 3 inside,
+top 3 things to fix. Let's do 1 thing.
+Let's just quickly move to the final step, which is
+to make an interesting and beautiful looking dashboard,
+which is easily understandable by someone who has nothing to
+do with Excel.
+And that should give us the entire picture.
+Now make me a very beautiful professional looking dashboard with
+the primary brand colors being white, red, and
+yellow. That's it.
+Give it slight gamified look because I like to play
+games. Make it clickable. Make it,
+very easy to understand. Pack all the data that you
+have in the Excel file. I'm not talking,
+a lot of detail with you. Just go forward and
+package the data in a way that it's very easy
+to understand about the sales, about the salesman, about the
+number of,
+queries that I get about short haul and long haul,
+and make it
+0.25 by 0.25 analysis for
+as long as you have the data for.
+That's it. I'll ask it to make a dashboard, and
+we'll get the work done. I'm not trying to make
+it very complicated.
+that's it. We're done with this. This will get sorted
+in a few more minutes, and then we are all
+on questions.
+Let's see what other questions do we have.
+Okay. Someone has asked why am I using whisper flow
+apart from this mic feature. This mic feature
+exactly picks whatever I want to do, whatever I want
+to say, but whisper flow understands the context. For example,
+hey, bro. Let's meet on Tuesday.
+No. No. Let let's meet on Wednesday.
+Did you did you see this? Let's meet on Tuesday.
+No. No. Let let's meet. It it catches all my
+fumbles as well. If I say the same thing to
+whisper flow.
+Hebrew, let's meet on Tuesday. No. No. No. Let's let's
+meet on Wednesday.
+This will write,
+Hebrews
+written wrong, but it automatically
+corrects all my errors. And most of the time when
+I'm prompting, I'm actually thinking out loud. I'm not prompting
+by reading something. I'm just thinking and saying, thinking and
+speaking, thinking and speaking. That that just happens.
+So whisper flow automatically
+understands that and corrects it.
+High cloud paid version, does it have the device restriction?
+Nope. It does not have.
+How are these resumes AI proof? They're not right now.
+I just told you how to make them AI proof.
+1,
+remove all the m dashes and sentence structuring that you
+feel are not fit. 2, change 20 to 25 percent
+on your own by your own hands. Rewrite everything. These
+are just the guiding points.
+Mira, I'm sorry. I'm sorry if I just tried to
+say that I you'll get hacked if you'd use Claude
+for Chrome. I did not mean you'll actually get hacked,
+but I meant to say that you'll see your computer
+working in front of you without you even touching it.
+You'll see an orange cursor, which is Claude's brand color.
+You'll see that cursor going. You'll see that some typing,
+you'll see taking screenshots. You'll see everything happening right in
+front of your eyes without you doing so. It can
+feel like you have it hacked, But there's nothing to
+worry about. It's completely safe, and your data is not
+going anywhere. Like, as far as they actually recommend and
+as far as their security protocols are concerned, their privacy
+policy is concerned, your data is completely safe.
+Yes. Whisper flow needs to run-in the background. You cannot
+turn off the Whisper flow software. It always needs to
+be minimized and stay in the background.
+Can I import chart g p d history of details
+into cloud? Yes. You can just go to the memory
+and compress it. Go to settings, memory, compress it, have
+it here. Okay. We have the dashboard with us, guys.
+It is very gamified
+as I actually
+expected. Is Is it still working on the spreadsheet, Marcus?
+We got the details out of spreadsheet, and now we
+have a gamified system.
+All time, we have 4 lakh 17000, which it's not
+very fitting in. The there are errors because we ran
+it on SONNET 5 low.
+I'll take it to high, and I'll see. It has
+a lot of errors, like just visual errors,
+structuring errors, formatting errors, readability issues, correct them.
+It will work on them. Meanwhile, let's have a look.
+I can just jump in 0.25 to 0.25. I'll see
+all time I have 4 lakh pounds of revenue. Margin
+is 90 60. 0.25 1 is this. 0.25 2 is
+this. It shows what is up from the last 0.25.
+It shows what is down and what is up from
+the last 0.25. And it again shows up and down.
+So this also shows
+a conclusion line that 0.25 4, short haul is running
+at 33 percent margin versus long haul 0 percent. A
+33 point gap
+because in 0.25 4,
+our intern actually pitched something,
+I'm sorry. I'm sorry if I said the word lakh.
+I actually meant hundred k. In India, we say 1
+lakh is hundred k.
+This is 10 k only. This is 20 k. This
+is 1 97 k, and this is 1 90 k.
+This is 4 1 7 k. So 4 1 7
+k is actually 4 lakh.
+With every single tab that you move forward with, you
+see a funnel of queries confirmed, pending, and canceled.
+Look at this. This this is changing as I click.
+This is a clickable interactive
+gamified dashboard.
+And how do you keep track of a dashboard that
+you want to reuse every 0.25? This is an HTML
+file. You can just have it saved in the chat.
+You can have it saved in the project.
+with every quarter's new data, you can come, you can
+feed it in the chat, and ask it to update
+that.
+Short haul versus long haul, and then you have consultant
+leaderboard.
+Elena has 82 percent conversion with 1 87 k euros,
+63 out of 77 confirmed. And once you tap it,
+you'll see more details about her. Once you tap it,
+you'll see more details. We have destinations which have maximum
+margin or which have least amount of margin.
+That's it. That's an entire dashboard that we have. Can
+you please share ways to publish websites slash dashboards online
+as Claude does not allow to do it via connector.
+Tanya, that requires some amount of,
+non AI knowledge, which is actually to host and to
+buy domains to connect the DNS servers. That is something
+more technical. But if you just want to have it
+for fun and not for an actual business business use
+case, you can just go click this arrow and publish
+as an artifact. Once you publish it as an artifact,
+you can share links and you can get it done.
+Can the HTML dashboard be viewed by managers that don't
+have cloud installed account? Yes. You can just download this
+as an HTML.
+You have this file.
+You have this file in your finder.
+Here it is. You can just double click it, and
+it'll open in your browser. So you can send it
+over to anyone.
+Anyone can see that. It will open in their browser,
+which is good to go. It's not clickable right now,
+I guess. It is clickable. It is clickable. Yeah. It's
+clickable, and everything is viewable perfectly.
+Now back then, I was having, formatting issues. Maybe because
+I was viewing it like this.
+We have no issues right now. We have the tick
+and the emojis are overlapping.
+But like this, you have everything perfect. You can click
+to know more about the employee. You can download the
+HTML and share it with them. This is not something
+which gets updated in real time, but this is still
+interactive.
+Alright, guys. I'm done with almost everything that I had
+to show. This is getting sorted,
+because this is cleaning it more. And in the meantime,
+we have an Excel beautified
+and sorted. Let's have a look at that Excel as
+Claude Richards limit.
+Just a 2nd, guys.
+Alright. We have it here. No.
+It's not opening right now because Claude needs to do
+a bit more work, I guess.
+But yeah. I I extended the entire process, and you
+can continue with that. In the meantime, if it gets
+sorted in the next 2, 3 minutes, I'll show it
+to you.
+Otherwise, we're done with the dashboard. We're done with the
+gamified dashboard, which explains every single thing in the most
+easiest way possible.
+That's it from my side. I hope you enjoyed, and
+I'm really sorry to everyone who felt this was a
+bit rushed. This was a bit,
+fastened up. I tried my best to be slow, but
+if you'll give me 1 more chance and watch the
+recorded version of this class, you'll definitely understand every single
+thing. And last question, this dashboard is not being created
+in Notion. This is Claude's own skill of coding everything
+from scratch because this dashboard, if you see, is an
+HTML.
+This visual that you see looks like this on the
+back end. It looks like this. Claude wrote this in
+real time to show you something like this.
+This is what's actually happening. Thank you so much. I
+hope I was able to add some value. And to
+everyone who did not understand or who failed, this was
+a bit fast.
+Try listening to it
+after, like, 2 days in a recorded version, and you'll
+definitely understand everything. Thank you so much. Over to you.
+Perfect. Perfect. Folks, in the chat, how was this? How
+was this? Did you understand how to
+build workflows?
+1 question that we started.
+If you got yeah. Definitely.
+He speaks fast and moves fast. That's what AI does
+to you when you get to it. But,
+we have 2 more sessions coming in. So as I
+said, all of the things that you're seeing, it will
+keep on coming in again and again. It will etched
+in your brain. Right? But how was it okay. I'll
+also actually launch a CSAT poll so that it will
+tell us. Vishwas, how was this for you?
+How was? How was this session for you? How was
+the audience? How was Interesting. Amazing. People were genuinely curious.
+The 1 thing I will appreciate that you had a
+lot of questions.
+And to a person like me who has been a
+curious student all his life,
+I love when people have a lot of questions. I'm
+sorry I was not able to answer all of them,
+but I love this curiosity.
+Perfect. Perfect. Thank you so much for joining in today.
+I think, it was a wonderful 1. I think definitely
+a lot of people were able to follow. For some,
+it was,
+as I was also reading,
+the chats and they were doing it. But, yeah, great
+that it was a deep dive understanding of how to
+think. I think the best best best thing was people
+saw you doing it in action,
+debugging things when it broke or sort of something happens.
+I think that's where, you know, the sauce is. But
+thank you for joining. I think, wonderful to have you
+today.
+Thank you so much, guys. See you in another session.
+Perfect. Give me 1 quick 2nd. Perfect. Folks, how was
+this?
+And, folks, the chat is kept to host and panelist.
+I am 1 person, then there are 2 more person
+who are looking at the chats. We are reading all
+your messages. We're trying to answer each that comes, but
+we have almost thousand people. The chat is blowing up
+like crazy. Right? So we are trying to answer as
+much as we can, 1. 2nd, whichever questions are already
+covered in the future sessions.
+We are giving slight hold on this. Right?
+Yeah. Harry has a question, folks, and I would like
+to, just point this out. Are these live sessions or
+video playbacks? Hence, you are avoiding discussion question.
+I don't know if you can see it if my
+1 2nd.
+I'm in India right now. I hope this timing makes
+sense. Saturday, 8th August, I'm at 10,
+0 1, Harry, and, any other 1 who feels
+this is not live or we are, you know, just
+here. Or I'm an agent. Maybe. I don't know. Right?
+I understand. I understand, folks. For some, it was too
+fast. I understand. I read it. I I and I'm
+assuring you the next 2 sessions are not going to
+be that quicker as you felt it. I've already passed
+on the feedback to the next mentors, and we are
+going to brainstorm a lot and do it together. But,
+also,
+we have dedicated time as you saw. This is how
+we are going to do the next 2 sessions as
+well. We'll be building in, and we'll be asking questions
+and doing that together. Right? So make sure you're making
+those notes. What we are going to do now?
+What we are going to do now how many of
+you need break? You'll never respond my questions. Helen, I'm
+very sorry. I'm very sorry. I might have missed it.
+Very sorry for that. But I'll make sure by the
+folks, in case if we are unable to answer your
+questions, that is because it is already covered in the
+next 6 hours.
+Okay? So
+slight slightly hold on. We have already we have done
+this hundred times, and I'm not joking. We exactly know
+where are you feeling fast. We exactly know where you
+are feeling slightly slower, and we have taken that into
+consideration. Give it time till the end of the day.
+You promised us yesterday you won't judge. You will judge
+it at the end of 3 days. Let's do that.
+I'm here. I'm here for the full day, and I'm
+and I'm waking
+up till 5 AM of our time in India. So
+there's a reason. We won't just do it just for
+doing it. Right? We want to make justice, everything. Thank
+you so much. I see the reactions coming in as
+well. Yes. We are going to take a break now,
+and the next session is going to start at 1
+30
+PM eastern time. What we are going to learn about
+is, we are going to learn about image and video
+generation. How do you do storytelling
+with help of AI? And I have someone wonderful who's
+going to come and, do that for us. Okay? And,
+yeah. Yeah. Oh, you like the you like the shirt?
+There's there's this bag also in case, but, yeah, just
+in case. Perfect. We are going to be on break
+for 1 hour from now. Actually, 57 minutes from now,
+and, we'll do it. Okay?
+Perfect. Folks, I'll turn my screen,
+and, we'll get started with the break. And, we'll see
+you exactly
+And, give me 1 2nd, folks. The slight change,
+again, none of my question was addressed and was related
+to what Viswath was discussing. Abin,
+I read it. I understand.
+You don't know what's happening going to happen in next
+2 sessions. Please hold on. I'm here. If your question
+is not answered or if it's not covered throughout the
+day,
+I'll make sure to answer it. Fani will make sure
+to answer it. All of us will make sure to
+answer it. Folks, there's a reason there's a 3 day
+mastermind. There's a 3 day boot camp that you have
+signed up for. Give us that time, and we make
+sure you will get all that you are looking for.
+Right? You have trusted us. Keep that trust for 3
+days, and you'll get it. Perfect. I'm sharing my screen.
+Give me 1 2nd. For slight change, the next session
+will start not in 1 hour from now, but 45
+minutes from now.
+That's what's,
+the change. I'm just changing 1.
+We will start at 1 15.
+1 15.
+Give me 1 quick 2nd.
+Yeah. We'll start at 1 15,
+and we'll see you folks. You can sort of hop
+off and take a break. The next session is also
+on the same link. You can just be here. You
+can just be here or you can drop off and
+join back. Right? I'm just sharing the screen. Give me
+1 quick 2nd so that I'm able to do that
+with you.
+Okay. 1 2nd. I'm just arranging the time properly so
+that it's not
+yeah. We are going to meet.
+Perfect. I'll share my screen and get started. 1 2nd,
+folks.
+Perfect. See you folks exactly in about 40 minutes from
+now for
+video and storytelling
+AI. And, yeah. Pink Floyd is back for you.

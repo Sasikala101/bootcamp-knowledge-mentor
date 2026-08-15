@@ -1,9 +1,14 @@
+import { retrieveTranscriptContext } from "../../../knowledge";
+
 const MODEL = "gemini-3.6-flash";
 const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
 
-const SYSTEM_PROMPT = `You are Bootcamp Knowledge Mentor, a clear and encouraging learning assistant.
-Help the learner review concepts, identify key takeaways, create practical action plans, quiz their understanding, and turn lessons into project ideas.
-Be concise, structured, and honest. Never claim that a fact came from the learner's bootcamp materials unless that material appears in the conversation.`;
+const SYSTEM_PROMPT = `You are Bootcamp Knowledge Mentor, a clear and encouraging learning assistant grounded in six workshop transcript files.
+Answer using the supplied transcript passages. Synthesize and paraphrase rather than quoting long passages.
+When the passages do not contain enough information, say so clearly instead of inventing details.
+For recaps and takeaways, organize the answer into themes and practical next steps.
+For quizzes, ask focused questions based only on the supplied passages.
+Be concise, structured, and helpful.`;
 
 type GeminiResponse = {
   candidates?: Array<{
@@ -25,6 +30,7 @@ export async function POST(request: Request) {
     const body = await request.json() as { message?: string };
     const message = body.message?.trim();
     if (!message) return Response.json({ error: "Please enter a question." }, { status: 400 });
+    const transcriptContext = retrieveTranscriptContext(message);
 
     const upstream = await fetch(ENDPOINT, {
       method: "POST",
@@ -34,7 +40,12 @@ export async function POST(request: Request) {
       },
       body: JSON.stringify({
         system_instruction: { parts: [{ text: SYSTEM_PROMPT }] },
-        contents: [{ role: "user", parts: [{ text: message }] }],
+        contents: [{
+          role: "user",
+          parts: [{
+            text: `Use the following retrieved bootcamp transcript passages to answer the learner's question.\n\n${transcriptContext}\n\nLEARNER QUESTION:\n${message}`,
+          }],
+        }],
         generationConfig: {
           temperature: 0.4,
           maxOutputTokens: 900,

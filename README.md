@@ -2,6 +2,8 @@
 
 Bootcamp Knowledge Mentor is a source-grounded AI chat application for exploring material from a three-day OutSkill bootcamp. It provides summaries, concept reviews, action plans, project ideas, and open-ended Q&A through a responsive ChatGPT-style interface.
 
+The knowledge layer retrieves relevant passages from six workshop transcript files before each Gemini request, keeping answers grounded without requiring a paid vector database.
+
 ## Features
 
 - Dark neon, responsive chat interface

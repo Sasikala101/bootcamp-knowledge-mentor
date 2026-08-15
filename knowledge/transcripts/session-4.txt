@@ -1,0 +1,2423 @@
+Why coding is and, you know, getting into the build
+session. Can you all please
+drop in a boom in the chat, guys? I wanna
+see boom in the chat rolling in right now itself.
+Only then I'm gonna start. Right? I need a couple
+more booms, guys.
+Okay. Okay.
+Amazing. Amazing bunch of active audience.
+And, guys, I promise you this session is gonna be
+super, super interactive.
+I would be asking you guys for ideas. I would
+be taking picking up from the chat, and we'll be
+building this live.
+Right?
+Okay. Someone says, namaste. Yeah. Namaste.
+Alright, guys.
+Alright. Amazing. Amazing.
+Okay.
+Perfect.
+Yes. Let's get started. Let's get started, guys. And, yeah.
+Let me just quickly go ahead, share my screen, and
+we shall get started into the entire session right now.
+Right? Okay. Let's get let's get going.
+Yes. Let me just go ahead and share my screen.
+Let me just go ahead, tell you guys, like, why
+you haven't listened to me, what have I even done,
+and why I generally feel this is the most powerful,
+you know, era for us on noncoders. Right? And, guys,
+before we get started into anything, I wanna make 1
+thing very clear
+that I, myself, am a complete noncoder.
+I cannot write a single line of code. I have
+not, you know, done engineering as my, degree. Right? I
+cannot write a single line of code. So for everyone
+who's thinking that, hey, there might be prerequisites for something.
+There's nothing.
+We will be doing it from scratch. No need for
+any kind of prerequisites. Right? Is that clear, guys? Yes.
+In the chart, if that's clear, that you do not
+have to know anything about coding in a traditional sales.
+Nothing at all. Yes. Right?
+Perfect. Perfect. Perfect. Yes.
+So just a quick intro about myself, guys. I am
+Harshad,
+and, I've been, you know, with Outskill for about 1.5
+year right now. And, previously, I actually,
+exited my own AI startup, which was called Artifin AI.
+It was bought out by a private equity firm, based
+in San Francisco.
+And then ever since, that, I've been I started out
+consulting, and I've been featured on Forbes as well, on
+Bloomberg,
+and a lot of, different platforms as well. And then,
+I started, you know, working with the y Combinator bag
+startup called JustBade.
+So Y Combinator is it's like the biggest accelerator in
+the world. All the companies that you see, OpenAI, Airbnb,
+Stripe, Coinbase, they're all coming in from Y Combinator itself.
+So I worked at a YC bag startup, and then
+now I am a full time consultant. You can find
+me at harshet dot com. I'm a full time consultant
+where, you know, I'm doing I'm, you know, building all
+the products and all the cool stuff.
+And very recently,
+I just started my own newsletter as well.
+And 1 thing that I I just got me thinking
+is that now whatever you're seeing right now, like these
+dashboards and everything, that I wanted to write a newsletter
+so I went boom. I went out, built my own
+newsletter. Right?
+Guys, the reason why I say this is so powerful,
+that's because just 2 years ago,
+as a noncoder,
+you would not be able to do this. And, guys,
+think about it. Right? Even a even a very small
+website. Right? I mean, guys, I just wanna write about
+myself. I just wanna write blogs. I just wanna put
+information out there about everything that I'm learning,
+and I just want a simple domain, and I just
+wanna write. But 2 years ago, if I had to
+do that, I had to approach my developer friends. I
+had to approach them saying, hey.
+Can you build me a website? Like, how how does
+that work? And then I give them ideas, and then
+it doesn't always stick. Because I have something in my
+mind, but it now used to come out in the
+way I was thinking of it. Right? So what I'm
+trying to say is that,
+guys, while coding what or whatever we're learning in throughout
+the session,
+it's not just like a, you know, like an AI
+skill. I truly feel it's a form of expression.
+Right? It's the best form of human expression where you
+do not have to know anything about it.
+All you really have to know is have an idea.
+If you have it here you can build anything.
+That's it. That's exactly about it and now I went
+from there and now I have my own venture fund
+called Harshad Ventures
+where I'm running not 1 but 5 companies together and
+they're all completely operated by AI agents.
+Right? So the reason I'm showing you is just to
+tell you the possibilities
+of, you know, what we're about to learn. Right? All
+the possibilities of what we're about to learn and how
+you can just go from nothing
+to create something of value.
+Right? So I think that's, that's enough about myself right
+now. I think it's time to,
+you know, just get started. Right?
+So I do have a presentation prepared. Right? Again, I
+don't wanna make it a boring presentation. That's that's definitely
+not my thing.
+The reason I do have this presentation
+is because
+I wish I had this when I 1st started. Right?
+Because if you don't understand the foundations, it'd be very,
+very difficult
+for you to grasp on how to even build this.
+Right? So that's the only reason we are, you know,
+diving into this. And I genuinely want you guys to
+pay a little bit of attention, you know, when we
+are diving into the foundations. And trust me, I will
+try to make it as clear as possible to even
+a complete noncoder as well. Right?
+So that's that's the thing right here, guys. And now
+that we have this, you know,
+clear,
+let's dive in. Right?
+So wipe coding the foundations.
+So very firstly,
+in the next 60 minutes, here are other things that
+we'll be exploring.
+1 is
+how app apps
+actually work behind the scene. Right? How apps actually work
+behind the scene,
+and then how AI became capable of writing them, and
+then lastly,
+which tool to use and in what order. Right? So
+that's basically what we'd be diving into.
+Okay. Now,
+of course, like, 1 very important thing, you know, is
+that every single application
+around you
+was built by someone. Right? Definitely. Right? It was it
+was built by someone.
+But it was built by an engineer or, you know,
+a team of engineers who took over months to build
+something like this. Right? Like, apps like Zomato,
+PhonePe, Cred, Swiggy,
+Stripe, or, you know, whatever tools that you have, you
+know, Uber Eats, all these applications
+have been built by a team of engineers around you.
+And for the 1st time in history,
+you can build something in the same category
+without actually being an engineer.
+Right? And if I had to tell you the power
+of, you know, this,
+guys, do you guys know Wipro? Wipro Wipro,
+the consulting
+the the, you know, the consulting firm based out of
+India? Right? It's it's 1 of the biggest, consulting firms.
+Right? 1 of the biggest consulting firms based in India,
+Wipro.
+Right? Well, you worked there. Amazing. Who's that? Gautam Gautam
+worked there. Right?
+Guys,
+the the best part is that, you know, an app,
+Zomato,
+in valuation,
+it's bigger than Wipro.
+An
+app that delivers food to you
+is now bigger in valuation
+than 1 of the biggest
+1 of the biggest consulting firms.
+Right? So that is the power of applications.
+That is the power of software
+that you can use. That's the power of consumer tools
+that you can use.
+Now
+I think I think I I think I see I've
+seen some of these chats in, you know, some of
+you guys are saying in the chat as well that
+you guys know how who coined the term,
+white coding. Right? So this tweet, guys, this tweet of
+February of Feb Feb 2nd 20 25,
+this tweet actually changed everything.
+Right? This tweet changed everything. So this person called Andrei
+Andrei Karpathy.
+So Andrei Karpathy
+was 1 of the cofounders of OpenAI. He was the
+1 of the 1 of founding members of OpenAI,
+and now he actually heads, Anthropic.
+Right? He tweeted something that actually changed the course
+of, you know, the entire engineering platform. Right? And he
+said, there's a new kind of coding
+that I call
+vibe coding,
+where you fully give in to the vibes.
+You embrace potential
+and forget the code even exists.
+It's all possible
+because LLMs
+are getting too good.
+You just have to click on the button that says
+I accept all always
+and then that's it. It's gonna do its thing.
+Right? That's basically it, guys. So now
+question to all of you.
+Okay. Andre Andre was yes. Exactly. Andre was also 1
+of the early leaders at, Tesla, and he has definitely
+published a lot of research papers as well and a
+lot of,
+yeah, a lot of things about agentic AI as well.
+So you should definitely read his book as well. Right?
+So that's that's very true. Colin Colin definitely. Right? Andre
+was 1 of the early members early leaders at Tesla,
+and he actually automated the entire self driving what we
+see. So yes.
+a question to all of you.
+Now do you all understand
+what the term vibe coding is? Yes or no? Guys,
+give me both. Give me both. Yes or no? Yes
+or no? Yes. If you understand what vibe coding is,
+no if you do not.
+Says you don't. Okay. Couple couple people say you don't.
+Alright.
+Okay. I do understand. Yeah. I I see mixed responses.
+Couple of you do understand it. Couple of you don't.
+Yeah. So here, guys.
+Guys, very simply put very, very simply put,
+vibe coding honestly
+just means you are just vibing.
+You're just on your laptop, you put on Spotify,
+you're just listening to your favorite music, you're just chilling,
+you know, you're just vibing,
+and, you know, you're just talking to the chatbot, you're
+talking to the AI, and you are asking it to
+make the changes. You're you're just asking it, hey.
+Change the button.
+Change the header.
+Change the footer. Maybe change the photo. Add the add
+the photo. Make make it, you know, make it bigger.
+That's it. That's it. You are just vibing
+and you're prompting the AI. You're just giving it instructions
+and it's doing it.
+That's it.
+Guys, that's it. There's nothing more to wipe coding. That
+is it.
+Now once again,
+do you all understand what a wipe coding is? Yes
+or no
+in
+the
+chat,
+guys?
+Okay. Okay. Perfect.
+Yeah. Does the definition yes. That's it. So all you
+really have to understand is the definition for now. We
+will be diving into the entire thing. Yeah. Shweta, I
+know. Can't wait to show you guys as well. But
+once again, trust me, fundamentals are important. Right?
+Now let's dive into something that I want to go
+through. Right?
+What does this actually mean for you? Right?
+Building software building software is no longer a technical skill.
+Alright. So I actually went to this event guys, right?
+I went to this event and this,
+you know, the speaker he was he just asked the
+question, he just asked the question, he just meant,
+what is the most powerful
+coding language
+in the world? Any guesses, guys? What is the most
+powerful coding language?
+Okay. I see Python.
+I see TypeScript.
+Okay. I see React,
+c plus plus. Okay.
+Markdown.
+C sharp.
+Go.
+HTML,
+JS. Okay.
+Okay. Yeah. I do see a lot of these technical
+terminologies coming in the chat.
+Okay. I I okay. Now I see couple of people
+have mentioned it. Perfect. Perfect. I do see Kevin has
+mentioned it.
+Yes. Kevin has mentioned it.
+Shrikant has mentioned it,
+and Parvez has mentioned it. Yeah. Now Atul has also
+mentioned it. Okay. Don, you are Dan Dan, you're absolutely
+absolutely correct as well. Guys, it is
+English.
+And now at this point, it's not even a specific
+language, it's just
+communication.
+If you can talk to the
+AI, if you can communicate your idea
+in a very clear manner,
+that's it.
+That's basically it. You can go ahead and build an
+application.
+Yeah. Aruto, you are right. It was way before I
+was born as well. And so I would I would
+not even agree. I would not even, you know, combat
+that. So, Aruto, you are correct. So, yes, that that's
+basically that, guys. That's it. That's it.
+Okay. Now let's get into,
+you know,
+how every app has 3 different layers. And, guys, this
+is something I genuinely want you guys to pay attention
+because
+I I get it, like, you know, slight shows, kinda
+boring. I mean, I'm not a big fan too, but
+guys trust me.
+The reason I wanna dive into this is because
+I spent a lot of money
+on just prompting,
+and all my tools always broke when I 1st started
+wipe coding. Right? So I started off building this application,
+and
+I I built that for, like, 6 months. Right? I
+had client data. I had proprietary client data for 6
+months
+stored in that database,
+and then with 1 small mistake,
+I lost everything.
+All my data was gone. All the money that I
+spent on building the project, all the tokens that I
+spent for, you know, white coding it, that was all
+all gone because I did not understand the very fundamentals
+the app the very fundamentals of how an app is
+built, which is very simple,
+front end, back end, and database.
+Guys, please hold this in your head for the rest
+of your life. Every application you have ever used is
+just
+these 3 things working together. Alright, guys. Let's do a
+very quick exercise. Very quick exercise.
+Guys, can you all please type this in for me?
+Please type in front end, back end database in the
+chat for me. Very simple. Front end, back end database.
+Type it in the chat for me, guys. Let's do
+it as an exercise. I want you guys to, you
+know, I want you guys to, you know, have this
+properly in your head. Right? Embedded in your in your
+head.
+Amazing. Front and back in database. Perfect.
+Perfect, guys. Okay.
+Now perfect.
+Guys, amazing amazing set of audience, guys. Your energy just
+drives me. It's it's just amazing to see you guys
+here as well. So yeah.
+Now now let's let's dive into this. Right? Let's let's
+kinda dive into this and try to understand
+how this this this is. Right? Okay.
+Firstly, what is
+the front end? Guys, front end is nothing
+but what you see and tap. And when someone says,
+okay. That's that's a very nice application.
+That's a nice application.
+All that it means is that it's a very good
+okay. Jamil, you are correct.
+User
+interface. It's basically user interface. Neeraj has also put it
+forward.
+Paul has also said it. Michael has also said it
+now. Puja has also said it now. It's absolutely correct.
+It is the UI, the user interface.
+What the user sees,
+what they are using. Right? That's what the front end
+means.
+Right? So when someone says, okay, your app looks clean,
+it has a nice design, they're taking they're talking about,
+the front end, which is the face of the application.
+Right? Now let's go for the next 1. Right? The
+next 1,
+back end. Right? Back end.
+So back end is what happens
+let me yeah. Back end is what happens
+after you tap on that button.
+That's it. Back end is what happens after you tap
+on that button
+and a simple
+action
+on screen triggers a cascade of invisible work like let's
+say you are booking from Uber Eats and you you
+don't you place order for let you just place an
+order.
+What's happening here is the back end is gonna find
+the restaurant. The back end is checking if they are
+open. The back end is checking,
+to assign a rider or, you know, calculate delivery time
+and all of that. Right?
+So that is what the back end does. Right? That's
+that's everything
+is the back end
+right now.
+So all of this happens on a server that you
+cannot see.
+So it is the brain of the app. It's invisible.
+It's essential, and it's always
+running.
+Yeah. Edwin, yes. Let me just go back 1 more
+slide and you maybe you can take a screenshot if
+you want to, but yes. Yeah. We were just talking
+about front end Edwin, and now we also spoke about
+the back end as well. Right? The behind yes. Asinu,
+you are correct. Let me just read that out, guys.
+The behind the scenes,
+sausage making to get you to the next step or
+desired outcome. Right? Very true. Right?
+Okay. Perfect.
+Next 1.
+Right here, we have the layer 3, which is called
+the database.
+Right? So database is what the app remembers.
+You close out any app. You open it again tomorrow.
+All your data is already there.
+So it's the memory
+that lives inside a database.
+Right? It's it's basically,
+think of it as, like, the memory of the application,
+like how it remembers things in a certain way. Like,
+guys, here's a very simple, you know, example. I'll I'll
+try to show you a real use case when we
+get, you know, when we get into the build phase
+as well.
+But as you can see, right, user
+user says,
+auto,
+order number 1 0 2 4.
+Status is delivered.
+User is Mira. Order number 1 0 2 5.
+Status is on the way. Right? So this is basically
+what you see. It's the database.
+Right? It is the database. It's like a table. It's
+it's allotted it's allotted in, you know, in a table
+format.
+Now,
+guys,
+is this clear to all of you?
+Front end, back end database, is this completely
+clear? Yes in the chat. Even a no, guys. Yes
+or no? Anything? Yes or no in the chat if
+this is completely clear or not.
+Show the back end slide again. Yes. Right here.
+Yeah. Here's the back end slide.
+Okay. Perfectly clear.
+Amazing. Amazing. Okay.
+Alright. Now
+let's dive into the next part of it. Right? Let's
+dive into the next part of it.
+Alright?
+Here.
+This is something called as APIs. Right? APIs, application programming
+interface. Like, as a noncoder, when I 1st heard it,
+like, 2 years ago,
+I was like, guys, like, what is what is, you
+know, application programming interface? There's, like, some coding thing. Like,
+I have no idea what coding thing is. Guys, honestly,
+I feel you know, I think maybe someone just kind
+of created these words
+just to, you know, make it feel intimidating. But, guys,
+trust me, it's not
+You can always dumb it down to a level to
+understand it in a much more clear way.
+Right? Right? Exactly. Exactly, Lloyd. It's like it's like tech
+jargon. Right? Like tech jargon just feels cool. But it
+it conveys nothing. Like, when I say, okay, application programming
+interface,
+you might think I sound smart, but I have conveyed
+nothing. Right? So what exactly is this even? Guys, all
+that an API is
+is it's a key
+that allows
+2 different softwares
+to communicate
+with each other.
+Right? That is what an API key is. Right? And
+I'll try to show you a real use case as
+well. I'll I'll completely map this out so that you
+completely understand this as well.
+But the best analogy that I can kinda give you
+is that they work very similar
+to a waiter in a restaurant.
+Right? It works very similar to a waiter in a
+restaurant.
+Like, look at that. Right? So
+end user, there's an API, and then there's a server.
+The same
+way,
+yeah, the same way the customer,
+and there's a waiter, and then there is the kitchen.
+The customer
+makes the order
+and the waiter
+takes the order
+and the chef, you know, he makes he cooks the
+food and then of course waiter brings it back again
+and then delivers
+or, you know, delivers the order on the table.
+API functions very, very similarly
+as a waiter.
+That's it. Right? That's it. Guys, is API clear to
+you? Yes. In the chat, guys, if API is clear
+to you.
+Yes. Yes. Yes.
+Okay. I see 1 no.
+Okay. I'll try to map this. Rakesh and,
+Rakesh and Isabelle, I'll I'll try to map this out
+again. Right? I'll try to make it very clear. I'll
+try to map this out and you'll you'll try to
+understand. Sidhar, you as well. I'll try to kinda show
+you how it works.
+Sarandeep has a question right here.
+Sarandeep
+asked, what's the difference between a database and a back
+end? Right? So, Sarandeep,
+I'm gonna keep your question in mind, and I would
+be diving into this. Just give me 2 minutes. I'll
+be diving into this. Okay?
+Yeah. Now
+now let's also understand another component of, you know, wipe
+coding is authentication.
+Authentication
+is like the bouncer
+in the bar. Right? If the bouncer at the pub
+was but, basically, he wants to see your ID.
+He wants to see your ID only if you are
+of the legal age, he's gonna allow you. That's that's
+basically how authentication works. Right? So authentication is like, you
+know, who is allowed in and what they can see.
+That's basically what authentication is.
+And
+what it covers, right,
+some examples of what it covers is, like, covers, like,
+login flows, sign up flows,
+forget password, and all of that.
+Another thing another example right here is
+Supabase.
+Right? Supabase
+is an application
+that handles
+authentication.
+Right? It does not need any kind of custom code.
+You don't have to dive deep into it right now.
+You don't have to, you know, like, break your head
+and try to understand Supabase right now.
+Let's try to, you know, just understand it. Just try
+to it's it's good to know. It's a good to
+know kind of a thing. Right? Super bass.
+Yes. Yes, Jen. Let me okay. You know what, guys?
+Let me let me you know what? I think it's
+time for me to get, to the drawing board. Give
+me a 2nd. Give me a 2nd. Let me just
+go to the drawing board.
+Yeah. Let me quickly quickly share my screen.
+Yeah. Let me quickly
+share my screen. Alright?
+So, yeah, you guys can all see my screen now.
+Now let's go ahead and do this. Right?
+Firstly,
+let's let's all all the 3 components. Right? The 1st
+1 the
+1st 1
+is front end. Right?
+Jitendra says, do tell me something AI. Jitendra,
+we are diving into AI. Just everything that you are
+learning right now is a component of AI.
+Okay. Now front end,
+back end,
+we have
+database. Right?
+Alright. We have front end, back end, and database.
+Right? That's 1. Now
+question to all of you. Right? I'm gonna I'm gonna
+ask you guys to help me out here.
+Okay. Jitendra, which is very good. If you think, you
+know, everything is very basic and your 12 year old
+son knows it, which is well and good, which is
+amazing.
+But the reason I am spending time and explaining this
+not everyone would understand this fully. Right? Because you can
+dive into this, and you'll you'll absolutely be able to
+understand because the fundamentals
+are very, very important.
+Once you get this right,
+boom. You can build out production grid applications,
+guys. That's what I'm trying to say. Right? Okay.
+okay. So firstly, what's the front end? Front end is
+what you see. Right? Front end is what you see.
+The 2nd 1
+is back end is,
+the brain. Right? Back end is the brain of the
+app. Right? Back end is the brain of the app,
+and this of course is the memory of the app.
+The memory of the app, right?
+The memory of the application,
+right? Another thing like I also mentioned
+it's the memory of the application. It's it's in form
+of tables. Right?
+This is,
+in form of
+tables. Right? It's in form of tables.
+so here's how this works. Right?
+This is connected to this, like, front end is connected
+to the back end,
+back end is connected to the front end the same
+way
+back end is also connected to the database
+and database is also connected
+to the back end. Right? Now couple things that I
+have told you about is, 1, I've spoken about is
+API, and I've spoken about API.
+The 2nd thing that also spoken about
+is something called as authentication.
+Right? Authentication.
+I'm just gonna type in auth.
+Right? Auth. Authentication.
+Alright? Now
+now that we have this, we've also seen an example,
+like I said, Supabase.
+Guys, don't get confused. Supabase, I know it's it sounds
+like, hey. What again is this tool?
+It's just like a wordplay. It's a wordplay of, like,
+database.
+They just call it Supabase. Okay?
+It does
+database, and it also does authentication
+Right? It's database and it's also authentication as well.
+Now that we understand this,
+let's let's just take the example of Supabase right here.
+Okay?
+Superbase. This would go here in the database. Right?
+Superbase. Okay? Let me let me put it in green
+because that's the color of superbase. Yeah.
+now
+alright. Guys, just a 2nd. I totally understand. I truly
+understand that, you know, you guys might feel as fundamentals.
+Guys, trust me. It is very important.
+Right? If you nail this down, you will be able
+to go ahead and build complex applications. Without the fundamentals,
+it'll it's gonna be very hard. And I genuinely lost
+money, a lot of time and effort
+into just prompting my way around without, you know,
+you know, without having the direction. Right? It's important to
+have a direction.
+If you and, guys, there's there's this code. Right? There's
+this code. If you were given 6 hours to chop
+the tree, I'm gonna spend the 1st 4 hours,
+sharpening the axe.
+The next 2 hours, boom, you'd be able to cut
+the tree in much easier way. Right?
+Okay. Now
+question
+to all of you. Question to all of you.
+how would you connect
+Supabase?
+How would you connect
+Supabase
+to your back end? How would you do that? Any
+any pointers, guys?
+How would you connect?
+I see. Perfect.
+I see it already in the chat. Abhishek, Rahul, Yogesh.
+Okay. Okay. I see it already in the chat.
+You guys got
+it. It's with an API.
+It's using an API.
+That's it, guys. That's it. You guys nailed it. You
+connect it. Yeah. That's I wanna use the black 1
+on this. You connect
+it using an API.
+That's that's not a clean drawing. Just a 2nd. Just
+a 2nd, guys. Yeah.
+Let me just roll with that. Yeah.
+Right. You connect it with yeah. It's a a a
+a
+Syprin Syprin,
+it's another name. They call it a connector, but, yes,
+it's basically what an API is. That's all. Right? And,
+of course, you have authentication as well, which, you know,
+you wanna authenticate your application. And how does authentication look
+like? Something like this. Let's say if I type in
+LinkedIn.
+This is authentication.
+Jen, you are absolutely correct.
+It's just this. It's like authenticating. Right? You want authenticate
+if this is the actual user or not and that
+is how this works. I'm just gonna take a screenshot
+of this and I would just be adding it,
+you know, just to, you know, understand how it kinda
+looks like. That's basically
+it. Right? That is basically it.
+Perfect. Now if you guys do want, you can take
+a screenshot of this, but of course we'll be diving
+into the entire build session as well and you will
+understand everything a bit more clearly, right, when we start
+doing that.
+now let's dive into the next part of this
+and something called as hosting. Right? Your app, you build
+out the app but your app is still on your
+computer. It's the app is still on your computer but
+then you wanna go ahead
+and host the application. You wanna make the application
+you you wanna make the application,
+accessible to the entire world. Right? If you wanna do
+something like that, in 20 20 15,
+you had to rent out a server. You had to
+configure it. You know, there were, like, days of setup
+before anyone could even visit your URL.
+But now,
+Jen, you are absolutely right once again.
+You can do it using
+apps like Vercel.
+You can go ahead and do this apps like Netlify.
+Right? It's a 1 click deployment. That's it.
+And now, like, apps like Lovable and Bold, they do
+it
+automatically, right, which is, you know, which is what we'll
+be actually seeing today as well. Right? That's basically it,
+guys.
+Alright. So now
+1 word, 1 liner understanding of what pipe coating is.
+You lay back, you describe what you want,
+the AI builds it. You just say, hey. Build me
+a landing page for a yoga studio with a booking
+form. Boom. It's gonna build it.
+now let's understand into the loop of,
+building your application. Right?
+Understand the loop of building your application,
+and the way it works is it's describe,
+generate,
+test, and
+refine.
+Let me actually draw this on the drawing board. The
+loop.
+The loop
+of vibe
+coding. Right. Let me let me kind of
+increase the size here. Yes.
+It goes from
+describe
+and then the AI generates it.
+You test it out and then you refine it again.
+So it goes,
+you describe it,
+the AI
+generates
+it, you test it out again if you like what
+you if it would give you the exact kind of
+output that you wanted, and then finally you refine it.
+You finally refine it, and the way it's connected is
+describe.
+It's it goes here.
+I
+need the I need this 1. Yeah.
+And then
+you test it out, and then you refine it. And
+once again,
+goes right here. Right? Let let me quickly type this
+again. Let me quickly
+type this here again.
+You describe what you want.
+The AI generates it.
+You test the generated output.
+You refine it to your liking.
+You
+refine it.
+Right? That's that's basically it, guys. This is the loop
+of vibe coding, right? That's the loop of vibe coding,
+right? Now that we understood this loop,
+beginners who actually you know start off with vibe coding,
+they just write a massive prompt and then they just
+expect perfection.
+They just think, hey. I'm just gonna write a big
+prompt and boom, you know, the app will be built.
+Guys, that's not how it works. The people who actually
+ship,
+the people who actually build products,
+they do this over 20 times in a row. Right?
+They do it 20 times in a row and to
+give you an example, right, the application that you're seeing
+like my own newsletter, my own AI newsletter platform,
+which now, you know, takes in very simple, it takes
+in those subscribers
+and now it's just, starts, you know, writing issues. It's
+it's starts writing the newsletters all by itself.
+Right? Look look at all of this. Right? It writes
+this entire I haven't done anything. Right? It completely writes
+the entire newsletter by itself. It scrapes information. It does
+all of
+that. Guys, do you guys think I just did it
+in 1 prompt?
+No. It took me over
+it took me over 20 times. Right? I had to
+prompt it a ton. Right? Only then it was able
+to give me the kind of output.
+That is the reason
+you need to do this loop this loop over 20
+times. Right?
+Over 20 times is what you have to do, and
+that's when you'll be getting your finished product.
+Right.
+Now, guys, you guys tell me,
+like, what what are your backgrounds? Like, you guys tell
+me in the chat. Are you guys product managers, marketers,
+designers, solo founders?
+Are you students?
+What's your, you know, background?
+Okay. Risk manager, retailer, realtor, marketer,
+nonprofit.
+What is what is this? A QA tester, consultant,
+antiaging surgeon,
+HR
+manager, LND. What's what's LND, though? I'm not sure what
+LND is.
+What's LND?
+Accounting, software engineer,
+professor.
+Okay. Learning and development. Learn and development. Okay.
+And then marketer,
+data engineers,
+right, founders,
+CEOs, blockchain. Per, that's amazing. You're in blockchain. So I
+was I was like a big time, you know, crypto
+guy as well. So yeah. Okay. Entrepreneur, professor,
+IT manager, PM.
+Right? Guys, nurse. Guys, that's that's what I'm trying to
+say. Right?
+Masked vigilante.
+Okay. Masked vigilante. Alright.
+Yes. That's that's perfect. Yeah. Right. So maybe you're Batman.
+Right? Yeah. Maybe that's why we never saw Prasanna and
+Batman together. Maybe Prasanna is Batman.
+He's masked vigilante.
+Right? So now
+we are all the builders. Right?
+We are all the builders.
+All of you guys right here,
+all of you guys are builders.
+Right? Before 20 26,
+none of these people, like, none of us, we could
+even build real software.
+Today, we are shipping internal tools,
+dashboards,
+side projects,
+and you know, which actually used to take and require
+an engineering team.
+Now you can all do this without
+being an engineer.
+That's it. The bottleneck previously used to be an engineer.
+Now the bottleneck is just the idea. If you have
+the idea, you can go ahead and build it.
+Alright. Now we're getting very close, guys. Just a little
+bit of patience. I'm telling you, trust me, we're gonna
+get into build phase, and you guys are gonna love
+it.
+So here's the
+order of learning. Right? Here's the order of learning
+of,
+learning for all these,
+tools. So there are 3 stages, basically. There are 3
+stages.
+The stage 1 is gonna be Lovable,
+Replit, and Bolt. Right? These are the apps.
+The stage 2 consists of
+Cursor,
+Wind Surf, and Anti Gravity.
+And then the last 1, stage 3, consists of codex,
+plot code, and
+multi agent
+setups.
+Right? So these are all different kind of tools. In
+different stages is what you'll be using. In stage 1,
+you'll be able to start your you'll be able to
+build your products and applications.
+Stage 2,
+you use, yeah, Versus Code. Jannard, then, yes, Versus Code
+also.
+Stage 2 consists of Cursor, WinServ, anti gravity, and Versus
+code. Stage 3 consists of codex, plot code, and other
+multi agent setups. Right? And to give you, a gist
+of how all these tools look like,
+the apps. And today, right now, we will be diving
+into
+the very 1st 1, which is the app builder. It's
+for us who are app builders.
+We would be able we would be able to use
+tools like Plovable or Bold or Replit. Right? All of
+these.
+there are AI
+IDE's.
+IDE stands for integrated
+developer environments.
+Something like Google anti gravity
+or Cursor or Wind Surf. Right? These are the tools.
+And lastly, there are agentic CLIs.
+CLI stands for command line interfaces,
+something like Cloud Code or Codecs. Right? But for now,
+let's start off with the app builders. Right? And once
+again, everything that you'll be learning in the session,
+you would be able to apply this.
+Yeah. So you would be able to apply this in
+any of these stages.
+It could be in, it could be in the stage
+2, it could be in stage 3, any of these
+stages, whatever you are learning today. Right? So that is
+basically what I'm trying to say.
+Understand my approach. Guys, please
+follow my approach.
+Don't just get started with me right now. You don't
+have to get started right now. Just understand
+my approach.
+Once you nail down the approach, you will be able
+to do that as well. Okay?
+That's it. Okay.
+Abdul, let me share the previous slide for you. Yeah.
+Here's the previous slide. I think someone asked me for
+the screenshot of the,
+the the whiteboard. I'll I'll share it as well. Yeah.
+Hope you've taken a screenshot.
+Done.
+screenshot, you guys if you want to, you guys can
+take a screenshot of the loop the loop of white
+coding
+understanding
+the 3 stages
+of app development. That's it.
+The 3 layers.
+Now that we've understood that,
+guys, everything
+so far has just been a prep.
+The rest is practice,
+so let's
+build.
+Okay. Now, guys, are you all excited to build? Can
+I get a boom in the chat if you're all
+excited to go ahead and build this with me?
+Perfect. Perfect. Yeah. I see a lot of booms in
+the chat.
+Amarpreet,
+there's there's no meaning for the boom. Amarpreet is like,
+I may be too old, but what's, boom in the
+chat mean?
+Just just type in boom is what I meant, Amrapreet.
+It's just show some love. That's all. That's what that's
+all I'm saying.
+That's all. Okay.
+Yeah.
+Let's
+get started. Right? Let's get started with the entire
+build process right now. Okay?
+Now firstly,
+let me show you
+some applications. Right? Of course, the app that we'll be
+using today would be called,
+something like Lovable. But before that,
+let me show you,
+let me actually move this.
+Yep.
+So what are the other applications? And let me know
+if I'm missing something. Right? The the ones in the
+stage 1. The ones right here in the stage 1.
+What are all the examples?
+There's replit.
+There
+is base 44.
+There's
+base 44.
+Yeah. That's base 44.
+And then,
+there is
+Emergent
+Emergent AI. Okay. What's what what
+Rocket does it's called Better Than Emergent. I never used
+that app. Let me open that.
+There's Emergent. Isn't that crazy? There's another app which is
+literally running ads
+for Emergent and says it's better than Emergent.
+Yeah. We have Emergent. We have Rocket.
+And what else? Yeah. Sidor says Bolt.
+Okay. Sri Sai Pavan.
+Okay. Next, next 1. What else? What else do we
+have?
+What else? Yeah. V 0. We guys, v 0 was
+1 of the OG applications. If you guys know Vercel,
+v 0 built this out. We know Vercel built out
+v 0. Right?
+Lot of applications and, I mean, there's another 1. There's
+1 called, anything dot dot com
+anything dot com.
+And what else? There are ton of these. Right? Yeah.
+We opened base 44, Ramesh.
+There was another 1 called same dot dev.
+I don't know if they're still open.
+They're still functioning. Yeah. There's base yeah.
+I have a question. Right? I have a question. Now,
+guys, look at all these applications.
+Okay. Edwin Caffeine dot IO. Never heard of that.
+Let me open it. Ah, it's not working.
+Alright. Guys, now you guys tell me,
+looking at all of these, right, Lovable,
+Replit,
+Base 44,
+Emergent,
+Rocket,
+bolt,
+v 0, anything,
+same dot new.
+And,
+what what else? What do you say, Lior? You said
+Google Stitch. Right?
+Yeah. Google Stitch.
+Okay. Looking at all okay. Okay, Edwin. Let me check
+that again.
+Daphne I o okay. Got it. Yeah. Thank you for
+this.
+This is this, I think it's more of a different
+kind of a tool.
+I think the same almost the same thing. Okay.
+Now, guys, looking at all of these apps,
+do you find a similarity?
+Is there a similarity
+in any of these? If so, what is it?
+If so, what is it?
+Yes.
+Yes. You guys got it right.
+It is
+the prompt box,
+the text input box.
+Right? This chat input box
+has become
+the default interface
+to use all of these
+Vibe coding applications.
+there are a ton of these applications. I think someone
+asked, there are so many applications. Which 1 do we
+even choose?
+Right? Which 1 do we even choose? Guys, just keep
+this in mind.
+It's totally up to you. You can choose whichever
+application
+you wanna use
+to
+you literally can just use whichever application that you wanna
+use to build your own applications.
+End of the day, they do all the same thing.
+Chatbot, chatbot, chatbot,
+chatbot, chatbot, chatbot, chatbot, chatbot, chatbot, and
+no. Not chatbot. But yes. Right. That's that's basically
+how all of these applications work.
+You can use any of these because, let me tell
+you, it's not the app itself.
+It is how
+effective your prompts are
+and what model it's using underneath it, and all of
+these applications
+will have to use the best model underneath. If not,
+1 1 application will be doing better than the other
+and the market might just flood there. Right? You can
+use any application.
+Any of these applications and my approach that you're gonna
+learn in this session,
+you can apply it for all of them. That's what
+I'm trying to say.
+And in this 1, in the in this, you know,
+kind of build phase, I would be using Lovable.
+Guys, once again, the only reason I'm using Lovable is
+because I just have an account there. That's it. I
+just have an account there. I'll just be using it.
+That's the only reason.
+There's no particular difference
+at at all. So all of them literally are the
+same. Guys, is that understood?
+Yes. In the chat, if you all understand why I'm
+using lovable,
+it's just because I have an account. I just, you
+know, I just got this account, and then I'm just
+using it. That's it.
+Everything is the same. Crystal here? Amazing.
+Alright. Perfect. Perfect. Yeah. Yeah. Exactly. Convenience. Right? I already
+have an account.
+So let me cancel all of these. The same thing.
+now that we understood
+what we'd be doing
+now that we understand what we do what we'd be
+doing,
+let's
+Let's start off.
+Before we start, I need something from you guys.
+The
+idea.
+What
+do we
+build?
+So I would say before you guys, you know, start,
+flooding with, you know, flooding with chat with ideas,
+think in terms of b 2 b. Right?
+Think in terms
+of business to business.
+B 2 b stands for
+stands for
+business
+business.
+Right? Let's try to build up real application
+that we can sell to other businesses
+instead of customers. Right? They are direct consumers.
+Because a real business use case, of course, we we
+can charge more from the client.
+That'd be we we can, like, sign a retainer, like,
+a 1 year retainer
+and, like, a 1 year contract with them, and you
+can also run it as an agency model. But if
+it's a b to c, it's more, you know, of
+an app and there might be a lot of computation,
+so maybe we can do
+b to b. Okay.
+Now that you understand this,
+let me let me give you a direction. Okay? Someone
+asked how to how do Wingwind think of getting ideas.
+Okay. So in terms
+of, you know, trying to understanding how to give ideas
+or, you know, in top how to think,
+think in terms of, like, what tool or a dashboard
+or some some kind of tool
+would help
+the business.
+Right? Some something like a CRM. But, guys, CRM would
+be, like, very difficult to build in the session, though.
+Like, CRM is, like, something called as a customer relationship
+platform tool.
+CRM
+customer
+relationship platform.
+That'll be difficult to build, though, in the session. I
+mean, I can try but, like, I don't know. We
+can try though. We can try.
+Now, guys, now can you go ahead and throw some
+ideas? Okay. Okay. Wait. I see something.
+Wait.
+Okay. I I got something from,
+Shinald. Do I is this how you pronounce your name?
+Okay. Got something from Shinald. Shinal says,
+Shinal says for b 2 b lead generation or a
+from meta to real estate agency. That's a good idea.
+That's a that's that idea is spot on. Very, very
+clear.
+Here's what else what else?
+Okay. Now I see a lot of CRM coming in.
+A
+lot of CRM.
+Okay. That's trading bot.
+Okay. What else? What else? What else?
+The rate retirement calculator. Okay. Trading,
+IT ticket management system.
+That's that's good.
+What else? What else? Training platform,
+SEO auditor,
+appointment booking. Okay.
+Wait. Let me let me see this.
+B 2 b for textile, just lead generation app. Okay?
+But we want some kind of a real tool, right,
+like, they can use. Lead generation is definitely good. Okay.
+We can
+have, job application auto reply. That that becomes more of
+a consumer tool.
+MyChart,
+carpooling.
+What else? What else? What else? Okay. I do see
+a lot of CRM coming
+in, but that's gonna be hard, guys. Like, customer relationship
+management tool. But, yes, you are absolutely right there. Right?
+You're absolutely right there. Like, if you build a CRM
+tool,
+you can, you know, you can customize it
+for whatever. Right? You can go ahead and customize it
+for whatever. You can use the same CRM tool, let's
+say, for real estate,
+hospitality,
+for anything.
+It's definitely possible. And, Rick, good idea again. Real estate.
+Okay. So shall we do this? Okay. Let let me
+let me see this. Let me,
+where is it? Okay. Okay. Ashta says
+not real estate, please. Okay. You know what? Let's do
+this. Okay? Let's do a CRM.
+Let's do a CRM because I think it'll be it'll
+be like a good idea and I think it's, it's
+something that you can just go ahead and sell to
+every,
+very, you know, every, you know, business. Every business would
+definitely need a CRM.
+Okay. Sachin also says not for real estate. Alright. Fine.
+Not for real estate, then for what?
+We'll build a CRM,
+but for what?
+Guys, tell me this then.
+If we'll build a CRM, hospitality,
+health care,
+AI agency.
+Let me see. Okay. I see
+hospitality.
+Banking banking, marketing, health care. Can you see how a
+lot of health care and hospitality?
+Restaurants
+okay. We can we can take the idea right here.
+Okay. I do see a lot of hospitality and health
+care coming in. A lot of hospitality health care. You
+know what? Let's let's pick that. Let's, let's pick something
+like
+maybe hospitality. Right? The hospitality industry.
+Right? Hospitality industry. Let's let's pick that.
+Let's pick
+customer relationship
+platform
+for
+yes, Deepi. I can see your messages. Yes.
+For
+hospitality. For restaurant, that's what I'm thinking. Should we do
+it for a restaurant or how?
+For hospitality
+Naveed, I would suggest please don't spam in the chat.
+Right? Please do not spam in the chat.
+For a restaurant? Okay. Let's do for a restaurant.
+Hospitality
+the reason I'm picking restaurant is because so many of
+you
+everyone, like, everyone's, like, literally saying restaurants.
+So let let's do restaurant itself.
+For a restaurant.
+what's the spelling? What is spelling? Yeah. Restaurant.
+now that we understood this
+now that we understood this, CRM platform for a restaurant.
+Now the idea is the idea is clear. Right? The
+idea is very clear on how we wanna do.
+Let me
+move this here.
+Let me move that here.
+Chai, I get it. Restaurant examples. If it's boring, I
+understand. But let's try to you know, let's look into
+the approach. Right? Because of course, some of you might
+not like the idea, some of you might like another
+idea. But guys, look at this as the approach. Right?
+Understand the approach.
+Idea can be anything.
+Understand
+how I am, you know, how I'm doing the approach.
+Right? How I am, you know, proceeding with building the
+entire thing is what you gotta understand.
+now that we got the idea,
+name.
+Guys, what do we name it?
+Ideas, guys. I need I need some naming ideas. What
+what do we name it?
+What do we name it?
+Marriott.
+Guys, what do we name it though? It has to
+be a combination of a restaurant, like hospital hospitality and
+tech.
+It's not a restaurant, guys. It's not a restaurant. We're
+building a business tool.
+Mac AI. Okay.
+What else?
+I think we did get something funny from, Puja, but,
+I mean, let's let's let's find let's find a proper,
+like, a proper name, guys.
+Play it up.
+Play it up is
+nice.
+Guys, let me
+let me quickly see.
+Toast.
+A simple word. A simple word. Simple word, guys.
+Guys, something something would be in tech and AI.
+Hospi dot ai, that is good.
+Ninja CRM, eat a I, eat up, AI visits, munch
+a I, guys.
+Odd serve.
+Dynewise
+is nice. I I actually like Dynewise.
+This is nice.
+Yeah. I think I think I like dine wise, guys.
+I think I definitely like
+dine wise.
+It's it's nice. Right? I mean,
+it's clean. Let's say.
+Guestly Guestly is nice, but it's it's more of, you
+know, hospitality. Mhmm. Guestly hospitality
+does make sense.
+Okay. I mean, of course,
+some of you might not like the name, but let's
+kinda proceed. Okay? Let's, I just wanna pick it. Okay.
+Wait. Let me take the screenshot. I think someone else
+also mentioned Dynewise. Yep. As, Cyprin also meant mentioned Dynewise.
+I think Laurie also says Dynewise. Yeah. Let's let's go
+with Dynewise for now. I know that's okay. There's a
+file between Gasly and Dynewise now.
+Look look at the chat. Look at the chat. That's
+literally says, Gasly
+Dynewise, everybody. That's
+Gasly, Dynewise.
+Let's let's go with Dynewise. I mean, Nestle is good
+maybe for, like, a greeting of kind of an app.
+Let's let's, you know, pick Dynewise for now.
+Okay? Dynewise.
+Right? Let's do Dynewise.
+now that we have the name, now that we have
+this,
+the next thing that I need from you guys
+is
+features.
+Guys, I want you guys
+to type in
+I want you guys to go ahead and type in
+features for me.
+What all features
+can I add in my
+application?
+Okay. Wait. Let me let me see this.
+The recent transaction table reservation. Okay? Let me take a
+screenshot of that, Sunita. That is correct.
+Table reserve.
+Sunil also gave the same,
+pointer.
+Rewards program,
+that's good, but it's it's more like a, you know,
+like a version 2.
+I need the 1st 1st version. Guys, think of it
+that we're building the MVP.
+MVP stands for
+minimum
+viable
+product. Right? Let's say we're building the minimum viable product.
+Minimum viable product is the the base minimum version that
+you have to build out. Right?
+Think of it in that way.
+What would be okay.
+Monica
+has
+shared something. Easy authentication.
+Absolutely.
+Let me add in all the features. Guys, and what
+else?
+These are really good ideas.
+Really, really good ideas that I'm getting from the chat.
+Average order value. Soham, that is correct.
+Manali says
+sales and service.
+That is good.
+Okay. Let me let me actually add this.
+And what else?
+Reservation, menu description of the food items,
+name, phone number, feedback,
+calorie count of the menus. Okay.
+Ask AI. Again, I think I think this is another
+Sunil, I guess.
+Sunil another Sunil says, ask
+AI. What if we have a chatbot? Right? Is that
+is that something that you're saying, Sunil? Like a chatbot
+kind of a thing
+in our application. Right? I think it'll be hard, though.
+I am pushing limits right now for this, you know,
+build phase. I hope it works. I'm I'm thinking it
+will because,
+you know, you can I think it's possible to do
+this with AI?
+Okay. And what else? What else?
+More items.
+AI
+demand. Okay. 3rd party takeout.
+Any cancellation.
+Restaurant picker, not really because this is a business to
+business application. Right?
+Business to business application would not
+help. I'm gonna skip that row here. I mean, help
+feature, not really not prerequired policy.
+Guys, these are all, like,
+minimum, you know, pointers. I need something
+that's real possible.
+Menu.
+Not really again. Think of it. Right? Okay. You know
+what? Let's let's add in the menu. I do see
+a lot of folks saying menu, but
+if I were build I were to build it, I
+might not add in the menu. But it it might
+be a useful feature for some, so let's add it
+in.
+Okay. I I think this is this is good for
+now. Okay. Let me see.
+Partners. Yes. Partners could be 1. Something like, you know,
+like, all the delivery applications,
+the restaurant or the hospitality is partnered with. So I
+think this is good. I think we have something right
+now. We have something good. Right? Okay.
+Perfect. Now, guys,
+let's go ahead
+and actually
+build this out. Right? We have our entire
+thing sketched out completely.
+I would be moving to lovable,
+and instead of selecting
+the build mode,
+I would be selecting the app the the plan mode.
+Right? I'd be selecting the plan mode.
+And the reason I'm actually selecting the plan mode is
+because I don't wanna go ahead and build just yet.
+Right? I don't wanna go ahead and build just yet.
+I wanna go ahead and, you know, fully
+understand what I'm building. I wanna understand
+what is it exactly that I'm, you know, trying to
+build. Right? So that's the reason we would be doing
+the build mode.
+Sorry. The plan mode. My bad. The plan mode.
+So let's do this. Let me speak it out.
+Just a 2nd here. Let me just grab some water.
+Let's get started. Right? Let me
+yeah.
+So here's what I wanna build.
+I wanna go ahead and build
+an MVP
+of a dashboard
+tool.
+I wanna build a b to b tool, a business
+to business tool.
+I wanna go ahead and build a CRM, which is
+a customer relationship
+management platform,
+but
+I wanna build a customer relationship
+management platform
+for hospitality,
+for restaurants,
+and I would wanna call it
+dine wise
+And couple of features that I have in my mind
+are I wanna have, like, partners, I wanna have
+table,
+reserved,
+I wanna have a very easy authentication,
+I also wanna have average order value, sales and service.
+I also wanna have an
+ask AI button or maybe some kind of
+some kind of a chatbot within the dashboard itself, maybe,
+like, from the right side of the dashboard, something like
+an Ask AI. I either talk to the AI chatbot
+and ask it questions about,
+you know, the entire CRM,
+the menu and everything. But once again, I wanna make
+it very, very clear to you that I'm a complete
+noncoder,
+and I want you to help me solidify
+my goal as well.
+And keep this in mind,
+all I really wanna do is build out an MVP.
+Just a minimum viable product is what I am looking
+to build right now.
+So can you go ahead and help me
+build this out?
+Another thing is I wanna directly sell this to sellers
+businesses,
+not consumers.
+So keep that in mind and sketch out a complete
+plan. Once again,
+please don't
+make this
+very comprehensive.
+I am making the very, very basic
+basic
+version, so keep the building process very minimal.
+Okay. Yeah. I am choosing,
+plan mode, guys. Plan mode right now.
+So let's go ahead and
+enter.
+Okay. Sayed, you're sending this now, like, after I put
+the prompt.
+Sayed, this is such a good,
+you know, feature. You could have just shared it couple
+minutes ago.
+I'll try I'll try to keep it. I'll try to
+keep it, but now
+let's wait for this. Right?
+Okay. Now, guys, question for all of you.
+Question for all of you.
+You guys tell me
+you guys tell me what do we wanna do. Guys,
+do you just want email plus password, or
+do you want email plus password plus
+Google? Option 1 or 2. 1 or 2. 1 or
+2.
+1 or 2?
+Okay. I see a lot of twos in the chat.
+Yeah. Let's just go with 2. Right? Let's go with
+option
+Alright. Now yeah. Just give it a 2nd, guys. 1
+2nd now. Let's go to the 2nd question.
+Should the MVP launch with realistic demo data
+so that dashboard looks alive,
+or do you just wanna start with empty data?
+Guys, 1 or 2. 1 or 2.
+You want demo data?
+Let's go with demo data. Let's go with demo data.
+Let's go ahead and click on next.
+now the next question,
+what should the ask AI panel
+be able to answer in version 1?
+Your live CRM data
+or general hospitality
+advice only.
+Okay. I I do see a lot of tools in
+the chat,
+but, guys, in this scenario,
+you would have to pick number 1
+because integrating
+the AI will take will take lovable the same effort.
+So, yes, it's better to proceed with live CRM data.
+Guys, yeah, everyone who's who typed in 1, you are
+correct. We gotta go with the,
+you know, the 1st option. Let's click on next.
+And now you guys tell me,
+the 1st version the 1st,
+for this 1st version,
+which pages
+matter
+most?
+Pick all that apply.
+Dashboard,
+reservations,
+guest,
+menu.
+1, 2, 3. Right?
+Yeah. I see. Exactly. I see 1, 2, 3. Because
+menu is something you can always change. Right? It's it's
+something that you can do. So it's 1,
+2, and 3. Because once again, keep in mind, we
+are building this for companies. We're building this for businesses.
+So it's dashboard,
+reservation,
+guests.
+Done?
+Now let's go ahead and proceed to go ahead and
+submit this.
+Now that I've just submitted this, guys,
+let's just give it a 2nd.
+Yeah. Let's just give it a 2nd.
+0, is is that my mom? No. It's it's it's
+just my girlfriend. I'm just I just want some water,
+That's okay. That's a gas pump. Yeah. That's okay.
+So I'm not an agent.
+Yes. I am not a major.
+Okay. Perfect. Now
+now,
+guys, let's dive into
+this. Right? Let's dive into this
+dine wise. Right? Dine wise.
+Let's let's, you know, let's, check out the plan, and
+let's kind of let kind of let's look into it,
+and you guys tell me if I have to approve
+this or not.
+Okay? Dine
+wise.
+Restaurant CRM MVP.
+Okay. Gautam says you're chill mate. Yeah. I mean, you
+gotta be I mean, you gotta vibe. Right? But when
+you're vibing okay. Dine wise. Guys, you guys tell me,
+is is this plan okay? Kind of go through it,
+read through it.
+A b to b dashboard restaurants
+used to track guests,
+reservation, and sales with an Ask AI panel that answer
+questions about their own data.
+And what gets built?
+The sign in page, sign up page looks good. We
+have the dashboard page.
+We have reservations.
+Then
+we have guests.
+The Ask AI chat panel.
+Then the demo
+explicitly
+or not in this MVP.
+Guys, we are skipping this.
+So sometimes,
+so things that are not required
+are also important to add in the MVP. Pranay, I
+get it. You want to add the billing system,
+but for now, it's it's better not to because let's
+get the 1st version out, and then we can go
+ahead and build the billing system.
+Okay, guys. Look and feel,
+I think looks good. It looks good. Right? So let's
+go ahead and approve this now.
+Yeah. So we've just approved it. And, guys, for everyone
+who's asking me for the prompt that I gave initially,
+this prompt, I literally
+took it from, you know, like, everything that you guys
+have given me,
+and I just poke it out loud.
+And but not the 1 that Syed gave. Guys, Syed
+gave such an amazing idea, but it was a minute
+late. I I just, you know, entered it and then
+it just gave it. I mean, of course, I can
+still give it though. I can still take a screenshot
+and add it. Maybe version 2 we can try.
+I just poke it, you know, I just poke it,
+Diane. I just poke it. I just kind of told
+it. That's basically it.
+So, guys, once again,
+don't focus on the prompt.
+The prompt you can create. Right? The prompt is something
+that you can create.
+Focus on my approach.
+Right? Focus on the approach because,
+guys, it prompt us you just can do it like
+this. If you understand the approach,
+you can create unlimited prompts. Okay?
+guys, here's the question.
+Shall we enable cloud?
+Cloud means,
+the server. Right? Cloud means the server. It's basically,
+the app that sits inside the server.
+Shall we do that?
+Built in database, it's gonna do that. Yes? Shall we
+do that?
+So yes. Good question. Is it on AWS? Is it
+on SuperBase?
+It's gonna be on Lovable's own cloud itself.
+And It's gonna be on Lovable's own cloud itself.
+Right? So let's go ahead and enable this.
+So now that we have enabled this,
+the best part, guys, the best part about Lovable is
+the moment you click on the button that says enabling
+cloud,
+you can fully see
+its thought process.
+As do you see this? You can see
+the way the AI is thinking.
+It has thought for 3 seconds.
+This is something called as reasoning.
+The AI is
+reasoning with itself
+to see what to pick and what to get what,
+you know, what to get started and what to work
+on.
+It it says I'll start by enabling Lovable Cloud to
+get project set up.
+Now what I wanna tell you guys is that,
+whatever we just did,
+the chat, you know, selecting
+all of those,
+guys, this
+used to be a job.
+It used to be a job.
+You the the founder created the spec the spec document,
+you know, the specification document or requirements.
+He gave it to an analyst
+or he gave it to some kind of, you know,
+like a business guy, like a business person,
+and he answered. He's researched and then answered all of
+those
+and then gave it to the engineer.
+Whatever we just saw,
+it's literally
+about 2 to 3
+employees.
+Monica.
+Monica says that's my job, which is good, Monica, which
+is good. That means you'll be even better when you
+start using,
+you know, it would be even better as a business
+analyst, Monica. You'll be even better when you do this.
+Right? So that's that's basically what it is, guys. It's
+like 2 to 3 people
+who are coming together, and you can build it.
+That's basically
+it. Okay. Jazz, you if you can't read the laptop,
+let me do this. Let me increase the size a
+little bit. I'm I'm just trying to increase the size
+a little bit. Is this okay?
+Jazz, is this okay?
+Astar says
+no. It's Astar, there's no stupid question. There is no
+such thing as stupid question.
+Is this forward deployment engineer's work? Not really.
+This is anybody's work. It is basically
+the, you know, the front end developer or it could
+just be the founder. Like, anybody. Like, anybody, it's we're
+just building the application. That's it.
+Front end,
+deployment
+forward deployment engineer is someone,
+say, once you build out the application, right, Aashta,
+you would hire an FDE, a forward deployment engineer,
+to go ahead
+and deploy
+the AI agent in that restaurant.
+That's what an FDE is.
+Nice deflection. No no deflection. I mean, ask me any
+question. I'll try to I'll try to, like, share whatever,
+like, I know. You know? Like, super open about it.
+Like, I I mean, I'm super open, guys. Like, I'm
+an open node. Whatever I learn, whatever I'm, you know,
+I I share my notes, so nothing oh, no great
+gatekeeping here.
+Okay. So, Abin, I'm sorry I'm sorry if I'm not
+being able to answer all your questions.
+Right. Please please, you know, type in. I'll I'll try
+to I'll try to take in as as many as
+I can, Abin.
+What about market for wipe coders?
+Didn't get you. Market for wipe coders. Abim, sorry sorry
+to disappoint. Please please ask your question. I know there's
+a lot of questions that I'm just taking.
+Tony,
+I I don't know. Maybe please please ask him questions.
+I'll try to answer guys, like, whatever I can. So
+please, you know, bear with me a little
+bit. Okay. Tony asks,
+how to make money and take this app to market?
+That's a good question. That's something called as GTM. Right?
+Once you build out your entire application, Tony, you gotta
+understand who your consumers are, who your customers
+are. Right? And then what you gotta do is you
+go ahead and then,
+you sell that application to them on a monthly basis.
+Right? You charge them on a retainer as a monthly
+basis.
+That's basically what you'd be doing.
+Juan
+Juan asks how to how to get better at this
+1.
+Keep doing it, my friend. That's it. The more you
+prompt, the more you learn. That's basically it. Tony asked,
+can it work for astrology? In fact, Tony,
+I did consult a company who were an astrology company,
+who were kind of, you know, building a,
+astrology
+product. It was like some kind of a palm reading
+It, it reads, like, number number 2 on App Store,
+so it can work for anything. Tony, 1 thing you
+gotta understand, any idea that you have, you can build
+with it.
+Okay, guys. Yeah. Just a 2nd. I think it's it's
+now do you guys do you see this? Now the
+design system and the app shell,
+it figured out its own design system as well. Right?
+It understood and it figured out its own design system
+as well, and it's also thinking.
+Setting up the root layout with font imports
+and a toaster component for notification. That's that's pretty cool.
+It's it's just fun to see how the AI thinks.
+Right? It's,
+it just says I am laying out the page structure
+now.
+Guys, this used to be a job. Like, you know,
+the you know, whoever it was, it used to, you
+know, mention you. It used to, you know, tell you
+on Slack, hey. I'm setting up the page structure now.
+That's what the AI is doing, guys.
+Let me see what questions I can take.
+What if the app needs API? Vinay, if the app
+needs API,
+whatever API it is,
+tell give it the prompt. Give your app the prompt.
+Tell it about the API. It will you will definitely
+go and integrate it.
+How can you use Stitch and Lovable together?
+Versha, you can't use them together. They're different applications.
+Like, once you build it out, you have to, you
+know, push it to GitHub and then import it on
+Lovable.
+Still possible, but yeah.
+Srikant, I can't see your comment. Maybe you can add
+it again.
+Have you ever tried wipe coding for trading? Kiran, yes.
+So I was actually a full time crypto trader,
+just before this. I was I was a mark I
+don't know if you guys know about NFTs and,
+you know, meme coins. I used to be a big
+time trader
+in meme coins and NFTs. So I I did build
+out my own
+application or trading bot on Polymarket
+all using white coding itself.
+You can still find those, you know, videos on my
+YouTube. They're still there. So I've I've tried it all.
+Yeah. It's possible. It's definitely possible.
+What if you want to use it for an, existing
+systems? Because, Turi, if that's what you wanna do,
+understand what the architecture of your existing system is and
+then integrate with it. Give it like a spec document.
+So what language is it coding in Paris? It's coding
+in something called as TSX.
+So so
+TSX guys, engineers in the I know in the room,
+correct me if I'm wrong, I think TSX is like
+TypeScript. Right? Like TypeScript, it's like a language, I guess.
+So I think that's what the language is, Paris.
+Yes. We can't. You can select the text stack as
+well.
+Are there different kinds of layers? Database, yes. Different layers
+possible.
+Karnvir asks, please, share your comments on security.
+Very good question right here, Karni. Right? So when you
+are building out applications like these, there's, of course, there's
+a concern about security.
+So right here, the app this application that we're doing,
+it's completely
+built and stored inside Lovable Cloud.
+I'm not saying that lovable cannot be hacked. It's possible.
+Right? It's definitely possible. So in that case, you move
+to your stage 2
+where you start owning your code. Your code becomes your
+IP. Your code becomes your intellectual property.
+Right? Whatever we are building right now let me let
+me actually show this to you. Let me let me
+make this hundred size again. Let me go back. Guys,
+you see preview. Right? This is where the app will
+show up. But what you're seeing right here
+right here when I click on code,
+this entire code actually, it is using SuperBase, by the
+way. So whatever
+you are seeing,
+this code is ours. It's something that we have built.
+It's our intellectual property.
+So you gotta go ahead and secure it. You have
+to push it, publish it on your GitHub. You have
+to store it. That's you have to do all those
+security,
+you know, maintenance as well. If you don't know how
+to, please prompt your AI again. Prompt your chatbot again.
+K.
+Guys, I think it's done.
+It did give us something.
+It says the MVP is built and running.
+Landing page,
+email, Google
+authentication, Dynewise dashboard with reservations,
+guest booking, and side side side out chatbot, everything is
+done, which is good.
+Alright, guys. Guys, can I get a boom in the
+chat
+if you wanna go ahead and check out the application?
+Guys, boom in the chat if you wanna go ahead
+and check out the application.
+And once again, really apologize. I could not take all
+the questions, but I tried, guys. Whatever I could, I
+really tried. So yep.
+and click on the preview button.
+Let's go ahead and click on the preview button,
+and boom.
+this is what we see.
+This is what we're seeing right now. Right?
+It's called dine wise, and it actually created a very
+simple landing page as well. It's not the most amazing
+landing page, but something to, you know, get started with.
+Right? Something to get started with. So it says,
+restaurant CRM, know your guests
+before they sit down. It's it's a cool way to
+say it. Right?
+Dynewise brings reservations,
+guest history, and trading numbers into 1 clam
+I don't know what clam means, but, like, clam dashboard
+with an AI assistant that reads your data, not the
+Internet. Ah, that's a little
+Oh, sorry. Calm, guys. I'm sorry. It's calm, guys. I'm
+really sorry. It's it's, yeah, it's 2 30 AM. I'm
+yeah. I kind of I'm sorry. Yeah. It's calm. Relax.
+Relax. Yeah.
+Yeah. Yeah. Into a calm dashboard.
+Right? Okay.
+Now every new workspace is seeded with sample restaurants. You
+can explore instantly.
+Reservation
+that stays in sync. Perfect.
+The 2nd 1 is,
+a guest book worth keeping.
+And now
+sales
+add service at a glance, and now ask AI about
+your restaurant, which is good. Now
+let's go ahead and start off. Right? Let's go ahead
+and start off. Let me go ahead and click on
+sign in right now.
+Just waiting for it. Yeah. The the initial load might
+just take some time.
+Okay. Perfect. Guys, I think this is basically the authentication
+page.
+Very, very similar to LinkedIn, isn't it? Like, it's really,
+really good. It's like LinkedIn. Like, you know, like a
+proper email, a password, a green join, a Google account,
+a very, very clear,
+very, you know, well put through. Okay. Now let's go
+ahead and click and continue with sign in. Right? Continue
+with Google. Let's click on the button right now.
+And now let me just go ahead and select,
+Gmail account.
+Just a 2nd. Let me
+I think I might select my
+email.
+Guys, just a 2nd.
+I might just need a 2nd.
+Okay, guys. Let me let me just grab my password
+for this.
+Just a 2nd, guys.
+Yeah. Just a 2nd.
+Okay, guys. Just a 2nd. I am just gonna switch
+to another tab,
+add my password in, and then come back.
+Alright. I just signed in with my account, guys.
+and I think it should load.
+Yeah. Harika, sure. I do see your messages. I'm sorry
+if I couldn't reply. Okay. Now let's go ahead and
+click on allow.
+It's just doing authentication.
+Google sign in failed. Let me let me see why
+that failed. Let me let me try that again.
+Maybe it just took way too long because
+I got my password and everything. Let's let's just see
+again.
+Allow.
+Okay. For some reason, it just says Google sign in
+failed.
+It's okay. If it fails, it fails. So how do
+we
+how do we work with it? Right? How do we
+work with it if if it says,
+account failed? So let's let's give it a try again.
+Let me just go ahead, click out my Google account.
+Let me click on allow.
+Okay. You know what? If this happens, just take a
+screenshot of this,
+put it back in the chat, and then clearly say
+then clearly mention.
+I have tried signing in with my account,
+and it just says
+my Google account has,
+failed. So can you go ahead and clearly see how
+to,
+sign in?
+Guys, it is a Google account. It is a Google
+account.
+It's a private domain, but I'm using Google Workspace. So
+it has a Google account.
+Okay. Yeah. I think, actually, honestly see, let's let's see
+how that works. Right? If that happens,
+just take a screenshot of it. Whatever is not working.
+Right? Whatever is not working
+And, guys, this is the loop. We have just
+encountered the loop
+okay. K.
+Okay. We have just encountered where is that?
+Yeah. The
+loop. Right here. Right? We described it. Right? We have
+actually just done our very 1st
+thing of loop. We have described it.
+It generated it for us.
+We tested it,
+but then it did not work.
+So now I am refining it. Right? I am refining
+what we're doing.
+We're doing the loop itself.
+So now I hope it works. It says it's modifying
+the the database.
+It's thinking,
+the current restaurant ID warning is expected. I think it's
+figuring out. There might there might be some kind of,
+you know, error that it has, and it's kind of
+able to figure it out.
+Okay. Guys, do you see that it says
+fixed sign up account creation? Let's test it out. Let's
+test it out. Okay? Let's click on this.
+Click
+on continue.
+I at hushu dot com and
+allow.
+Let's see. Let's see.
+Think it should load.
+That's it. Boom. It loads.
+isn't that good?
+You guys tell me we have built this out literally
+in the last 45 minutes,
+and we just said fix it.
+Okay. Wait. What did Puja say? Puja said something good
+right here. Let me yeah.
+Let me take a screenshot of that.
+Let me paste it right here
+for all of you guys to kind of, you know,
+look through the notes.
+So the loop that we just did and this is
+wipe coding,
+you send the error
+back to fix it without having to debug
+on your own.
+Puja, you are absolutely correct. This is what vibe coding
+is. You don't have to know what the error is.
+You just have to take a screenshot of it, put
+it back inside lovable and say, hey, fix this. That's
+That's
+it. Okay. Guys, how do you guys, you know, like
+the, like, the dashboard? Do you guys like it? Do
+you I mean, do you guys like the dashboard?
+Is it good?
+Karen, it's an example. It's an example. All these numbers
+are all test. You like it. Right? Amazing.
+Okay. Perfect. Perfect. Perfect. Dine wise looks good.
+Right? Yeah. It's a work in progress, Matthew. Yes. But
+the 1st version, really good. Right?
+Okay. Now that we got this,
+average auto value, sales, like, covers received,
+like, 25 guests on file,
+sales over the last 30 days,
+like, today's reservation.
+I honestly, I am impressed, guys. I am really impressed.
+Newest guests. Right? You also see the emails as well.
+This is really good.
+Deepak, you should. You absolutely should wipe code, and I
+think it's definitely the greatest time to, you know, be
+alive. Any ideas
+can be built.
+Yeah, Sajid. I will I will get to the ask
+button.
+Now let's just check out reservation as well. Let's see
+how reservation look like.
+Right, Matthew. Right? Just in last 45 minutes.
+That too, I was explaining. Right? I mean, if I
+was just me trying to do it maybe 30 minutes,
+right, it could. Alright. Do you see this?
+The upcoming.
+You see the upcoming guests, and you're also able to
+see
+their status.
+Party is 5. The number of people that they're coming,
+the table that they're sitting on, booked, seated,
+or completed, or no show,
+all of them can be clearly marked.
+You can also go ahead and create a new reservation
+Right? This is what an entire CRM is, guys. Let's
+check the guest as well in the end. I wanna
+guys, this is great. You can see all the guests.
+Right? The no show.
+Oh, damn. You can also open this and then it
+shows,
+you know, their order value, their orders.
+That's crazy. There's so much information with this. Like, let's
+say, if you do see someone who's, you know, who's
+come twice or thrice,
+maybe you can give them an offer. Right? You can
+give them an offer.
+Now let's go ahead and click on the ask AI
+button, and let's chat with it.
+Let's chat with it. Let's say,
+who are my top 5 spenders?
+That's it. Let's let's do that.
+Okay. It says it could not answer it. I mean,
+happens happens. It's okay. It's okay. Now we all know
+how to debug.
+Take a screenshot of this. I'm gonna copy it. Let's
+just a 2nd. Let me
+take a screenshot of this.
+Open it. Put it in the chat and then simply
+say,
+looks like the AI chatbot is not working.
+Another thing with the AI chatbot is
+I wanna make the chatbot into an action model.
+What I mean by this is can you make it
+such that
+I can simply chat and say, hey,
+remove
+Amila
+or
+add no show for Amila
+or Arjun Mehta,
+number increase the number of visits from 1 to 5.
+Total
+spend you know, I wanna make this an action model.
+Can you go ahead and work on making the chatbot
+more of an action tool instead of a very, very
+simple chatbot?
+1st, work on fixing the chatbot
+then confirm with me if the chatbot is working.
+Only when I say go,
+that's when you should start proceeding with the action model.
+I hope you understand.
+Yeah. Just do that
+What screenshot tool it's just, Mac's screenshot tool.
+Command shift 4
+and command shift 3.
+Yes. You are correct, Adil. If you if you wanted
+to use a snipping tool,
+Sharon, if you're on a Windows, you can use snipping
+tool for
+snipping tool for this. Yeah.
+Rohit,
+please don't spam, but it's basically just mock data for
+now. It's just mock data. We're just testing things out.
+Okay. I think
+okay. I'll diagnose the errors. Let's see. Let's see how
+it's diagnosing the errors.
+The chatbot code is fine. The AI calls are being
+blocked upstream.
+The gateway return 5 0 3 workspace credit limit reached.
+What comes I made the panel show.
+Okay. I think it's just these credits that I've reached.
+Maybe,
+the credit limit has reached.
+The workspace owner needs to add credits.
+Yeah. It looks like, you know, some credits it's just
+a credits issue. I might have to, you know, just
+go ahead and load some credits into this.
+I just have to go ahead
+into the settings panel and add some credits into it.
+So I think there are credits. Maybe they just have
+to be credit have to be added. So, guys, the
+AI tool, everything is properly working. It's just you just
+have to install the you just have to upgrade a
+little bit. That's the only thing. Right?
+So that is the only thing that we have to
+do. But other than that, I think we should be
+good. Let me test it out again.
+Let me test it out again.
+is busy right now. You don't have credits. Yeah. So
+right now, it's just because we don't have credits in
+it. That's why it is showing an error.
+Right? So let's do 1 thing. Let's do 1 thing.
+Let's do 1 thing. Right? Let's just still go ahead
+and deploy this.
+Let's deploy this.
+What I can try is I know you guys wanna
+see the AI chatbot working.
+So
+I'll try to add my own API key and, you
+know, make it work. Right?
+Yeah. I'll I'll try to add my own API key,
+and I'll make it work. That's something that I can
+use.
+Okay? For now, let's just go ahead and deploy this.
+I'll come back. I'll definitely come back to the credits.
+Okay. Let's let's test it out 1 last time if
+it's working.
+I think it's just a credits issue.
+Yeah. It's just the credits, guys. I just have to
+add in more credits to this account, and it'll work.
+Don't worry. I'll still I'll still make it work. For
+now, let's deploy it. The 2nd version, let's add in
+the API.
+Alright? Let's deploy this 1st.
+Let me click on publish.
+Now the moment you click on publish
+yeah. We have the link here. So what I'll be
+doing right now is I'll be going ahead and clicking
+on the button that says publish.
+Right? Now
+let's go ahead and publish the project.
+You can also see Lovable has a really cool feature
+that says
+security issues 3.
+So you can just go ahead and, you know, try
+to fix all the security issues as well.
+Alright. But for now, guys, again, there should be minor
+security issues itself, but for now,
+we have it properly deployed.
+Let's go ahead and view the site,
+and let's check it out. Guys,
+the entire website is now completely open.
+You can go ahead and test it out. Let me
+let me drop the link in the chat for you
+guys to test out.
+Yes. I'm just dropping in the link.
+Yeah. I'm just dropping the link in the chat, guys,
+for you guys to test out. Please test it Outskill
+you want to. You know, you can just, continue with
+Google and test out.
+Yeah. You can just continue with Google and test out.
+So here's how it look. Right? But now let's make
+the AI chat also work. Right? I wanna make the
+AI chat work because
+we still do have about 10 minutes. Right? About, like,
+11, 12, 13 minutes about.
+I wanna
+give you I wanna show you guys how it properly
+works. Right? I wanna really show you guys how this
+works.
+Okay. This is deployed. This is deployed. But,
+guys, I'm doing little extra here. I because I genuinely
+wanna show you how this works.
+So I will be adding in my own API key.
+Right? My personal API key,
+I would be adding my personal API key in this
+to make this work.
+But before I do that, let me give it a
+prompt.
+Let me give it a prompt.
+Okay. Looks like the workspace
+credit has reached.
+So let's do this. I would be adding in
+my open AI key.
+I would be adding in my open AI key.
+Can you go ahead and,
+can you go ahead and
+make the chatbot in such a way
+that it works with the OpenAI key? Because I will
+be
+pasting my open AI key, and then
+I want the AI chatbot to properly work. Once again,
+open AI API
+key.
+So let's go ahead and make the AI chatbot work
+with open AI API key.
+Guys, does this make sense?
+Are you able to understand what I just did here?
+Does that make sense?
+No? Okay. So, Subramanian,
+right now, we have the ask AI button. Right? It
+should actually work. The code base is properly working.
+The only reason
+is the only the the reason is,
+I have to upgrade my credits. Right? I have to
+upgrade my credits.
+instead,
+I have some credits in my OpenAI account.
+So I will be using
+my own API key
+Is that clear, guys? Is that clear?
+Let
+me explain that to you in the
+explain that to you here. Right?
+So we have our dashboard. Right? We have our dashboard,
+and we have our
+chat interface.
+Bradley, I am explaining this again. Right? We have this.
+This is the chat interface.
+This is the chat interface. Okay?
+Yeah. Think of this as, you know, chat interface. Let
+me type this in. This is the
+chatbot
+chatbot. Okay?
+The important thing is that
+this chatbot
+wants me to
+upgrade
+my
+lovable
+account. It wants me to do that. Only then it'll
+work because it ran out of credits.
+Something called as
+ran out
+of credits.
+Right? I mean, of course, it just ran out of
+credits.
+But now
+if I want to make it work,
+instead of upgrading to,
+lovable,
+you know, lovable directly instead of doing that,
+I would be going ahead and using my own OpenAI
+API key.
+Let me put that here. Instead
+instead
+I will use my own
+OpenAI
+API keys
+to make
+this work.
+Now does it make sense?
+Guys, yes in the chat if it makes sense now.
+Yes in the chat, guys, if it makes sense now.
+Amazing. Amazing.
+Yes. Right? Okay. Perfect.
+let me just go ahead and
+obtain my API key.
+Now you'll see it work. Okay? It'll it'll all make
+sense if you if you see it. Okay? Let me
+1st see where it is.
+Okay. Now here's what I'm gonna do.
+I would be just going to
+my platform dot open a I dot com,
+and the reason is that I just have some credits
+in my account.
+Yeah. I just have some credits in my account. Right?
+Let me see.
+So I'm just, you know, trying to explain you. I
+just wanna make the entire dashboard fully work for you
+guys. So that's the reason I'm doing it.
+So I'm just went to platform dot open a I
+dot com
+to obtain
+an API key.
+Perfect. So I do have some credits left in my
+balance.
+Right? I do because I already do have some credits,
+I'm not gonna upgrade to Lovable
+because I already do have some credits here.
+Okay? Now
+let me just
+create an API key.
+Let me just create an API key.
+Let me call this lovable.
+Copy the key.
+Right? I wanna copy the key.
+Once again, I have the credits. That's why I'm using
+let
+me paste my API key here and then say, here
+is my API key.
+Make this
+work. That's basically it. And to make this work, depends
+on, you know, how much you wanna add.
+Instead of using model exactly.
+Shubhana, you are correct.
+Shubhana,
+Shubhana. Shubhana,
+instead of using
+the model credits inside Lovable,
+I am just using my own credits.
+It's something called as BYOK
+which means bring your own key. So I just brought
+my own key,
+right? Because I already have keys. I did BYOK
+bring
+your
+own
+That's it. Very simple.
+It's not that it's cheaper or something. It's just that
+you have to add in credit. So you just have
+to, you know, add in your,
+you know, debit card or credit card, and then you
+can add in, like, 5 dollars or 10 dollars into
+the OpenAir credits, and you can use that. That's it.
+So I brought my own key. I gave it to
+it, and now I hope it'll work.
+Let's test it out now. Let's test it out.
+Let's say hi.
+Now it works
+this app
+is using
+behind the scene.
+Guys, is this clear? Yes. In the chat, guys, if
+that is clear to all of you.
+Perfect. Perfect. Perfect.
+And now let's go ahead and publish this once again
+because we just made some changes. Right? We wanna publish
+that changes.
+Exactly, Tony. It's just because I got credits that's why
+I'm using it. So I I did add some, you
+know, credits in my opening account.
+when to use it, it depends totally.
+If you already have it, you can use it or
+you can directly use it with Lovable also, anything.
+Now you can go ahead and test it out.
+Now you can go ahead and test it out. Let's
+continue.
+Give it a 2nd. Give it a 2nd.
+Yeah. I think the loading time is just slightly a
+little slow. Yeah. I think
+okay. Now let me just say, who are my top
+5 spenders?
+Arturo, you are correct. Even I got something like, top
+5 spenders are so and so.
+Now let me ask it something like,
+this is great, but who is, the 1 who is
+who is the most recurring,
+customer?
+Let's ask it. Let's see.
+Elena is the most recurring customer. Guys, do you see
+this?
+Now the AI works.
+So instead of, you know, using the tokens or, you
+know, credits from Lovable,
+it's using my own AI credits.
+What amount of credits will be required?
+I think 5 to 10 dollars is more than enough.
+But you have if you have more recurring customers, then,
+of course, your businesses can pay for it. Right? Whoever
+your customers are, the customers can pay for it.
+let's just check
+the users. I wanna see how many of you guys
+have tested this.
+Amazing.
+Around 3 60 on people, you know, have been testing
+this out. Yeah. Which is very good.
+Which 1 is cheaper? There's no such thing as cheaper.
+API keys, they cost the same.
+A Lovable added it for convenience.
+There's no it's nothing as cheaper.
+API whatever the key is, it depends on the pricing.
+It, works works the
+pricing of it.
+And 1 last question I see, how do you create
+your own API key? You go to something called as
+platform dot open a I dot com. You click on
+API keys. You create a key, and that's basically it.
+You can use it. Once again, guys, never ever ever
+share your API keys with anybody.
+If you do so,
+they will be able to use
+your own your real money, like, real money that you
+have added.
+They would be able to use that, and then you
+would be paying for it. So be very mindful. Never
+ever share your API keys.
+That is the session for today, guys.
+I hope you guys have learned something new.
+Guys, give me a boom in the chat if you
+have learned something new, if you had fun, or, you
+know, if you just got this spark of inspiration
+to start something of your own, to build something of
+your own.
+Right? Amazing. Amazing, guys.
+Thank you so much once again.
+Really, really appreciate this because
+I think it's it's I think definitely learners like you,
+you know, give me a lot of energy to, you
+know, share what I'm doing, share what I'm learning.
+And yeah. I'm once again, guys, I'm all learning as
+well. I'm also learning. There's so much happening in the
+AI space, and I'm constantly learning. So
+glad to, you know, be here with all of you.
+So, yeah, I think I shall go ahead and pass
+it on.

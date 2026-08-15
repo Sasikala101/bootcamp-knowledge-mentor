@@ -1,0 +1,4319 @@
+Come in, come close.
+You made it here today.
+From every corner
+of the world, you found your way.
+We learned the roots.
+We laid the ground.
+Now lift your eyes. We're going higher now.
+Hands up,
+New ideas, new voices,
+a stronger kind of team,
+fresh eyes on the problem,
+big plans in the stream.
+We'll come in.
+Come take a seat.
+From Maryland,
+from every
+Alright, everyone. Very warm welcome to day 1 of the
+generative AI boot camp at Outskill. I hope all of
+you are able to hear me well and see me
+well. I see that the room is still filling up.
+Everybody's
+just joining in. As everybody joins in, I would request
+you to go ahead and answer the poll that we
+have gone ahead and put out. As everybody's answering the
+poll, let me know on the chat if you're all
+able to hear me well and see me well. Drop
+in a quick yes if the tech is fine on
+your end. You're able to hear me well and you're
+able to see me well.
+Wonderful.
+Perfect.
+Heady says there's a bad echo. Heady, that could be
+probably at your end. Please drop off the call and
+join back in because as you see on the chat,
+everybody else is able to hear me well and see
+me well.
+Perfect. Thank you so much, Karen, and welcome to the
+day 1 of the boot camp. I would just request
+all of you to go ahead and answer the poll
+that we have put out as all of us are
+joining in. And as I'm looking at the poll, I
+see that most of us are joining in from a
+laptop or a desktop. There are a few people who
+are using a mobile phone to join this particular session.
+I will request all of you to take the next
+30 to 45 seconds to switch to a laptop or
+a desktop as much as possible because there are going
+to be a lot of demos
+that we will be showing as we get started and
+as we get into the sessions today. So please
+join the session from a laptop or a desktop as
+much as possible. But I'm going to go ahead and
+share my screen to quickly help all of us get
+started with the 3 day generative AI boot camp here
+at Outskill. I'm going to take the 1st 10 to
+15 minutes to set context for everybody. I'm going to
+share the complete schedule
+and how the next 3 days of this boot camp
+are going to look like before we get started with
+the very 1st session. Are you all now able to
+see my screen?
+Greetings from Australia.
+Thank you so much, Suzanne. Super excited to have you
+here.
+I see a few people from New Zealand as well.
+That is very interesting.
+Shah, you could go ahead and reboot and come back.
+Like Leticia Jackson says switching to laptop. I'm right here
+waiting for you to switch to a laptop.
+Wonderful. I'm just pausing the chat for a brief moment
+as
+our few friends are switching to a laptop and more
+people are still joining in. Let me take this time
+to go ahead and quickly
+share a little bit about what is it that we
+have been doing at Outskill since the last couple of
+years,
+as all of you are today or starting today have
+become a part of Outskill's family.
+Here at Outskill, we have set a large vision for
+ourselves of bringing generative AI education to over 100000000
+plus people
+globally by 20 28, and by doing so, we believe
+that we would be building the next generation workforce. And
+over the last couple of years, more than 11000000 plus
+people from all over the world have gotten started with
+their generative AI implementation journeys by learning from Outskill.
+People from over 173
+plus countries
+have started their journeys with us, and more than hundred
+million plus hours of learning has happened on our platform.
+Eventually,
+all of this has today made us the largest generative
+AI education platforms on the Internet.
+I would love to know as we are getting started,
+where is it that all of you are joining in
+from? Of course, I know that many of you are
+seeing me for the 1st time. I'll shortly introduce myself
+as well. But where is it that all of us
+are joining in from? Can you go ahead and drop
+it in on the chat? I see that Michael is
+from San Francisco. Okay. Hari from USA. We have people
+from London, Texas. Lot of you from the US, Canada,
+Florida.
+Okay. Very interesting. I hope all of you are taking
+a look at the chat at this point of time
+and realizing
+that we pretty much have people from all over the
+world. I also see a few of you joining in
+from India, and I absolutely
+love that. It's just
+it's the sun is just rising here in India, and,
+I see Indians as well on the call. Kelo Kelo
+says, is this fake? Kelo, I'm not able to understand
+what you are
+I mean, what you think is fake, but, no, this
+is all of this is not fake. We really have
+people
+joining in from all over the world. Drop in a
+heart, everyone, if this excites you.
+Kalo, absolutely not. I'm right here. All of us are
+right here, and all of us are on this call
+live at this point of time. We are just going
+to get started
+with the 1st session of the boot camp today. This
+is not prerecorded.
+This is absolutely
+live.
+Yes, Matthew. Matthew, I think you have gone ahead and
+checked out the prereads as well. But, folks, let me
+quickly turn the chat box off and let me share
+this because of the few messages that have come in
+on the chat. Even if this was a recording at
+this point of time, even if I was not a
+human being, probably an AI agent talking to you, would
+that really matter
+as long as you're getting to learn? Would that really
+matter everyone as long as you're getting to learn? Let
+me know on the chat because I know that in
+virtual sessions like these, a lot of us could have
+these doubts and these questions whether all of this is
+live, whether all of this is recorded, whether we are
+human beings, or whether we are AI agents speaking.
+All of that could be true. But ultimately, what matters
+is whether
+you are able to make the most of these 3
+days that we have together and learn generative AI. And
+I believe that we will be able to do a
+good job with teaching you generative AI because we have
+been doing that since the last 2 years.
+However, yes, it is 8th in 8th August in Australia.
+It could be 7th August for some of you in
+the US. Here in India, it's 8th of August, and
+my name is Fani Krishna. I'm today the associate director
+of growth here at Outskill. I'm also 1 of the
+founding members here at Outskill. And if you have heard
+of Web of Sisinti,
+I have been working with very closely with him in
+building all of this together since the last 5 years.
+Prior to joining Outskill and Growth School, I've always
+or in fact, I've started my career by being a
+teacher. I used to teach children in multiple rural parts
+of India and eventually started helping adults Outskill themselves and
+become the best versions of themselves.
+And you could trust me at least a little bit
+until the end of today that all of it that
+we are going to be doing over the next 3
+days is going to help you go deeper into generative
+AI. We have some incredible people
+joining in for this batch of the boot camp. But
+before I share a little more about them,
+I'm going to be your host for the next 3
+days.
+While you're going to be learning from 6 different people,
+my role here, my responsibility, and my intent here is
+to help you connect the dots between all of the
+different things that you will be learning from Dilip, Vishwas,
+Shantanu,
+Harshid,
+Webhav,
+and Akhil, who will all be coming in to teach
+you. Before I share with all of you as to
+why are they the right people that you should be
+listening to, I will also go ahead and quickly show
+you the schedule completely. And I'll also drop in this
+particular link on the chat box after I quickly explain
+it.
+And I'm sure many of you have already gone ahead
+and taken a look at this schedule.
+But let me enlarge my screen right now and show
+this to you right away. I hope all of you
+are able to see my screen, and I hope all
+of you are able to see the dates, the timings,
+etcetera, on the screen. Give me a quick thumbs up
+if you can.
+And, yes, if you have questions about the timings or
+the dates, it's 7th of August for most people in
+the US. And for some of us, it's already the
+8th of August depending on which time zone you are
+in. However, over the course of the next 3 days,
+we are going to be following the EST time zone.
+So my request to all of you, since we have
+people from all over the world, is to always
+convert the timing to the EST time zone, and that
+way you would know whether we are on track or
+not. But now that all of you are able to
+see my screen,
+please understand that this entire boot camp pans over 3
+full days.
+We are today on the day 1 of the boot
+camp, and we will get started with the very 1st
+session as I hand it over to Dileep. And it's
+going to be super incredible because today is the foundational
+day. We're going to be understanding the foundations of generative
+AI. How do these generative AI models even give us
+the responses that they do? We are also going to
+be understanding
+how these AI models or rather generative AI models are
+different from Google. And we're going to be exploring a
+lot of generative AI tools. So irrespective
+of of whether you have gotten yourself exposed to generative
+AI or any of these tools,
+today, the next 2, 2.5 hours that we will be
+spending together will bring all of us up to speed
+and up to the same page.
+Tomorrow, we have a long day. It's gonna start at
+10 AM, and the whole day will go on till
+7 PM EST tomorrow.
+And tomorrow
+is the intermediate day as I would like to call
+it, and then we come back on the 9th of
+August
+to spend the full day again to go ahead and
+build some AI employees and AI agents.
+Now I know that the word AI agent the term
+AI agent could be new for a lot of people,
+but I'm sure you all understand what an employee
+does.
+An employee
+would essentially listen to your instructions
+and actually perform the task that you are assigning to
+the employee.
+How many of you would love to create and learn
+the process of building such AI employees,
+digital employees for yourself?
+That is what we want to get to by day
+3. By day 3, we want to be able to
+build such AI employees and automations,
+unleashing the true power and potential of generative AI. But
+for us to be able to do that, there are
+certain foundations that we will be talking about today
+and certain intermediate concepts like connectors, MCPs,
+workflows, frameworks
+that we will be talking about tomorrow.
+And all of this put together
+is what will ultimately
+help all of us reach the
+desired outcome of being able to go ahead and build
+AI employees and AI agents. Now I see on the
+poll that most of you have already gone ahead and
+responded to, which is
+wherein many of you are saying that you are absolute
+beginners,
+and this is your 1st ever generative AI training whatsoever.
+And
+a few of you are also mentioning that you are
+at an intermediate
+stage, and you have been self learning.
+Now let me quickly go ahead and set some more
+context about how things are going to roll over this
+entire boot camp.
+Now
+as you saw in fact, let me go ahead and
+share this link on the chat as well so that
+all of you can go ahead and take a look
+at it. Now, of course, there are many, many details
+in this entire sheet, and I would not want you
+to worry about all of the details. I don't want
+you to worry about the descriptions or anything like that
+that is mentioned on the screen. On the sheet,
+all of that will be explained through the sessions as
+we get into them. But for every session that you
+see on the schedule sheet, you have a specific mentor
+who would be coming in for that particular subject.
+Today, we are going to be getting started
+with Dileep
+as you can see on the screen. Dileep is a
+PhD research scholar
+who in and and,
+he was with this university, IIT, Madras, which is equivalent
+to the Harvard.
+And today, he's gonna be coming in to help all
+of us understand
+the foundations of generative AI models, and he will also
+help us
+and open our eyes to understanding the fact that there
+are more than 300 plus AI models that we should
+all be aware of as of today.
+How to use these models, where to use which 1
+and all of that is something that we will be
+getting into tomorrow and day after. But today is the
+foundational day like I mentioned.
+Tomorrow, we have Vishwas coming in, and we would also
+be having Shantanu and Harshid coming in, all of whom
+are today AI generalists
+and have also become AI consultants.
+We're gonna be talking about such monetization
+opportunities
+as well that could help you create wealth for yourself
+by implementing and solving problems with AI. It's a very,
+very exciting world that all of us are stepping into.
+And on Sunday, we have Webhub and Akhil coming in
+who are both
+AI evangelists as of today. And by seeing all of
+them
+use AI and teach you, I hope all of you
+will also be able to
+bring bring this AI 1st mindset into yourself. I'll talk
+slightly more about the AI 1st mindset as we move
+forward. But I'm sure as you're looking at the schedule,
+a lot of you have might have these questions.
+Whether you will get the recordings,
+where your bonus tools are that we spoke about, which
+you will be getting with this entire boot camp, and
+some of you who are still joining in might have
+this question of, hey.
+The schedule looks exciting, but I'm not available this weekend.
+What is it that I can do? Let me go
+ahead and answer these 3 questions for you because I
+know that for anybody to learn,
+the most important thing is for them to feel comfortable.
+The short answer to all of these questions is a
+yes.
+You will be getting recordings.
+You will be getting a lot of session notes from
+us. You will also be getting a lot of workbooks
+from us.
+However,
+I will still request you to have a notebook and
+a pen. Go back to the older methods of taking
+notes as you're attending the sessions because as you write
+these things on your own,
+it will stay back with you for a longer period
+of time, and you will understand things when you write
+them on your own. But for all of you to
+be able to get a recap, we will be providing
+recordings, we will be providing the session notes, we will
+be giving you hands on workbooks as well. There is
+a lot of material that you would be getting access
+to over the course of
+all the sessions. And everything
+that our mentors will be using,
+that they will be showing you, it's my responsibility
+to go ahead and give it to you by the
+end of every single day. Is that clear? Are you
+all feeling comfortable
+that you will be getting all the resources that you
+will be
+shown and we will be using as
+well? Wonderful. So if anybody
+ever puts that message in on the chat, I would
+love for each other to help us out
+and let everybody know that all the resources are going
+to come through. Now the 2nd question that you might
+have is regarding
+the bonuses.
+Now, of course, I checked before jumping into the session
+today,
+how many of you have gone ahead and accessed your
+bonus tools or coupon codes. And I saw that 97
+percent of you have already gone ahead and accessed your
+coupon codes, but there are a few of
+you who are still yet to access your coupon codes.
+Now these were bonus coupon codes to certain incredible tools
+that we had given you with the workshop that you
+had attended, if you remember.
+Now I'm not gonna be spending too much time on
+this at this point of time.
+towards the end of today's call, I will tell you
+how is it that you can get your coupon codes
+as well so that everybody is clear. So if you
+have this question about,
+hey. What about the coupon code? I didn't access the
+coupon code. How can I do that?
+Put that question in the parking lot for now, and
+we will revisit that after we finish teaching you what
+we are supposed to be teaching you on day 1.
+The simple thing that you need to do to be
+able to access your coupon codes is to go to
+this domain or this URL called coupons dot Outskill dot
+com.
+That is all that you need to do, and you
+just need to log in to that platform to be
+able to get your coupon codes.
+I will, any which ways, talk about this towards the
+end of the session because many people here have already
+gotten access to their coupon codes. So it's ideal if
+you could get started with the 1st session itself.
+But the last question that some of you could have
+is that, hey. I'm not available,
+and you did mention that you would be giving us
+1 opportunity to defer to a future batch. How can
+I do that?
+I'm quickly dropping in this particular form link on the
+chat. If in case you are not available all throughout
+this weekend and you cannot make it to the live
+sessions,
+we are giving you the opportunity to move to a
+future batch
+by filling up this form that I've shared on the
+chat. You can go ahead, fill up your details, and
+then you can happily drop off this call.
+Our team will change your batch to the future batch
+on the back end and then give you all of
+the information of the future batch as well.
+But are you all clear that all that I need
+from you, if you are truly attending this entire batch,
+is your full attendance, your complete attention? I need you
+to join from a laptop or a desktop. You might
+not understand the importance of this right away, but you
+will as we step into it. And have a notebook.
+Make sure you're taking down notes.
+Incredible. I'm not gonna ask you to drop in a
+message on the chat because I know how irritating that
+could be for some people, But I love the reactions
+that are good that are coming in on my screen.
+As we are progressing,
+please keep sharing the thumbs ups with us so that
+we know we are at a good space.
+By the way,
+I hope my accent is fine for all of you
+and you're able to understand me. In case
+anybody feels that I'm fast or would like to read
+what I'm speaking,
+you always have Zoom captions that you can turn on.
+But is my accent fine, everyone?
+Drop in a yes if you are with me and
+if you're able to follow me so far.
+I'll take about 5 more minutes, and then I will
+hand this over to Dileep.
+Little bit slow would be great. Okay. I'll try to
+I'll try to keep my speech slow.
+Perfect. Perfect. Perfect. Most of us are
+with each other. Wonderful.
+you might have this question as to how is this
+boot camp different from the 3 hour workshop.
+And the 3 hour workshop itself
+has or probably taught you a lot.
+What is going to happen over the next 3 days?
+Well, the 3 hour workshop that you had attended previously,
+wherein we showed you a bunch of tools,
+we showed you a
+a prompting structure as well, and we called it the
+magic prompt formula.
+That was about building the awareness within you that AI
+is powerful.
+Now that all of us in the room are aware
+that AI is powerful, which is why we took on
+this challenge to go deep into it over these 3
+days,
+the focus that we are going to be having is
+on how can we move from just being aware that
+AI is powerful to
+actually implement
+AI solutions
+and solve problems with AI?
+Now when you think about solving problems with AI, you
+have to think about it in a structured manner. It's
+not about using tools in silos.
+It's not about taking subscriptions
+tools as well. You cannot just use a Chagipity or
+a Cloud to solve
+enterprise level problems with AI,
+for which
+we always
+suggest a 5 level framework.
+And this is the exact 5 level framework that we
+will be talking about over the course of the next
+3 days as well so that all of us are
+maintaining this structure.
+What is this 5 level structure? Well,
+level 1
+is all about learning and mastering the foundations,
+which is what we are going to be doing over
+the next 2.5 hours.
+Once we master the foundations,
+then we will go into building AI workflows.
+Because 1 message that I want everybody to take away
+from this entire boot camp is that
+generative
+AI is not about tools.
+It's still about the frameworks.
+The tools of today will not be the tools of
+tomorrow, but I see a lot of people around the
+world always getting worried about tools.
+There are many tools, of course. There are 40000
+plus AI tools that are available.
+Should we learn all of that?
+No. We should be learning frameworks
+and we should be learning workflows.
+That is all about level 2. Now, for you to
+be able to build your workflows,
+you need to know a few foundational things that we
+will be teaching you like prompting,
+context engineering,
+context window,
+how to save tokens when you use AI. I'm sure
+if any 1 of us here have used Claude, you
+would have encountered this problem of running out of tokens
+inside of Claude. How many of you have faced this
+that you are doing something on cloud and suddenly cloud
+says, you're out of usage, my friend. Please come back
+after a few hours or please come back after a
+few days.
+How can you optimize all of that is what we're
+going to be learning today.
+And with that, we will be able to build AI
+workflows in level 2 tomorrow.
+Level 3 is all about diffusion models or the creator's
+playground,
+wherein we will generate images, we'll generate videos, and we'll
+get into the we'll get into the creative world. We
+are actually going to learn this from a cinematographer,
+and all of us would be trying to become cinematographers
+through the boot camp itself.
+Level 4 is all about going ahead and building agents.
+I'm sure all of you who have mentioned that you
+are absolute beginners to AI might not know the importance
+of an agent, what an agent could do. But think
+of an agent
+to be like a digital version of a human being.
+It will be able to understand what you do. It
+will be able to do tasks for you. It will
+be able to remind you of things. It's like your
+digital friend,
+digital buddy
+always wanting to help you out. We will actually learn
+how to build such an such kind of an agent
+because an agent always works like a human being. Human
+beings have brain,
+memory, and access to tools.
+The AI models also have the same. We will explore
+agents
+and how we could build agents in level 4. And
+then in level 5,
+we will explore how all of us, being non developers,
+can go ahead and build products without writing a single
+line of code.
+Today,
+because of
+the rise of these generative AI models,
+the the playing field has gotten leveled.
+Irrespective of whether you know how to write code or
+whether you'd not know how to write code, you can
+build incredible products with the AI models. How many of
+you have tried to build your own products or know
+the fact that AI can actually write code much better
+than human beings and all of us could guide AI
+to do this in just natural language.
+So we have the power to build websites today, we
+have the power to build software, we have the power
+to build products.
+All of that is what we are going to be
+learning over the next 3 days itself.
+When you learn all these things,
+the beauty is that you will move closer to becoming
+an AI generalist.
+Somebody who can solve multiple problems using AI.
+And 1 of the most common questions that I get
+whenever we conduct a cohort of the boot camp like
+this 1 is that, funny, PK, could you tell me
+how AI can help me in marketing? Because I'm a
+marketer with over 12 plus years of experience.
+Could you tell me how can AI help in finance
+or how can AI help in accounting?
+Well, my answer has evolved over a period of time.
+You know what my answer these days is?
+My answer these days is that you should not really
+think about what AI can do or help you within
+your specific domain.
+Rather,
+you should push yourself
+to think about all the things that you have not
+been able to do until today
+and how you could leverage AI to do those things.
+Because AI or generative AI models,
+that's the gap that they're filling. They're helping all of
+us do things that we have not been able to
+do ourselves until today. What does that mean?
+All of us might be deeply skilled today in different
+domains that we have gone deep into ourselves. Right? Some
+of us could have gone deep into tech. Some of
+us gone could have gone gone deep into finance or
+data or marketing.
+Whatever it is,
+the domain of,
+you know, your expertise is.
+what is absolutely
+changing today is that irrespective
+of what which domain you are deeply skilled in,
+you can go ahead and add value, you can go
+ahead and solve problems across multiple different domains.
+For example,
+let's say you are deeply skilled in software engineering.
+You you would obviously know how to write code and
+build great solutions with code,
+but you would not know how to design posters and
+creatives.
+You in the non AI world would have had to
+go to a designer
+and seek their help.
+But today,
+using diffusion models, you could create your own designs.
+Similarly,
+a designer could go ahead and write code and build
+their own software without having to depend on an engineer
+or a developer.
+As we are as we are moving forward and as
+we step into multiple sessions of the boot camp, you
+will truly see this coming out alive. So even if
+you are not getting the complete picture of what being
+a generalist
+could look like,
+you will get that over the course of the next
+2 days is my hope.
+Ultimately,
+as generalists
+or rather t shaped working professionals, how many of you
+have heard about t shaped professionals?
+Give me a thumbs up if you have heard about
+the t shaped mindset
+where you're not just
+deeply skilled in 1 specific domain, but you have the
+horizontal skill set as well. That has become extremely important
+in the market all over the world as of today.
+And you could become that
+by going deep into AI and leveraging AI to solve
+problems irrespective of whether you are a entrepreneur as of
+today or a working professional as of today, and it
+does not matter
+how many years of work experience you have. I see
+on the poll that most of us here have more
+than 10 plus years of experience. 73
+plus
+percent of the people joining in for this boot camp
+have more than 10 plus years of experience,
+which is incredible.
+All of us are deeply skilled in our own domains.
+We know how work has happened in the non AI
+world so far,
+and now we have to
+adapt to getting this work done with AI as well.
+So I'm super excited for what we are all going
+to be accomplishing over the next 3 days. But are
+we all ready to get started with level 1 right
+now? Drop in a quick yes on the chat if
+you're all excited to
+get
+started
+with
+level
+1.
+Girish, I'm gonna help you with the tools
+as the session gets over towards the end of the
+day. Perfect. I'm gonna keep controlling the chat and, Sai,
+Pawan, please don't spam. If you spam, we will have
+to put you out of the entire session. But I'm
+super excited right now to welcome Dileep into the session
+to kick start this entire boot camp for all of
+us. Give me a quick 2nd as I go ahead
+and give the access to Dileep, but drop in a
+few hearts as well as Dileep comes in and takes
+over.
+All of us have been hearing about generative AI, but
+Dileep
+has been working and learning about artificial intelligence models before
+generative AI even became a thing. And he has been
+teaching
+lots of people all around the globe
+without Outskill, how they could get started with AI, and
+I'm super excited to have him here today. Dilip, I
+hope you are able to hear me well.
+Just a 2nd.
+Yes. Yes.
+Yeah. Able to see me. Right? Yes. I can see
+you, and I can hear you well.
+Folks, are you all able to see, Dileep, and are
+you all able to hear as well?
+Drop in a quick yes.
+Wonderful. Yes, Dileep. The tech is fine. Over to you.
+Thank you. Thank you very much, Fani.
+So let's get started, everyone.
+And, Vitsul, you might want to drop off and join
+back in if you're not able to see either of
+us.
+Everybody else is able to see us.
+And, yeah, yeah, don't worry about taking the classes twice.
+Let's just get into the session and start learning right
+now.
+Anybody who's having tech issues, please drop off and join
+back in. But, yes, Dilip, over to you.
+Thank you. Thank you, Fani. And, for people who are,
+you know, having,
+anxiety about where do I get this, where do I
+get that,
+now is the time to set all that aside. You
+can again raise your questions and Fani is back.
+The next 2 hours ish are mine
+where I'm going to take you through the fundamentals.
+Okay? Now
+1 request is because I'm sharing my screen,
+I am actually I will not be able to keep
+a very good eye on the chat. And to kind
+of maintain,
+you know, the ease, and the coordination,
+I will keep turning the chat on and off.
+Alright? So
+reactions is how you can communicate with me. So quick
+check. Everybody good? Everybody able to listen to me? Everybody
+able to see me? See the screen well?
+Alright. So keep the reactions coming whenever I ask for
+it because that will be the feedback. Don't just put
+the reactions even when I'm not asking for it. Alright?
+So very important.
+Okay. So we are going to spend some time on
+fundamentals.
+Okay? And
+in the initial few,
+at least 60 to 75 minutes,
+it will be a little theory.
+While there'll be practical knowledge,
+it'll be little theory, no,
+hands on
+demonstration
+as yet. And this is because
+what I am trying to do is we want to
+use the bamboo theory.
+So if you know about bamboo, it spends almost 7
+years building the roots
+before it rises above the ground and grow very well.
+So this session is like setting up the roots or
+the fundamentals.
+So if you want to appreciate
+the rest of the sessions that are part of the
+boot camp, this session becomes important in setting up these
+roots. And therefore, there is a lot of context
+I'm going to share as and when I'm building it
+out.
+So when I'm sharing that context,
+please be a little patient. Some of you will be
+like, okay. I already know this. Some of you will
+be like, okay. This is very new, but I want
+you to still pay attention because who knows? Maybe in
+even the things that I'm sharing, there is something new
+that you would not have heard of.
+So let's get started, and we will go deeper into
+this,
+fundamentals,
+overall. So in this session, I'm going to go on
+the fundamentals of generative AI and prompting.
+So because I'm going in fundamental, some part will be
+little theoretical and you have to bear with it.
+1st of all,
+a lot of people,
+even today,
+they use AI as Google, and AI is not Google
+at all.
+Why?
+Okay. Because
+Google is a search engine,
+whereas AI is a context engine that has been trained
+on huge data.
+What that means
+is Google is only
+to kind of find information that you are searching for,
+whereas AI,
+it not just finds information you're searching for, it'll interpret
+it based on what your requirements are and give you
+the answers for the same.
+Okay. So Google is a simple search engine, whereas AI
+is a context engine. In fact, if you now nowadays,
+when you try to do the Google search, on the
+top, you get something like a AI overview, AI summary.
+That is Google's attempt to layer AI on top of
+search itself.
+Okay?
+So
+Google is factually correct, but AI is not always factually
+correct. And as you go along, I teach you how
+you can even double check and verify if AI is
+correct or not.
+Because
+and I'll tell you the simple fundamental as to why
+AI is not always correct. How many of you just
+thumbs up on the reactions.
+Have you ever seen AI give you incorrect answers?
+Thumbs up on the chart where you felt,
+AI gave you incorrect answers.
+Let me open the chat.
+Did AI give you incorrect answers anytime,
+folks? Yeah?
+Yes?
+Awesome.
+So now I will tell you the reason why AI
+gives you those incorrect answers.
+Okay? And it comes from a simple psychology.
+Now think about it. Think of a person who knows
+nothing.
+Okay? Then when you ask something to that person, that
+person will deny I don't know anything.
+It's fine.
+Then a person who knows everything.
+This person can give you the right answer and tell
+you exactly,
+what is required.
+In case of a AI,
+what happens is
+AI
+is not like doesn't know anything or not like it
+knows everything.
+It is somewhere in between. And like a human where
+0.5 knowledge becomes dangerous,
+AI with 0.5 knowledge tries to interpret
+and tries to fill in the gaps and give you
+the answer. And in that process,
+you get what are called hallucinations.
+Now you might say, can I prevent AI from having
+hallucinations?
+Why can't I tell AI to trust, etcetera? See, it
+is not
+practically
+possible to do that, but
+the best way to really understand from that point of
+view is AI has 0.5 knowledge or a single point
+of view where it does not have the complete context.
+And with that limited context, it is trying to understand
+and give you the answer.
+And that's why AI doesn't get factually correct. Is this
+point clear, everyone?
+And, just a quick,
+accent check. Everything is good. Able to understand. Able to
+follow everyone.
+Okay.
+So now we will try to understand a little bit
+more about AI, some nuances,
+all of that, and then we'll get from AI to
+generate to AI, which is what this entire boot camp
+is about.
+Okay? So
+let us align on the basics a little bit before
+we kind of start to dive deeper.
+And, you know, what is an AI in terms that
+we use it? Okay. So what is AI, actually?
+So what you need to understand is in the skill
+space, okay,
+I have different types of users.
+So from top to bottom, it is in the increasing
+order of,
+you know, how well you are able to use AI.
+And in today's session, we will go from basic users.
+So most of you would be like a basic users
+where you are just dabbling with AI. You are trying
+to understand
+AI, you are trying to use AI in a particular
+manner.
+By the end of this session,
+you will at least understand
+very well how to prompt
+right manner.
+Then as we go along the boot camp, you will
+look at automations. You will look at agents. You will
+look at how to build apps,
+and you will understand the landscape
+of what is the journey to become an AI generalist.
+Now beyond AI generalist, there is technical way of either
+you become a machine learning engineer or a researcher.
+For these 2 parts, you have to be technically strong.
+But till AI generalist, you can be a nontechnical
+person and yet become a problem solver with AI.
+For that, these 5 things are the skills that you
+need to learn. And the road map that Fani shared
+is the exact road map. You will get exposure to
+all of these 5 skills and know how to get
+started and become
+a better prompter, a better automation person, a better agent
+user, a better builder
+just by participating in the boot camp. You'll get a
+decent exposure.
+Post that how you can go deeper in this expertise
+is also something we'll share, and that will come to,
+you know, a little later. Okay? On,
+day 3 is when you will understand that deeper.
+So now whenever you are using machine learning engineers or
+researchers,
+you will
+require
+mathematics knowledge and software knowledge.
+So for the technical people,
+as well as the people who are well versed in
+mathematics,
+if you are very good,
+then AI with software and AI with mathematics is required
+to go at this level. But till the AI generalist
+level, you are safe in the way that you don't
+require all of that knowledge.
+So now
+fundamentals
+of how does an AI model learn. So what I'm
+trying to do is I'm trying to kind of give
+you a quick roundup of the fundamentals
+so that you understand this context as you learn the
+rest of the techniques in the following days.
+So today, on Friday evening,
+what I'm trying to do is set up those foundations,
+and then
+what you'll learn on full Saturday and full Sunday would
+kind of ride on these fundamentals.
+1st thing,
+how does an AI model learn? No fancy mathematical explanation.
+Let us understand in a proper intuitive manner.
+just think that AI models learn like babies.
+Okay. For a baby,
+the world, the parent has to explain the world.
+And what babies typically do when they learn is when
+you show them a new object, you have to teach
+them what that object is. For a baby,
+when you point at cat and say it is a
+cat, they identify that with a cat.
+And if you point at a cat and teach the
+baby it is a dog, they will learn it as
+a dog.
+Okay? So it is depending upon how you train, how
+you show. You show a, you know, shape and say
+this is a triangle,
+this is a square, and that is what babies understand.
+Now after you teach a baby what a cat is,
+you take a slightly different picture of the cat and
+show the baby.
+The baby can extrapolate and understand that I already learned
+a cat. This is also a cat.
+That's
+because you your baby learned or you taught by using
+white cat. When you show a black cat, the baby
+will not say, okay. I know white cat is a,
+you know, cat. The black cat is not a cat.
+No. It will think that the black cat also
+is a cat and able to extrapolate and understand. That's
+how AI also
+understands.
+Now you have never shown a baby what a dog
+is.
+And then when you show a dog to the baby,
+it will try to relate to the nearest creature that
+you have trained it on, and it will say it
+is that.
+Now you might say AI is wrong, but the actual
+fact is you have not trained AI on that. That
+is a very fundamental principle.
+So when AI does not know something, it means that
+it has not been properly trained on that,
+or there is 0.5 knowledge somewhere
+that is causing AI to hallucinate.
+Okay? Now similar way,
+right, you
+AI model 1st time when you show a cat, it
+will not understand that it's a cat. Then you show
+the robot
+different cat images
+so that it understands
+the cat properly.
+And then when you show a new image of a
+cat, it'll understand that, hey, this is a cat. This
+is a simple,
+way AI kind of learns. We have not yet come
+to generative AI yet. I'm still at the basic AI.
+So what do I mean by that?
+The AI systems
+are typically how it learns wherein
+you are able to
+look at
+a
+cat, a dog, etcetera,
+and understand those underlying patterns.
+Now those underlying patterns are stored in mathematical formula, mathematical
+constructs, etcetera. You don't have to worry about that. If
+you are able to get this level of intuition that
+this is how AI learns, that is fine.
+And some of the use cases where AI has been
+already used is on,
+you know, your tracking.
+It is also on, like, when you're parking the car,
+the automatic assist wherein,
+you know, sometimes it'll say somebody has come. It is
+a mix of sensor and AI.
+Your
+email automatic spam detection,
+that is AI.
+When, you take a picture, upload it on Facebook or
+Instagram,
+and it recognizes
+where you are in the picture,
+that is also
+AI.
+Okay? So this AI models have existed since a long
+time. From actually 19 sixties onwards, AI has been there.
+Even before that,
+each
+decade, AI has been called something different.
+AI has been called expert systems. AI has been called,
+you know, it is called expert systems. It is called,
+artificial intelligence. It was called decision sciences, decision intelligence, etcetera.
+But all of that is absolutely
+the same.
+Okay? So suppose AI
+is now making a prediction of your credit score,
+that prediction model is also AI. So looking at your
+transactions,
+your purchase activity, it is making an estimate of whether
+you have poor credit score, fair, good, or excellent.
+Finding your picture and,
+tracking you, that is also AI.
+Any kind of,
+you know, navigation,
+detection,
+tracking mechanism,
+all the, you know, if you've watched any spy movies,
+the way, the AI tracks people, that is simple AI.
+It is not a very complex model. That is not
+generative AI yet. It is simple, normal AI itself.
+what happens is these are all pretrained on tons of
+relevant data
+and fine tuned on specific
+real life data.
+Okay? What it means is your tracking systems,
+your
+recognition systems were all being trained on previous data. And
+then when you gave it new data, it will try
+to make a prediction based on underlying patterns. So there
+is a underlying pattern which is used to kind of
+realize
+that data.
+Okay. So so far so good. Like, I have,
+any kind of application. Right? In fact, if you watch
+Netflix,
+as you watch more and more,
+movies and series on Netflix,
+it will keep recommending you what you might actually like
+based on your patterns.
+Okay? Outskill go as granular as which part of the
+movie you're pausing and going away and which parts of
+the movie you're skipping. It will its algorithm will understand
+what your behavior is. And based on that, suggest you
+movies, which you which they think
+according to your patterns,
+you know,
+how you are,
+responding and how you like it.
+Okay? And there is a new revolution which has come,
+etcetera, and that is generative AI.
+Till now, we have not yet touched generative AI. Now
+is the place where we will understand what generative AI
+is. And generative
+AI is very simple in the sense that the previous
+cases,
+I have the email. It is marked whether it is
+spam or not spam. I have a person. It will
+recognize who is this person, etcetera.
+Generative AI is I give a question. I'm getting the
+answer,
+or I'm asking to generate an image. So wherever there
+is a generation happening,
+if I'm asking a question, there's a text that is
+getting generated.
+If I'm asking for an image, there is a image
+that is getting generated.
+So wherever
+AI is generating
+information
+and not just doing simple tracking, classification,
+recommendation,
+that is where you call it generative AI.
+So it for anything to be called generative AI, you
+have to produce text, images,
+or code
+based on learned patterns from existing data.
+So generative
+AI is also AI. The,
+text that is generated is based on what you already
+learned.
+Right?
+But,
+AI is not generative AI because not every AI generates
+text, images, or code.
+It has to generate either 1 of these 3 to
+be called a generative AI model.
+So now everybody has heard chat GPT, and now we
+have seen Claude, etcetera, and all that.
+Now what is this exactly?
+So before I go there, quick pulse check, everyone.
+Everybody, at least a basic understanding
+of what AI is,
+how, you know, kind of AI and generator AI is
+different.
+Got a sense of it right now.
+Okay. Again,
+we are getting there.
+We are going to go into the depth. Please bear
+with me as I complete this journey. Very, very important
+for you to associate.
+I will go into chat GPT generator AI. I moved
+a slight faster pace in the beginning sections because I
+know that is just the basic context. Now is the
+place where
+I will go deeper
+and help you understand
+what chat GPT
+is. How does it work under the hood?
+Okay. So GPT
+stands for something called
+pretrained
+transformer.
+Okay? Now you don't have to understand what it is.
+I will explain to you how chat GPT works underneath.
+But these are
+the different
+generative AI tools available. You have chat GPT, Gemini, Cloud,
+Llama, GrowUp, DeepSeek,
+MidJourney, etcetera.
+And these are the technologies that are kind of powering
+these,
+AI applications.
+And this is the category. So LLM means large language
+model,
+which is that
+a model which produces
+text or images.
+So there is,
+image generation, video
+generation,
+speech to text. Right? Anything that is generated audio, video,
+image, etcetera, text,
+that is a generative
+AI model.
+all of that
+previous
+AI use cases were in the background.
+But when we actually go in this, this is becoming
+front seat.
+Okay? Previously,
+they were like the invisible
+guardian.
+The analogy I want to give you is till now,
+whatever you saw, AI was like Batman in the shadows,
+whereas generative
+AI is more like Superman in the light.
+Right? Always visible always visible to everybody,
+and, you know, people look at it and admire it.
+Earlier, it was like Batman. Only a few people who
+really understood
+or, you
+know, try to study the shadows and really go behind
+the tech,
+they understood
+that clearly.
+Now it's opening up a lot of new possibilities.
+in a way, if you are in doubt, okay, I'll
+talk to you about the economics of AI also.
+You need to follow the money, and we'll also understand
+slightly about the economics of AI. Because if you follow
+the money, you will understand how to use it in
+a much better manner.
+So in generative AI,
+large language models
+are a subset
+which focus primarily
+on, you know,
+language related tasks.
+So large language models are a subset of generative AI
+which focuses on
+language related tasks. So everything like chat, GPT, cloud, etcetera,
+is powered by the large language model.
+So now we will spend a good amount of time
+how the AI model works or the generative AI model
+works.
+These are the 5 steps process. Now don't get alarmed
+by looking at it. We will spend the next 10
+minutes to get an intuitive level understanding
+of what this is,
+how it works, and then we will move on.
+Now what I want you to understand is why are
+we going to this level of finesse in detail?
+That is because
+see, if you want to drive a car,
+okay,
+do you need to understand
+how the engine works? Think practically.
+Were you driving a car before you understood how the
+engine was working? Let me know in the chat. Were
+you driving the car before you understand
+how the engine was working? Yes or no?
+No. Right? You never understood the engine.
+Good.
+Now the counter question.
+If you knew how the engine works,
+would you kind of understand, okay, if I,
+break in this particular manner or if I accelerate in
+this particular manner,
+I can use the engine's power more effectively. I know
+how the engine works. Or when I'm driving, listening to
+the engine sound, I can make sense that something could
+be wrong.
+So if I know at least basics of how the
+engine works,
+I can become a better driver. Yes or no?
+I can become a better driver if I know how
+the engine works, the basics. Yes.
+So what we are doing right now
+is trying to go under the hood
+like the how the engine
+type of works.
+Okay? So for that, let us spend some time
+in whiteboarding
+and understand these use cases.
+Okay? So I want to go beyond these buzzwords
+and actually give you an understanding
+of how things work.
+the 1st thing,
+what we'll do is I will take this simple
+sentence.
+Explain
+large
+language
+models
+to me
+like
+I am
+5
+years
+old.
+So this is the sentence I'm going to put inside
+a large language model. Now let us go under the
+hood
+and try to understand how this works.
+Okay? So I am taking this sentence. So the 1st
+step that happens
+is called
+tokenization.
+The 1st step that happens is called tokenization,
+where
+I break my sentence
+into small
+word pieces.
+And this small word piece, I call it a token.
+The small word pieces that it is made of, I
+call it a token. Okay? Now how does the tokens
+look like? How does it break? Let us, look at
+it in the,
+simple tool called tokenizer. So there is a tokenizer
+always shared by OpenAI.
+So this is a tokenizer.
+So here,
+what I can do is I can say explain
+large. You see here?
+Explain.
+It has broken my word. And even though it is
+2 words, it becomes 3 tokens.
+Language
+models,
+like,
+Okay? So if you look at the number of words,
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10,
+there are 10 words over here,
+but the number of tokens is 11 because it kind
+of breaks it. Now how does it decide which is
+a token and which is a word, where to break
+it, etcetera?
+That is even more com you know, little more detailed.
+But for you, you can understand that
+when I am looking at the sentence,
+it can be broken up into number of tokens.
+Okay? Now look at what happens.
+Let us say I add please.
+Please explain
+tokens
+like I am.
+Please explain large language models like I am 5 years
+old. Now, sir, here,
+explain
+has become a single token.
+Look at this.
+Now explain has become 2 tokens.
+It is a little weird, but it's okay.
+All I need to understand is
+when I have words, it is going to be broken
+into pieces called tokens.
+Okay? Now let me say, please,
+pretty
+please
+explain large language models
+like I'm 5 years old.
+When I say please, pretty please, it is increasing my
+tokens.
+1 more thing.
+Let us say I put in the full stop.
+That also increases the number of tokens.
+Now suppose
+to
+me large language
+models like I'm 5 years old.
+That is also increasing the tokens.
+Next, then
+large languages
+like I am 5 years old,
+please.
+Now you see when I put please towards the end,
+explain is still 2 tokens. It's a little weird.
+Okay. But you don't have to worry about that. That
+is the internals. All you need to understand
+is
+when I put in a sentence into a generative
+AI model like ChartGPT,
+all my words are broken up into something called tokens.
+Okay? And rule of thumb so that you understand is
+1 word
+okay? Or well, let us put it the other way
+so that it's easier.
+1
+token
+is equal to
+0.75
+words on an average.
+So 1 token is 3 4th of a word. So
+that means if I have hundred
+tokens,
+approximately,
+it is 75
+words.
+But all AI models, all companies,
+they talk in the currency
+of tokens.
+So how they measure
+or how they charge you, how they bill you is
+how many tokens
+you have provided as input
+versus
+how many tokens you have provided as the output.
+How many tokens
+is input,
+and
+is output.
+Alright?
+now the pricing is different over here. The number of
+input tokens, that means the tokens you have put in
+your question
+or your question's number of tokens,
+it will charge separately.
+The output it produces, it will charge separately.
+Now can you tell make an educated
+guess
+where will the pricing be high?
+Will it be on my questions,
+number of tokens, or my answers number of tokens?
+Where do you think the pricing will be higher? Intuitively,
+if you can tell me.
+Will it be on the input or will it be
+on the output, the answer?
+Now let me explain the rationale.
+Where will I spend money on or where will I
+charge people money on?
+It will be charged on the
+output or it will be charged on the effort.
+Now tell
+me, to
+take the question
+as the input, there is more effort
+or there is more effort in generating
+an answer.
+Now think about this.
+You are just listening to the question.
+Is there more effort in listening to the question
+or more effort in answering a question post to you?
+Let me know on the chat. More effort in listening
+or more effort in the answer.
+In Italy, forget AI model, everything.
+There is more effort to answer. Correct?
+That is why
+AI models also say because there is more effort to
+answer. For answers or output, I will charge you more.
+For your question or input, I will charge you less.
+Now what does this
+imply?
+That means
+I can effort to
+effort
+on question.
+I can put effort on question, frame the question well
+so that my answer is to the point and proper
+so I can save up my usage.
+Okay. So 1 tip to increase the usage is
+put effort on the question to give clarity.
+And how is the method to give clarity, etcetera? We'll
+come to it when we learn prompting.
+But what I wanted to do was I wanted to
+go a little bit beyond the hood,
+go deeper,
+and try to understand
+exactly
+that, hey. This is the effort on the question
+that I'm putting, and this effort is worth it because
+though I am spending little more money on the question,
+compared to how much it will generate on the answer,
+it is worth it. That's why effort on prompting is
+worth it.
+So step 1, tokens.
+I will break up my sentence into tokens.
+Hundred tokens
+equivalent to 75 words. This is the basic to understand.
+Now after tokenization,
+each token
+is converted into something
+called embedding.
+Reactions on the chart, if you're suddenly like, oh my
+god. What are these complex terms the leap is showing
+me? Embedding, embedding, etcetera. What are these complex terms that
+Dileep is showing me? Okay. Don't worry. I will simplify
+this further so that you understand it clearly.
+Embedding.
+Nothing fancy.
+Very simple.
+Now let us say
+San Francisco.
+Okay? So as a human,
+when I tell you San Francisco,
+you understand
+the location of the city
+on the map.
+Now let us assume
+that I'm trying to explain to a GPS
+what San Francisco is.
+How do I explain or what is in GPS language
+San Francisco means? How do I describe San Francisco
+from a GPS terminology? Can anybody take a guess?
+If I'm having a GPS,
+how do I explain San Francisco?
+Excellent, everybody.
+You said coordinates,
+latitude
+and longitude.
+Okay. Sorry. Latitude and longitude.
+Now let us assume somebody says, where are you from?
+And imagine if you said, I am from 23 degrees
+and 85 degrees longitude.
+Okay? That person will think you are a madcap and
+move on.
+Right? So you cannot say to a person
+23 degrees latitude and 85 degrees longitude.
+But when you are telling a GPS, if the GPS
+has to understand,
+you know, where you are from, you have to kind
+of point out the latitude and the longitude.
+different systems require different languages.
+So that's why
+your computer is a mathematical system.
+It understands mathematical language.
+So, therefore,
+all your tokens
+are converted
+think of it like they're converted into some kind of
+magical coordinates.
+So that
+similar
+meaning
+become
+neighbors.
+Tokens with the same meaning become neighbors.
+Okay. So what that means is
+bank
+account
+check,
+they are neighbors.
+Then
+tech,
+then Facebook,
+computer.
+These are neighbors.
+So similar meaning
+tokens become
+neighbors. So what the LLM model does in the 2nd
+step is whatever the English or the language tokens that
+you give, it will convert the token into mathematical coordinates.
+similar tokens
+land in similar neighborhoods,
+and the way the tokens are designed or the way
+the,
+you know, the coordinates are designed is something
+opaque. It is all complex mathematics,
+but on an intuitive level, this is what is happening.
+Tokenization
+break the sentence into tokens.
+Embedding
+convert the tokens into coordinates
+so that similar meaning tokens
+become neighbors. They have nearby coordinates.
+Everybody, are we following so far?
+Tokenization,
+embedding, did you understand how AI works?
+Okay. Now I see on the chart, people are asking
+me questions.
+Like, hey. What about this? What about that?
+Deliberately,
+I'm going to ignore all those technical questions that is
+up to your exploration.
+My job here is to give you an intuitive understand
+of what is happening
+under the hood.
+And, yes, some of you are seeing some technologies like
+x y tensor flow, etcetera.
+Underneath, they do somewhat very similar, but I'm not going
+to go into details to, you know, ask for this
+thing.
+Now the 3rd part,
+okay, which is the very, very important
+step
+which makes
+all the difference. And this is the reason
+this step, which kind of happened around
+early 2 thousands,
+is the reason why
+you have the large language models you see here.
+and embedding kind of existed even before.
+This step is what made LLMs possible.
+Okay? That is self attention. Now no fancy math,
+simple, intuitive level asking.
+I'm asking you this question. Tell me
+when you say when I say explain large language models
+to me like I'm 5 years old,
+What do you think are the important phrases
+that
+kind of
+impact
+the output you get from the model?
+What do you think intuitively
+the model should focus on to do a good job
+in the answer? What are the phrases which are important?
+Okay. Let me know in the chat. What phrases
+are important
+so that model can really do a good job?
+I see 5 years, large language model, like, 5 years,
+large language model, etcetera.
+Great. Brilliant.
+Large language models
+is an important
+phase because that is what you want the explanation for.
+5 years old
+is what you want explanation for. So these are the
+phase phrases. Now how you can think about it? Imagine
+large language models I remove and put a different phrase,
+how drastically
+your model or your model's output would change.
+What phrase when I replace my output will change very
+drastically.
+So that is the important phrase.
+So the way
+what self attention means
+is shining
+a torch
+on important
+Now let me
+ask you all a question.
+Anybody
+went to a theater, a movie theater, once the movie
+has started? Anybody over here
+who came to a movie theater once the movie has
+started?
+Yeah. Anybody?
+Now we will use that
+to kind of,
+you know, understand
+everything clearly.
+Okay? So,
+suppose your row is somewhat like h.
+If your row number is h,
+will you search for your seat in the 1st 2
+rows even though it is dark?
+Yes or no? Your row number is h. Will you
+search for your seat in the 1st 2 rows?
+No.
+you know the understanding that my row is h.
+It is 7 h,
+So it cannot be the 1st row. So you go
+to some you skip some rows and focus on what
+rows you think are important to, find your seat.
+think of
+self attention being the AI version of that, where it
+will skip some,
+words directly
+and look at some tokens which it thinks are important
+to generate the answer.
+So it is self attention
+is like shining a torch
+on important words.
+So then it understands
+it understands the tokens. It knows where it is. It
+shines on important words.
+what it does is makes prediction
+saying, if this is the question,
+what is the most likely
+word that can become the answer
+and generate it word by word.
+In a way, when I say,
+I put
+money
+in the
+dash. Can you all of you fill in the blank?
+What is the word that comes into your picture? When
+I say I put money in the dash. Fill in
+the blank. Everybody on the chart.
+Okay. Great. I
+get different answers. Like, I put money in the bank.
+I put money in the wallet. I put money in
+the account.
+based on probabilities, you say which is the most likely
+word.
+Now the prediction think of probability at a massive scale
+across
+every word that can be present in the English language.
+It calculates the probabilities
+thinking that which particular
+group of words
+when stitched together,
+could be a likely answer to this question.
+That is what generative AI does. It makes the prediction
+word by word, and that is what happens
+over here.
+So this
+entire 5 step jargon process that you have seen,
+tokenization,
+where the test text is breaking into tokens,
+then they're converted into
+coordinates,
+then some
+sharp torch is shined on them. Based on that, you
+are looking at that and, you know, you try to
+generate other tokens, which
+kind of makes the probability
+work that these tokens become the answer to the question,
+and then you generate word by word by word.
+Okay? So let us take a quick example.
+You go to chat g p t dot com.
+I'll put in the same question.
+Okay? I will say,
+models to me.
+Like I am
+5 years
+Explain large language models to me like I'm 5 years
+Imagine a large language model is like a super powered
+word guessing machine. So think about imagine
+the 1st word generated,
+then a large language
+model is like a super powered
+machine. Okay? So, like, think of a robotic voice, which
+is generating word by word, word by word so that
+it makes sense as an answer. You say the cat
+sat on the it gets a smack.
+How did it get so good? Okay. So entire thing,
+it has given the information.
+Now I put the same thing in cloud. Okay. So
+let us see what cloud says.
+Explain large language models to me, like I am 5
+years old.
+Okay. It is saying a large language model is like
+a really smart parrot.
+So Chad GPD said word guessing machine.
+Large language more Claude said really smart parrot.
+Okay. So it has given you this answer.
+Alright. So everybody can give you different answers because of
+the different models, because different
+words are getting generated according to that model's probability.
+But
+end of the day, this is how generative
+AI works.
+So are you all a little bit more confident
+about ex you know, understanding how it works under the
+hood?
+Clear?
+Awesome. So there is somebody who is like, okay. Please
+stop with the theories, etcetera.
+I mentioned in the beginning, the theory is important for
+your fundamentals.
+In some cases, you have to trust the teacher or
+the instructor.
+Just a pulse check. Everybody good. Right? You are understanding
+everything. You are able to follow. This is useful. Yes.
+Okay. So some people will feel like, this is boring,
+etcetera, and all that. But see, fundamentals, the the art
+of growing the roots is boring, but still it is
+very important.
+Suck it up and bear it.
+Now this is the way it works.
+you have understood how AI works under the hood. So
+that way, you know the subtle understanding that I can
+frame a longer question with AI because that is how
+the pricing works. And therefore, I don't have to be
+stingy when I put in my prompts. Okay. That and
+how AI generates it works. And you will not be
+confused by thinking that
+AI is thinking and giving me the answer.
+What it is doing is calculating probabilities.
+Simple.
+Not doing anything else.
+Okay? Now some more nuances
+of how AI works.
+Every AI has a context window, and let me explain
+what a context window means.
+So when
+I say context window
+alright. When I say context window,
+let us assume
+that I have a whiteboard.
+Okay? I have this whiteboard,
+and, let us go back to the
+elementary middle school
+where the teacher
+writes a question on the whiteboard
+and then, you know,
+writes the answer.
+Again, you know, writes a question,
+explains the answer,
+so on and so forth.
+Now my question to you all is,
+what happens
+when the entire board is filled?
+Okay. Can anybody guess what happens when the entire board
+is filled? Which part of the board is erased 1st?
+Okay. It gets erased. Which part 1st?
+The older part. Okay. The older part gets erased 1st.
+Okay. Think about AI
+also working in the same manner.
+When you keep chatting with AI,
+the moment the context is full,
+what you have said in the beginning, it will forget,
+and what you have said later, it will remember.
+Right? So this is something to understand. So then when
+you start a completely new chat,
+it is like a fresh whiteboard again. Again, you have
+to start from,
+you know, beginning.
+So every new chat is like a new whiteboard
+on which whatever conversations you are putting are pertaining to
+that.
+Okay. That is the 1st thing to understand.
+Okay. So now how big the whiteboard is? It depends
+on the scale. For example, GPT 3,
+the whiteboard size was 6 pages.
+Okay. GPT 4, the whiteboard size was 64 pages long.
+So a good business report would have fit. And Claude
+Opus is around 3000 pages,
+which is about
+75 pages roughly,
+where you can combine the Harry Potter books and the
+war and peace.
+Okay? So Claude Opus can fit 3000
+pages in its memory. So
+on a single chat, you can go on and on
+for 3000 pages. Now you can be wondering if 3000
+pages are present, should I really be bothered about
+starting a new chat or not? We will come to
+So 1 important thing is don't think of capacity as
+capability. Don't think that because I have a bigger whiteboard,
+the model is powerful.
+It is like saying
+I have a 20
+liter tank, and therefore, the water in the 20 liter
+tank is better.
+It is not. The water quality is separate from the
+your storage.
+Don't confuse storage with quality.
+I might have a 1 liter can with much better
+quality water than a 20 liter can.
+Alright. That means 3000 pages of nonsense
+is worse than 10 pages of what you need.
+And this becomes an important understanding
+wherein if you put in garbage,
+you get out garbage.
+this entire discussion, what it means is
+if you are doing your conversation,
+you should remember that the beginning of the conversation and
+the end of the conversation
+is remembered very well by your AI model.
+The middle part of the conversation
+is,
+you know, kind of missed Outskill.
+Because think again.
+All models tend to recall the beginning and the end.
+The middle is where it loses,
+the context. And that is typical of even our brains.
+Okay? AI, the probabilities, etcetera, somehow kind of tend to
+the way our brains work. So what if you have
+gotten a long instruction,
+you tend to remember the beginning part of the instruction
+because you are fresh.
+You tend to remember the end part of the instruction
+because it is new. The middle part is where you
+get confused.
+whenever you start a new topic,
+whenever you switch topics,
+always start a new topic so that AI can remember
+the context
+very well.
+Now when I said context context context,
+everybody would have heard this buzz term called context engineering.
+Everybody hears this buzz term buzzword called context engineering.
+So there are 5 components of context engineering.
+Okay? And the 5 components are number 1 is memory,
+retrieval,
+prompt,
+tools, and output.
+Memory, retrieval, prompt, tools, and output.
+And this is all you need to get a good
+output out of AI.
+So what each of it means?
+1st
+is memory.
+Now both Claude and Chad GPT have a memory feature.
+Okay. For example, if I go into,
+you know, cloud and I kind of go into settings
+okay. If you go into the settings, you can go
+into privacy.
+And,
+1 thing is if you're on the paid plan,
+ensure that
+you are turning off this setting, help improve our AI
+models.
+Okay? Turn off the settings so that your data will
+not be used for training the AI model.
+Very, very important part. Turn off the setting. Charge GBT
+also has a similar setting.
+Turn off the settings if it is turned on so
+that your information
+is not used by cloud.
+Okay? Now there is a thing called memory
+you give permission for cloud to search for relevant details
+in the past chats.
+Okay? If you want
+the cloud to kind of, you know, search for relevant
+details in the past chats,
+turn it on because it is super useful.
+across what you chatted in the previous
+conversations,
+you don't have to repeat everything from scratch.
+You like, suppose you are doing a task of writing
+emails
+and you have already done it 10 times,
+if you turn it on, the 11th time you are
+generating the email, it will remember the last 10 times
+you generated emails,
+and it'll generate the email better.
+1 unlock of context is turn on the memory settings
+so that charts of previous ones can be heard.
+It is like you are working with somebody. You have
+worked with them for almost, like, 1 month, 2 month,
+3 months.
+The more time you work, the smoother your work relationship
+becomes because this person remembers the previous interactions.
+Similarly, if you want Claude to be your
+junior reportee,
+turn on this so that your previous interactions
+Claude can remember.
+And that is what memory is. The capability
+to refer to previous information.
+Okay? And interestingly,
+you can even view and manage your memory, but this
+is what I want to quickly draw your attention to
+if you have not seen it before.
+If you want to move from 1 model to another,
+Ensure that you are doing this.
+The anthropic gives you a free prompt.
+Copy this prompt and put it inside the model from
+where you want to export.
+Take the output and paste it over here.
+That will allow you to bring the context from your
+previous model into cloud.
+This is a very, very good feature.
+So that is memory,
+which is what
+you remember from your previous interactions.
+Then you should understand retrieval,
+which is what are the files
+which are important
+from the point of view of my AI?
+Which files
+are important with context is important
+for my AI? What relevant documents, files, and knowledge should
+the AI fetch?
+Then comes to
+prompts and tools.
+Prompt
+is like instructions.
+What are the instructions
+that you are trying to give?
+What is the goal you want to achieve?
+Okay? Then
+comes tools.
+What are the tools AI requires? So
+for example, let us consider
+the example of a gardener.
+So when a gardener comes, the gardener has worked with
+you for 3 months. So they have the memory of
+how you want your garden to be tended.
+They have the manuals in their head of how the
+garden has to be tended, like, what are the important
+processes of how to look at the garden.
+They get the instructions from you,
+and the tools come like the spade, the cutter, etcetera.
+Those are the tools. So without the tools, the AI
+cannot execute.
+For example, if you want AI to search the web
+and you don't give a web search engine, it will
+not be able to search.
+So all those things that AI does automatically
+are enabled by tools.
+Okay. So there is tools
+which comes into play. And
+what is the final result, the format that our AI
+should generate? So what is the final result
+or format
+the AI should generate. So you have memory, you have
+retrieval, you have prompt, you have tools, and
+Okay. So based on all of this,
+AI can
+produce a good output.
+So now I will also practically show you what it
+means. These are the 5 components of context engineering.
+So what you want to do right now. Okay?
+So you have memory. If you enable the memory settings,
+you then upload the files, whatever you want. Then you
+set the instructions. How to give instructions, we will understand.
+Then tools.
+What external tools are required?
+So external tools come through this process called connectors.
+I will briefly show you towards the end, but you'll
+also learn tomorrow what connectors are. And then what final
+result should AI generate? So these are the important things
+about context.
+Now we will try to understand the core idea behind
+prompting
+and how you can prompt well.
+Prompting is using AI and humans and bringing it together.
+How do you tell AI exactly what you want? Want?
+Okay. Telling exactly what you want is prompting. There is
+no fancy definition over here.
+So the way AI prompting works is or what exactly
+the prompt is is like a command. You give an
+instruction. You give to the AI tool.
+the 1st part you need to understand is a subtle
+difference between a system prompt
+and the user prompt.
+Okay? So we will now understand the difference between the
+system prompt and the user prompt. So before we get
+into prompting,
+quick pulse check, everyone.
+Everybody able to follow? Did you understand any everything so
+far? I hope it was palatable to you, not too
+technical,
+but understanding the nuances
+of AI.
+Alright.
+So before I go into the system prompt and user
+let me, give you all a quick water break for
+3 minutes. And post 3 minutes, I will come back
+and resume.
+Okay? Funny 3 minute water break so that then I
+can come back and finish the Let's do that. I'm
+loving how the chat is rolling. Let's give everybody a
+3 minute break, and then let's come back. I'll take
+over the screen and put on a timer. Yeah. Absolutely.
+There you go, everyone.
+Please go ahead. Get up from your seats. Take a
+quick 3 minute break and come back. I'll play some
+music as all of us are at it.
+Shake it out.
+Sit up tall.
+Deep breath in. You got this.
+Something
+brave and bold.
+Quick break.
+Shake the doubt out
+of your
+hands.
+You're the ones who change the plans.
+Every question,
+every test
+turns a rough sketch to what's best.
+Oh, look around. I'm not alone.
+Hundred futures
+in this room.
+Take a sip.
+Reset your place.
+We're just getting to the great part of
+the
+Alright, everybody. Are we back from the water break, everyone?
+Ready for the next
+stretch?
+Are we back? Are we back? Are we back? Yes.
+Yes. Yes. On the chat, please.
+Okay. Awesome.
+So now the next stretch. Right?
+Don't worry. You have now survived the slightly boring part.
+We are now coming to the exciting part, which will
+lead up to the more exciting sessions that you're going
+to see tomorrow.
+Right? The root
+building has kind of done. Now is all excitement. Now
+is all different kind of stuff, practical stuff that you
+will learn.
+Okay. So let me
+get started.
+So here it is. We will try to understand the
+difference between a
+system prompt and the user prompt. Prompt. Okay? A simple
+understanding.
+Now when I explain this, it will feel okay. So
+my god, it is so technical, etcetera. But let me
+explain in a simple language that you can understand. Okay.
+Let us borrow an example for storytelling.
+How many of you know Iron Man? Okay. How many
+of
+you have seen Iron Man, know Iron Man, whatever, you
+know? Everybody's okay with the Iron Man energy?
+Now what you need to understand is
+before building Ironman,
+the director
+is actually sitting down with Robert Downey Junior
+and explains Tony Stark's character,
+where he says, Tony Stark is a self absorbed billionaire
+genius who masks his
+emotional insecurities with clever quips and humor, and he has
+got a big savior complex.
+Alright? So that is the character brief given to Robert
+Downey Jr, saying that this is how Iron Man is,
+and this is how Iron Man works.
+Okay. So that is a character understanding
+about Iron Man.
+when Iron Man acts, that character understanding is what is
+called the system prompt. Throughout the movie,
+this character stays consistent.
+Self
+absorbed genius billionaire
+with a savior complex and emotional securities
+masked by humor.
+That is a system prompt.
+Now the user prompt becomes
+Ironman
+how,
+you know, is present in every scene.
+This character stays consistent.
+It sets his personality
+values, etcetera,
+And this part never changes from scene to scene. Right
+from scene 1 to scene end,
+this Iron Man character stays consistent. In fact, it stays
+consistent
+through the entire movies of the Marvel Cinematic Universe.
+The character of Iron Man stays exactly the same.
+the thing the next thing, which is a user prompt,
+when in a particular scene, I am showing Iron Man.
+Iron Man is acting in the scene.
+When Iron Man is presenting
+in the, you know, the weapons to the military,
+he shows off, makes jokes. When he's captured in the
+cave, he kind of,
+you know, builds the arc reactor.
+Or in a way, from scene to scene, what Iron
+Man actually does is different.
+But the character remains consistent.
+The character is consistent, but what they do seem to
+seem becomes different. And that is exactly the distinction between
+a system prompt and the user prompt.
+System prompt is a consistent set of instructions,
+whereas user prompt is something
+that changes
+from task to task to task.
+the key difference is the character stays and the scene
+keeps changing.
+Alright. For example,
+a system prompt example here is
+you are a friendly customer service representative who is patient,
+professional, and solution focused.
+Now when you present this, this is a system prompt.
+Now user prompt will keep changing. I need to return
+a product. Where is my order? Your service is terrible.
+So these are the user prompts. Okay?
+Whenever user tells this, right, the AI still stays patient
+and tries to address each unique situation.
+Now for example,
+you can also formulate by saying
+you are a, you know, sassy,
+customer service representative
+who is, you know, roasting customers
+with humor
+and, you're not trying to,
+be snarky.
+Then even for your this thing, it will make snarky
+comments.
+So anybody have you seen those custom instructions
+inside chat GBT or cloud?
+Everybody, have you seen those custom instructions in chat GPT
+or cloud? That custom instructions you can set up in
+the personalization
+section.
+Okay? Let me quickly show you those,
+section
+just so that you can, you know, understand that.
+So you go to chat GPT.
+In chat GPT, go to your settings.
+Here, go to personalization.
+Now inside personalization
+okay.
+Inside personalization, if you see here, there is this custom
+instructions.
+Okay? So if you see here in my custom instructions,
+I mentioned
+answer 1st, reasoning 2nd,
+be direct, practical, sharp, anti hype, and concise.
+So I am giving system instructions
+of how chat GPT should answer every question.
+Then from prompt to prompt,
+I keep asking different things. Explain NLMs like I am
+5 years old.
+You know, help me to, you know, kind of build
+a deck.
+Help me do data analysis. So each of those steps
+that I'm going to show,
+they will be like user prompts,
+but this is like the system prompt that I have
+built.
+Okay. Then you have projects.
+Now suppose in projects, I open up the project.
+Okay. And I kind of look at the project settings.
+Now in project settings also, there are instructions.
+Now in these instructions also, I can give some custom
+instructions,
+which will be like the system prompt for the project.
+And then whatever prompts I keep giving,
+they become user prompts.
+Okay. For example,
+let us assume that I'm building a simple project
+for maybe
+email writing. Okay? Simple project for writing a simple email.
+So then I will go to the new project.
+I will say email
+writer.
+so memory,
+right, you can say project only memory so that every
+work will be referenced to what you have done in
+the project.
+When you say default memory, it can look at chats
+outside the project also.
+But for a very good project output, make it project
+only memory so that all your chats are within the
+project and it becomes
+more refined. Okay. So this is the recommendation that I
+have.
+I will create this project called email writer.
+Then what I'll do is I will go to project
+settings,
+and I'll give instructions.
+Okay? The this instructions is a system prompt. I will
+say,
+write emails
+in a professional
+yet,
+warm
+tone.
+Keep
+point
+occasional
+informal phrases
+to maintain the warmth.
+So I want to maintain the 1 occasional
+informal phrases to
+maintain the prompt, warmth
+overall.
+Never be
+rude or sarcastic
+even
+when
+email
+to which
+you are
+framing the reply
+is rude.
+Don't have
+to be subservient.
+Be polite,
+and yet
+make
+and stay the ground.
+Keep the
+paragraphs
+short sentences.
+No long winded
+sentences.
+If
+you don't
+understand
+the full context
+of email,
+Ask and clarify.
+Don't
+issue.
+Okay? And I will save it. So now
+I have this email writer with the system prompt, the
+instructions that I have set. So now whatever I put
+in becomes the user prompt. For example, I'll say
+write an email
+I'm
+responding
+to a rude customer
+who is accusing
+me
+integrity issues
+for not
+for
+denying
+a replacement
+when the
+return window
+done.
+Okay? So write an email when I'm responding to a
+rude customer who is accusing me on integrity
+issues. Here is a firm version that addresses the accusation
+without escalating it.
+Dear customer, thank you for writing to us. I understand
+that you are disappointed with the decision on your replacement
+request. However, I'd like to say that the decision was
+based solely on our return and replacement policy.
+Right? For that reason, we are unable to do this.
+I also want to address your questions comments questioning our
+integrity. I respect your right to disagree with the outcome,
+but I do not believe
+it is fair to characterize a policy decision based on
+an introductory issue. There has been no intention to mislead
+you or avoid your responsibilities,
+etcetera. Now if you see, the 1st and 2nd paragraph
+are almost the same. There is a repetition over here,
+so you can give the feedback.
+The 1st and 2nd paragraph
+are almost
+Can you rewrite
+and make it
+sharper?
+So I'm giving that the 1st and 2nd paragraph.
+there you see, I understand that you are unhappy with
+the outcome
+of your replacement request, how the this thing so and
+so. Then it is saying I can make it even
+former
+and more executive sounding if you want to draw a
+clearer line on the integrity acquisition.
+Okay. I'm okay with this, so I'll leave it. So
+this chat that you see, okay, if you look here
+in the email writer,
+this chat that you see, it is now under this
+project.
+Okay? And if you go to the project settings,
+because I have kept the memory project only, All emails
+that I have, all emails that I write, all emails
+I give feedback,
+that will pertain only to this project. It does not
+leak outside.
+So this is an example of a system prompt
+as well as the
+user prompt.
+Everybody clear on the distinction between the system prompt and
+the user prompt and how to set it up for
+your projects? That is clear, everybody?
+So now that we have built our system prompt and
+the user prompt, etcetera,
+what's your system prompt custom instructions contain? It should contain
+about your role, priorities, and current work. The AI gets
+context.
+It should have the voice profile of your tone, style,
+and press preferences
+and some anti AI style guide. Okay?
+Now what is the voice profile? How to make AI
+sound like you? Wait
+for day 3. We will do an elaborate process
+of how to make AI sound like you. But how
+can you maintain
+about me, your voice profile, etcetera?
+Or an anti AI style guide about me, what it
+is, I'll show you a simple hack,
+okay, about me.
+So what I can do is
+so, this is my LinkedIn.
+Okay? So this is my LinkedIn,
+you know, KVS,
+Daripe. I'll put it in the chat so that you
+can also check
+what I'm trying to do.
+Okay. So this is my LinkedIn.
+I want to extract information about me so that I
+can put it in the custom instructions of AI. I
+don't have to every time build from scratch. I have
+already built my LinkedIn. From LinkedIn, I can understand and
+build it out.
+Now there is an extension called Claude in Chrome. Okay?
+So this is an extension called Claude in Chrome, which
+has access to the site.
+I can say,
+extract
+info from my
+LinkedIn
+so that
+I can
+use it
+set up
+my custom
+Extract info from my LinkedIn so that I can use
+it to set up my custom instructions
+on
+Mainly
+focus
+who I am
+and what I do.
+Simple. I said extract,
+info from my LinkedIn
+so that I can use it in my custom instructions
+to mainly focus on who I am
+and what do I typically do.
+So you see here it is only browsing, reading the
+information,
+etcetera.
+You can see that Claude is kind of going about.
+I my hands are off. And it is only reading
+the text and trying to scroll and tell you exactly.
+So it is a identity.
+It is giving me the current role and focus,
+my career background, my expertise areas,
+etcetera, all that it has given. I can now copy,
+edit it, and paste it in my custom instructions.
+So instead of me trying to write from scratch everything,
+I can use the cloud in Chrome extension. So it
+uses the same usage.
+Right? It has the same usage
+of how,
+you are,
+you know, typical cloud subscription has.
+Very handy tool, very useful,
+can be used for this.
+now I want to give you some practical tips that
+can instantly
+improve your results with AI.
+So the 1st practical,
+tip is
+whenever you are thinking that, okay, I have made a
+mistake in my prompt or there is some
+error which has happened.
+Lot of times, you will have a follow-up, like, no.
+I meant this. No. I meant that, etcetera.
+A good tip is edit the original message itself.
+Okay? Don't try to follow-up and keep chatting with AI.
+Edit the original message itself because that will give you
+a better result than telling AI, hey. You are wrong.
+You know, hey. I did not mean this. It is
+unnecessary
+usage.
+So always edit your previous prompts. If you feel some
+of the prompts ahead had given you a bad output,
+edit it there itself.
+That is the 1st step.
+2nd tip is whenever
+you are switching a topic,
+ensure that you are using a new chat, and I'll
+give you the rationale behind why this is important.
+Coming back to our whiteboard analogy.
+If you are, say,
+you know, writing something over here. Okay? So you're writing
+something over here.
+When it is trying
+AI is giving an answer
+on this, it will actually count everything it has written
+So every time you are extending the chat,
+every new message you are putting,
+AI is reading
+all the previous messages, understanding, and then giving. And therefore,
+it will count towards your usage.
+So the longer the chat,
+the more the usage will consume.
+Okay? And therefore, if you are using the same chat
+to switch multiple topics,
+because you are switching multiple topics,
+context is coming and polluting your answer plus unnecessary
+wastage. You are, you know, wasting money. So 1 clear
+way to extend your session usage limits.
+Do 1 task. Whenever you want to switch a task,
+open a new chat that will increase
+your AI usage.
+Okay. So this part would
+increase your AI usage when you keep switching
+the particular tools.
+There's 1 tip.
+then what you do is
+tell it
+what you don't want because a lot of times people
+prompt AI
+what you want,
+but, you know, you should also tell AI what you
+don't want.
+Okay? So for example, in format, you should say no
+bullet points flowing to paragraphs
+only.
+Clutter, no commentary, just the output or structures. Skip the
+intro, start with the recommendation.
+These negative constraints are as important as positive instructions.
+While when you prompt with AI what you want, you
+should also prompt with AI what you don't want.
+And without
+teaching you any kind of fancy prompt frameworks,
+let me give you
+a tip of
+how you should prompt and a way to extend your
+session usage.
+So whenever you prompt,
+ask this question.
+Have you
+provided
+enough
+info
+when a human does the same task,
+they
+have
+all they
+need.
+Okay? So have you provided enough information so that when
+the human does the same, same task, they have all
+that need. So think about AI as your intern. You
+are telling your intern to do this job.
+Did you provide all information? Did you provide the files?
+Did you provide the context
+they can understand and give an effective output?
+If you feel it is insufficient for a human, it
+is insufficient
+for AI also.
+Okay? And when I'll I will show you,
+a practical way to write your own prompts without
+too much of worry
+in a little while. 1st, I want you to understand
+that for prompting, this is a simple rule.
+Have you provided enough information so that when a human
+does the same task, they have all that they require?
+Okay? So once you do that, you can have a
+great improvement. And then other important thing is match the
+model to the task.
+So suppose you are writing quick questions, grammar checks, simple
+brainstorm, reformatting,
+summarizing, etcetera,
+use Haiku or GPT
+auto or GPT Luna
+because these are the fast and quick models. Their usage
+is lower.
+Then if you are writing, if you are reporting, if
+you are, you know, doing content creation, summarization,
+which is more contextual,
+use Sonnet or GPT 5.6
+terra.
+And if you are doing heavy thinking,
+right, that's where you use Opus or GPT soul, like
+deep analysis strategy, nuanced reasoning, etcetera.
+I'll give you a super simple, which is even easier
+than what I'm showing you.
+If you are thinking for a task on just 2
+minutes
+or your task will take 2 minutes for your brain
+to process,
+that means haiku,
+10 minutes,
+sonnet,
+30 minutes or more, opus.
+1 hour or more, fable.
+Okay. Think about when you're manually doing that task, how
+much brain you are putting in, how much effort your
+brain is putting in. If there is a lot of
+effort,
+that means it requires a heavier model. If your brain
+doesn't require that effort, for example, you are just skimming
+through a novel. You are summarizing information. There, your brain
+does not put so much effort.
+For that, simpler model. Harder brain effort,
+heavy model, simple brain effort, simple model. Okay? Nothing complicated.
+If you are able to do this and switch models
+whenever you are working on the same,
+you will improve your session usage.
+Is this point clear, everybody?
+This is very, very important.
+This is very, very important for everyone to understand. This
+is clear. Right? 1 way to improve your session usage
+is switch it based on the task
+and how you can, you know, kind of do this.
+if you are trying to switch the task, 1 thing
+people do, 1 mistake,
+don't try to switch it middle of the chat.
+When you're switching middle of the chat, it is like
+in a class midway,
+you are replacing the teacher
+because then the teacher will spend time to read the
+whiteboard,
+all that,
+ask you questions to understand what was already taught till
+the middle of the class.
+So all that context usage is going to get wasted.
+Change the model or change the teacher after the class
+is done.
+Mid class, if you change, then, you know, the model
+will again read through the entire context. So whatever you
+think that, you know what, I am saving up on
+usage, that doesn't happen.
+So 1 task,
+1 chat,
+model.
+In a chat or a task in the middle of
+the task, do not change the models.
+So biggest make mistake, as I said, people make is
+treat like a entire conversation as a Google Doc.
+Wherever possible,
+try to restart with a summary. So the rule of
+thumb is after you have put in 15, 20 messages,
+ask AI to summarize the chat,
+copy the summary into a fresh chat,
+and then start again.
+Because after 15, 20 messages, there is a degradation in
+performance which happens. And to avoid that,
+summarize,
+take it into news
+to chat, and continue.
+So this is how to get a very good output,
+how to save up on custom
+And now in the last stretch, what I'll do is
+I will explore some AI tools beyond of chat GPT,
+which can really, really help you.
+1 such tool that can help is a voice
+AI that makes all of your apps 4 x faster,
+and that is called whisper flow.
+Whisper flow is a tool that is a voice to
+text tool, which can be present across multiple ways. And
+now I'm going to use whisper flow
+to actually
+teach you how to prompt well.
+K? So suppose I want to write a prompt, I
+will not write it inside chat g p t. I
+will write it in a fresh Google document.
+Okay? Now let us assume that the task I want
+to do is I want to write the customer
+representative
+response.
+Now I imagine
+AI to be this customer
+who has received this email.
+Now I want to tell this person who received the
+how to respond. Okay? Let us assume that,
+I have a jacket,
+business
+and, the return window was done. And the customer has
+written a nasty email,
+you know, accusing us of integrity issues, etcetera, and all
+that. Now I want AI to frame that email.
+Now how I think about it is this customer success
+person is sitting beside me.
+How would I give the context to them as to
+how to write the email?
+This is how it goes.
+Act as a customer success representative
+or manager with years of experience.
+This is a situation.
+We are a jacket business
+and, we sell,
+jackets that can be worn,
+during bike rides or general casual usage. And we have
+a 7 day return window for the jacket.
+Now a customer
+has come almost 10 days after purchase
+and is claiming that we have sent
+a jacket with,
+very bad material, etcetera, and all that, And,
+shared pictures of the same
+while there is clear, you know,
+you know, evidence of sabotage on the customer end because
+the kind of tear that was shown
+is a tear that can be made by a sharp
+object like a hook. It is not a tear that
+is like tearing off the seams. It is like ripped
+apart thing rather than normal torn apart, case.
+So the customer success representative tried to
+politely explain, but this customer has come back very strongly
+and is hurling, you know, kind of
+abuses and questioning the integrity
+of the team.
+So while I want to politely
+push back
+without losing my sense of,
+you know, rudeness or anything,
+politely yet firmly,
+I want to write a rebuttal email
+with a few more,
+you know, kind of,
+things saying that, hey. But still, I understand your pinpoint.
+Here is a 20 dollar card you can use to
+redeem your next purchase.
+While we are not obligated to do that, this is
+a gesture from our end.
+Okay. So this entire prompt has come.
+So I used whisper flow to dictate it. It has
+kind of come in. Now I will see this and
+I will react or think Outskill
+I had this person, what else information
+I will give.
+Now I will say
+something like
+don't accuse the customer of any kind of wrongdoing.
+Try to maintain that thin line
+where you are,
+you know, not even accusing the customer that will further
+make the customer more irate.
+Rather, I want to diffuse the situation.
+Try to write an email in that aspect.
+after I have written 1 version,
+I will then try to add more context if I
+think there is something missing.
+Okay. No fancy prompting frameworks.
+Nothing else.
+Only treating, and voice to text becomes easy because you
+talk faster than you type.
+Okay. Now this prompt,
+I can copy, and I can use any model. In
+fact, I can use even, like, a simple model like
+Sonnet. I don't even
+have to go to a
+big model like Opus or anything like that. Simple model
+Sonnet.
+I put the
+prompt.
+So you see here, I have written a great prompt,
+but I have not used any fancy prompting framework. I
+have not,
+said do this, do that, etcetera,
+and,
+everything else. So it is giving a recommendation.
+Okay. So see here, goodwill 1st. I understand this has
+been frustrating.
+I reviewed your case along with the photos you shared.
+Our team looked closely in the dark, pattern.
+It does not match the kind of wear or material
+fault we typically see reported within the return window.
+That said, I'd want this I don't want this to
+turn into a back and forth about what happened. My
+goal here is to make sure you're not left out
+of pocket and still get value of your purchase. As
+a gesture, here is a 20 dollar credit.
+We do take product quality seriously. If you ever run
+into genuine manufacturing issue,
+let us know. So it is like a goodwill 1st.
+Then the other option is firm but warm.
+A few things I want to be upfront about.
+What I can do, I'll also like to keep this
+conversation
+respectful on both sides.
+Right? Wherein I want to say, right, you know, I
+want to be polite yet full.
+Now this nuance can come only when you give the
+proper context.
+If you don't give the context that, you know, the
+jacket,
+you know, there's a return jacket,
+you know, something is happening,
+etcetera,
+but and then it'll give a generic email. But if
+you more context, like, you know, the customer shared photos
+of the jacket tone, but it looks like a ripped
+apart thing rather than this turning of the seams.
+So then that is how you would,
+you know, kind of put this out.
+So whisper flow is a great way,
+not just for your daily productivity, but also to dictate
+prompts which are useful.
+And this could be a great way for you to
+prompt well.
+Everyone clear how to use it? So the
+the name of the tool is whisper flow.
+Okay. So this is whisper flow. And the best part
+of it is
+it is, like, you know, proper,
+you know, it is completely faster than typing. That is
+1. You can it's very intuitive. You should just have
+to install
+and you can see.
+this is very important. Okay? This privacy mode means 0
+dictation stored on our servers.
+So none of the things that you dictate will be
+stored on their servers. It is complete privacy compliant, hyper,
+SOC,
+and ISO 27001.
+So it is privacy 1st by default. So you don't
+have to worry about your chat stored in a server,
+etcetera, and all that. All of it is taken care
+of. So it's a great tool. Explore it. It is
+what if there if I was asked,
+apart from chat, g p t and Claude, if you
+can recommend
+1 tool.
+That tool I would recommend would be whisper flow.
+The next tool which I would show is make AI
+attends meetings on behalf of you,
+and that is
+a tool called Fireflies
+dot AI.
+So let me go to Fireflies
+Okay? So this is a meeting
+that I had
+a little while back.
+all I did was install this fireflies dot a I
+in my system,
+and this fireflies system
+actually
+helps me to, you know,
+install.
+Okay? So I think it's asking me for my email.
+There you go.
+Right? So there is this entire connection over here. Now
+I can just say
+Right? It is saying upgrade your account, etcetera. But if
+you see here
+if you see here, when I ask what are the
+next steps with respect to the meeting, it says these
+are the action items. Prepare for the follow-up, arrange backup
+mentor.
+These are the action items on Brookfield side, and I
+can, you know, chat with this, etcetera, and all that.
+The other benefit of Fireflies dot ai is this.
+If you actually go to the bottom, click on plus
+and go to connectors,
+and you say browse connectors,
+you can actually search for Fireflies over here,
+and you can actually connect your Fireflies to cloud.
+So whatever meetings are attended by Fireflies,
+those meets you can import to Claude
+and actually, you know, understand the meeting summaries and, you
+know,
+do some extractions
+like, you know, which person to take, which action item,
+So you can get your meeting context
+into cloud for doing some things.
+For example, you had an online meeting with this customer.
+The meeting minutes or anything like that, those meeting minutes
+you can pull in when you want to write your
+email context so that you know that in the meeting
+face to face, we have discussed these points just reiterating
+the same. That will make cloud usage better.
+So connectors is something you will learn more in the
+next session tomorrow, but this should give you a, like,
+a great way to, you know, understand
+how AI can attend meetings on your behalf.
+Then how to chat with a YouTube video or read
+web pages faster, that is notebook l m.
+Okay? It is now called Gemini notebook.
+So if I go to, you know, notebook l m
+or Google dot com, and I go to a YouTube
+of, say, Vibhav's YouTube channel. Okay? You'll meet Vibhav on
+day 3. So we have a YouTube channel that,
+you know, we run as part of the education part.
+And let us say,
+I take this Google's AI tutorial. Okay? So I take
+this simple
+AI tutorial of Google.
+Over the last This is 1 hour 42 minutes.
+All I do is I copy the link,
+go create new notebook.
+Okay. And I add sources.
+I would say websites.
+I'll paste
+and I insert.
+Okay. And then,
+it will say, hey. Google AI studio master class. This
+is the YouTube video and everything.
+Now I will say, what is covered
+or I'll say,
+what tools were covered?
+Now I can chat with it, and I can learn
+different things with respect to how this, AI,
+you know, this, lesson is learned.
+Okay? So whenever you are looking for learning, especially from
+YouTube,
+great way to kind of learn from YouTube. You can
+use the notebook, Gemini notebook
+to understand, look at the features, etcetera. So it covers
+Gemini. It covers Google AI Studio, notebook LM, learn your
+way, Opal, Stitch,
+Google Flow, etcetera. So it has given you multiple tools.
+I'll say practical
+tips
+to use
+Gemini. Let us suppose you want to understand
+practical tips to use Gemini. The best part about Gemini
+notebook is it doesn't use the Internet.
+Whatever you, answers you're getting, it is completely from the
+YouTube video itself. It doesn't access the Internet at all.
+So 0 hallucinations.
+Okay? So it is 0 hallucinations,
+absolutely 0 hallucinations, and then it is saying, how do
+you generate prompts, how do you code your custom gems,
+etcetera etcetera, all that. Okay?
+So that is how you can learn
+with AI.
+So this is another tool kit. So Gemini notebook is
+excellent
+when you are trying to learn
+any topic, especially
+on YouTube.
+Now let us say you want to do research about
+a company that you want to join. Okay? You want
+to do research about a company that you want to
+join. What you can do is you can use something
+called deep research inside cloud. Even chat GPT has the
+same.
+let us say I want to do research on the
+Apple's AI team, Apple's AI generalist team, etcetera.
+So go to cloud.
+Now in cloud, click on plus,
+and there is this thing called research. Okay? So you'll
+have to select research.
+Click on research,
+and let us say, maybe I want to do research
+on Stripe.
+I am trying to apply for AI generalist
+roles on Stripe. That means I want to apply for
+a role,
+which involves some kind of AI transformation, etcetera,
+within Stripe.
+Can you do research on the company, research on the
+type of roles, and check if it is a AI
+native company?
+you know, considering my background in generative AI, will there
+be a fitment or not?
+Because I have already chatted with AI quite a bit
+about who I am, etcetera.
+From the memory or previous chats, it can understand very
+clearly
+what is it that I'm trying to do.
+And I'll send the message.
+This will take a good
+amount of time. So this will take, like, a good
+15, 20 minutes to do. So I'm not going to
+do everything else, but,
+it can work on it. So it is now that's
+why it's saying warming up the engines, etcetera.
+So the pop up that you have seen or,
+etcetera, the pop up is it is saying I'm going
+to use multiple sources. Give me permission.
+So now it is going to search for this. And
+if you open this app,
+it has created the research plan, and now it is
+searching for the sources.
+Okay? It is searching for the different sources,
+where,
+you know, it is searching for the people. It is
+searching for the sources,
+to figure out who are the people whom I can
+reach out, etcetera.
+Okay. So already 28 resources have been gathered.
+If you see 28 resources, 53
+53 resources it is researching,
+and it will keep increasing from here.
+Let the research happen. We will move on, and we'll
+keep checking in between how the research has progressed.
+So that is deep research, which is very great for
+going deep into a company that you want to do
+the research for.
+Now the other tool is how can you build distribution
+with AI?
+Suppose you want to make postings on LinkedIn,
+is there a AI tool that can help you? And
+1 such tool that can help you on LinkedIn
+is Supergrow.
+Okay. So let us check Supergrow.
+Supergrow dot a I is a, you know, excellent tool.
+Right? So
+now I can use a lot of things. For example,
+if I want to turn a YouTube video into
+a LinkedIn post. Okay. Suppose I have watched a YouTube
+video. I want to turn that into a LinkedIn post.
+For example
+Hey.
+Let me
+go to the post generator
+where I can generate with AI. I will say generate
+a post from a YouTube video. So I'll give a
+YouTube video link, and it will generate that video.
+I go back to channel.
+Okay. And,
+is there a particular video I want to work with?
+Okay. So if I can go to some old
+videos,
+right,
+So I want to look at this. I want to
+kinda do a round up of AI videos.
+So I will pick this AI Open AI. Just gave
+chat GPT.
+Quick round up.
+I copy this.
+Again, I'll copy that, and I'll get into Supergrow.
+Paste the YouTube URL.
+So,
+the thing is
+I want to pick
+the China
+angle
+convert
+a LinkedIn
+post
+app. And I'll generate.
+So I'm trying to pick up a China angle from
+this, and I'll use the China angle to generate the
+post from the YouTube video.
+There you go. It is saying AI cold war just
+got a 2nd front.
+US restricted,
+fable 5 from foreign access. China is now reportedly
+being the exact move, and it has given me a
+proper LinkedIn draft.
+Now I would now have to edit it, make it
+my own, etcetera, and all that so that
+the LinkedIn draft that I'm using,
+I can build it out. Okay. So it helps you
+to write very good LinkedIn course. But here,
+it is not exactly in my own voice. You will
+learn on day 3 how to train AI to write
+in your own voice. So that is coming, but Supergirl
+can help you frame LinkedIn post in the right manner.
+Alright. Let us check what is happening.
+1 94
+searches have been done, and it is saying that,
+embeds employee AI upscaling in a forward deployed AI accelerator
+role.
+You know, etcetera. So it is kind of figuring out
+where I would fit in.
+So this is super group.
+But what if I'm looking for a person? For example,
+if I want to apply to, say, Apple,
+I want to find a person. So where can I
+find this person? For example, I can go to this
+tool called happenstance
+dot a I. So happenstance dot a I is a
+AI tool that is built on top of my, LinkedIn,
+etcetera, and all that. So I can say,
+find me people
+who can refer me
+a role in Apple.
+So I'm saying find me people who can refer me
+to a role in Apple.
+It will search my connections.
+Okay. It will search my network
+and, try to see people who are available
+to kind of
+refer me to this role.
+Okay. It found 30 people in my network.
+From the 30 people who are there,
+right, it is finding
+employees in India,
+recruiting product engineer,
+leaders, etcetera.
+Found
+9 people. So now it will share with me
+those profiles
+who could be the right fit to refer me to
+So these are the some people's profiles it is reading,
+and then it'll give me the final answer.
+So if you see, it looked at my LinkedIn,
+4.7
+k connections of LinkedIn, then, Twitter connection 6 33.
+From those connections, it has
+understood who my network is. And on that network, it
+is trying to find out people,
+whom it can refer.
+So it is saying these are the people.
+For example, it is saying, Gaurav Jain, lead data scientist,
+Prasoon Saxena, corporate recruiting,
+And these are people who are
+actually in my own network.
+Okay? These are people in my own network.
+I can reach out to them and get my referrals.
+Okay? Now sometimes, these, the people would not be even
+available. So let us see Stripe if somebody is available.
+Help me
+find people
+who can
+refer me
+to Stripe.
+So now Stripe is tricky
+because,
+it doesn't have too much of Indian overlap.
+So this 1, you we can check
+as to how whether it'll find people or not.
+So Stripe alumni, Stripe recruiting, Stripe employees, it will look
+at.
+Here, I kind of doubt if I find. I'm not
+so confident. Apple, I knew that I have a good
+network of Apple folks.
+Right? If you don't have a network, of course, you
+will not be able to find.
+Let's check on what is happening over here. There you
+go.
+Let us check this out. Stripe AI fitment analysis.
+TLDR Stripe is genuinely AI forward and approaching AI native
+in its internal operations.
+Generalist AI enablement or AI transformation roles do exist at
+Stripe.
+Okay. It's a plausible fit for a small but real
+role category.
+The,
+you know, the roles are mostly US, Singapore, or remote.
+The 1 confirmed
+AI enablement posting is finance ops.
+Right,
+these are some of the, this thing, etcetera.
+1 thing is I also build with AI. My LinkedIn
+profile does not,
+give that nuance. That extra nuance I'll have to provide.
+So it is giving me the complete,
+you know, overall understanding of the type of roles, fitmenting,
+hiring practices. Like, you know, basically, there is a bar
+is very high, so it's kind of telling me that
+the interview is,
+very, very, important.
+Okay. It is saying it has a large Bangalore presence,
+12.9
+percent of 9000.
+So that means,
+around 900 x 900 people
+or more. Maybe thousand are present in Bangalore.
+It works hundred percent from the office, and they are
+mostly engineering, finance, ops, etcetera. So you'll have to consider
+whether you would like to go ahead or not.
+But I have done, like, a proper research on this
+company,
+and I can, you know, go ahead and do that.
+Now let us check on happenstance.
+Oh, I found some people even for Stripe. So there
+is somebody
+who is, like, a start up and VC partnerships.
+Okay. And there is a direct connection who has who
+is now a engineering manager on Stripe with previous work
+ex at Grab.
+Okay? So I can reach out
+or this other persons who are there. Or even
+if I look at it, I can even see that
+there is somebody who is a alumni, and they are
+not my direct connection. But,
+you know, there is this 1st level connections and the
+2nd level connections who are available.
+Okay? So based on this, I know that,
+hey, there are still people I can find, maybe not
+direct, but indirect people
+who can still help me refer.
+That is
+happenstance.
+And how to keep yourself always updated to work with
+AI tools? So there is this a very cool website
+called there is an AI for that dot com. Here,
+the new AI tools which are coming, they will be
+present and these are the,
+tools that are present. You can filter it however you
+want in terms of news, in terms of videos, in
+terms of the companies,
+You can work with all of these AI models
+and learn,
+you know, which tool you want to kind of use.
+In fact, you can also turn on free mode where
+you can say hundred percent free.
+Okay. When you say hundred percent free,
+all of these are super free tools that are available.
+But to get output out of AI, you would need
+a lot of paid tools.
+Okay. Charge, g p t, cloud are paid using AI
+is costly.
+But in case you want to kind of look at
+at least some free tools which are there,
+you can consider using the free mode of,
+there is an AI for that.
+Now these are all the tools that are on the
+Internet. So there are AI
+that can work on your local files too. There is
+an AI that can do that. And for that, you
+can do something like a quick cloud co work.
+K? Cloud co work is something that can work on
+your local files.
+very recently, I was working on,
+doing some data analysis, etcetera.
+you can actually
+work on co work in this particular manner. So I'll
+just show you very shortly co work. I'm just removing
+some threads.
+So co work is best used when it is on
+desktop rather than on the,
+you know, the web plan. Co work is best used
+over here. So let me kind of share my screen
+and show that.
+Okay. So this is co work, this is,
+cloud desktop application.
+There are 2 modes. There is chat
+and there is co work.
+Okay? If you look at the kind of projects that
+I have been running and doing, etcetera,
+right, there are different folders
+which are there.
+Okay? So I can say add a folder.
+Okay? And it will open my desktop to kind of
+look at some different folders
+that, you know, I can work with.
+Okay? For example,
+the I am
+so I have opened this folder, which is called
+the growth program manager assignment.
+So, basically, I am hiring for a program manager role
+at Outskill. Let us assume that. I want to frame
+an assignment.
+So how do I work with it? So I will
+say
+1st thing I'll say, summarize
+the contents
+of the folder.
+Tell me
+what is present
+and maybe what needs to be done.
+So I have already worked on this project, so I'm
+just doing a simple summarization.
+I will give it permission to kind of work on
+the folder. So when I give access to the particular
+folder,
+coworker can access only the files in that folder.
+It cannot access files which are outside the folder.
+Okay? It can only access the particular
+folder, nothing else.
+So 1st, I wanted to kind of go through my
+folder
+and understand the contents and give me an idea of
+what is happening.
+Okay. There is this,
+growth manager
+assignment
+where, there is a answer. There's a answer key internal.
+It is a key part based on, you know,
+different analysis that needs to be done.
+Okay? So now I will say,
+I want to discuss
+the rubric
+for evaluation.
+Give me
+current rubric.
+So I say I wanna discuss the rubric for evaluation.
+Give me the current rubric.
+So then it will say the criterion.
+I want to test lookups.
+I want to test whether
+they have, you know,
+qualified
+leads properly, the unit economics,
+this thing, etcetera.
+So these are the different things.
+Now if I want to give feedback and change it,
+I can give feedback here.
+And all the work that I'm doing is present on
+my local files itself, so I don't have to again
+go to the Internet, download the file, etcetera on that.
+Everything is present locally itself.
+So more secure,
+more,
+this thing.
+In fact, I'll tell you 1 crazy thing.
+Co work.
+If I were to use normal cloud, I can only
+upload, say, 20 to 30 attachments.
+Beyond that, it will not allow me to upload.
+But the good part about co work is I can
+have hundred files in my folder.
+It can read all those hundred files.
+All
+hundred files that I want to read can be read
+by co work
+without any restriction.
+And that is where coworker would be useful over chat
+mode, especially when you have got too many files and
+you don't really want to upload those files to coworker,
+you can use it in this particular manner.
+Okay. More use cases, etcetera, are coming, but this is
+like an introductory thing overall
+to show you what it can work
+So with that, just a quick,
+you know, I would,
+do a quick round up and summarize everything that we
+have done in the 2nd 0.5.
+So 2nd 0.5, basically, we worked
+on system
+prompt
+and user prompt.
+Okay. We work on system prompt and user prompt, and
+we worked on the AI toolkit. Okay. So let quick
+round up. We looked at whisper flow
+for productivity.
+We looked at fireflies
+for meeting intelligence.
+We looked at super grow
+for LinkedIn.
+We looked at Gemini notebook
+for learning.
+We looked at Claude Deep Research
+intelligence
+of,
+how you can do intelligence search on the company.
+Then we,
+look at,
+we saw Claude in Chrome
+to kind of look at the output
+of your LinkedIn profile and, you know, try to do
+something.
+We looked at also the tool of happenstance
+to find people in your network
+refer.
+Okay? And these kind of and we also looked at
+Alright. And you can look at all of these tools
+which becomes like a part of your toolkit.
+We learned about how to use cloud effectively. We also
+saw very briefly co work. So this session is more
+like the seeds from where your the rest of the
+sessions will build up upon.
+there, you know, the idea the 1 takeaway if I
+want you to take from this session is to
+how to prompt well,
+what is the system prompt and the user prompt,
+how you can use AI tools well. And after this,
+right, I will hand it over to Fanny who will
+take it further and show you something
+more and do a small activity before we close for
+day. Okay. Yeah. Over to you, Fani.
+Wonderful. Thank you so much,
+Dileep. I was
+looking at the chat as and when we were going
+ahead and turning it on, and I was absolutely loving
+the thoughts that people were dropping in as well.
+Folks, I hope,
+as Dilip mentioned,
+I hope this has laid the strong foundation for you
+and given you the confidence that you could do today
+start using the generative AI tools. We will, of course,
+over the next few session sessions,
+go deeper into some of the things that Dilip introduced
+all of us to. But did you all get the
+confidence
+about the foundations of generative AI? And do you all
+feel that you have better clarity about how these models
+work and how to use them right now? Drop in
+a yes if you are feeling more confident at this
+point of time.
+Yes.
+Somebody says somewhat, and that is exactly where you should
+be at as well after session 1.
+Incredible. Incredible.
+I'm just gonna go ahead and drop in these resources
+once again on the chat. But,
+there you go.
+The resources are on the chat, and I will,
+you know, go ahead and explain what the resources have
+as well. It's basically a summary of everything, and there
+is a workbook activity also, which we will go ahead
+and practice on right now. But, Dileep, 1 question that
+did come up couple of times on the chat was
+regarding the privacy of AI models. And especially,
+you know, whenever we go ahead and use tools or
+even things like Cloud Cowork,
+how do you handle privacy?
+So, privacy handling,
+the way it is,
+I would say that 1st thing, ensure that you are
+turning off the training. I showed you how to turn
+on the training so that will kind of work on
+the privacy.
+Spend some time in understanding the privacy policy of this
+AI models.
+Okay? For example, in Anthropic, they have a clause
+where they say, even though you have restricted the permission,
+we have the
+kind of,
+you know, capabilities
+to, you know, look at some of your chats.
+Right? So that is very, very, you know, kind of
+important.
+Okay? So, that is, why
+for if you want pure privacy,
+there is something that you'll see on day 3 that
+you'll get hundred percent privacy. That is something you will
+see on day 3.
+Okay? But
+whenever you're working, be very clear on the permissions. So
+what I do is
+I always give AI permissions for reversible actions, not irreversible
+actions.
+So reversible action means,
+I can allow AI to read, but I'll never allow
+AI to write or I'll never allow AI to,
+you know, kind of delete content.
+Okay? So that part, I maintain myself.
+Now for co work, when I give my folder, I
+give explicit permission of you can only read, you can
+only do this, you can only do that. Right?
+So there is absolutely nothing that
+is going off the record.
+And if you are very focused on privacy.
+Okay, what you need to understand is you need to
+pay.
+Okay. So the enterprise plans
+will give you complete privacy.
+Paid plans, they give you that privacy, but it is
+a little gray area because they say that, you know,
+we would kind of look at your chats from time
+to time, guardrails, etcetera.
+So the the, you know, it it is a little
+tricky window, but if you are paranoid about privacy, the
+best way is go for the enterprise plan. There by
+default, they would do that.
+Right? Yeah.
+starting,
+it will keep asking you for permissions.
+Go for the permissions.
+Okay? That is very, very important.
+Exactly. And, like, 1 other thing is, of course, on
+Sunday, we will show you a demonstration of what running
+AI models locally on your system would look like. Of
+course, a lot of you have been asking,
+you know, are there any specific computer configurations that I
+would need to be able to run these tools or
+run these models?
+Not really required unless you want to run these AI
+models locally. So on Sunday, we will talk about that,
+but when you're running them locally, you are completely maintaining
+the privacy. And for organizational use cases, ideally, organization should
+be looking at using the enterprise version so that the
+data is not being used for training purposes. Right?
+Stephen, this was just the 1st session and, hence, we
+didn't go deep in deeper into co work, but we
+are going to go deeper into co work. The reason
+why we are taking it slow and step by step
+is so that we are not confusing anybody here.
+And, Rajesh,
+while we kept turning on the chat in between, there
+were a few questions around privacy that,
+sort of came up. Dilip, I also see questions around,
+you know, while there are so many tools and you're
+we are also mentioning that for people to be able
+to leverage AI in the best way, they have to
+take paid tools. But
+any suggestion or advice in terms of how to decide
+which tool is right for
+each individual?
+start with maybe 1 or 2 tools. Okay?
+Don't try to,
+you know, take multiple tools, multiple subscriptions, etcetera, because all
+AI is paid.
+Okay? So a lot of tools I have showed is
+paid tools. Maybe notebook LM is not, but the reason
+is AI is very costly. There are data centers. There
+are, these things which are running. So it see, it
+is not me who is showing you paid tools. Now
+you might say, you know, all of those are paid
+tools. How can you show paid tools? That's a usual
+objection we get and I understand that people say, you
+know, why do you show paid tools? So it is
+not me controlling. Right? It is the companies which are
+building.
+1 year back, they gave a lot of free credits,
+but now they are not
+about giving free credits at all. Everything is paid. In
+fact,
+if you use the free model, the experience has become
+very degraded right now.
+And that's why we have to show you the capability.
+See, our job is to show you the capabilities.
+For that, we have to show you the most powerful
+features. And those powerful features are locked behind the paywall.
+So then up to you to decide which 1 you
+want to use and which 1 to not use, etcetera.
+And my suggestion always is people always say, should I
+go for cloud or should I go for ChargeGPT?
+Go for 1 of them.
+Okay? The I'll tell you there is no big difference
+that is happening
+between Claude and Chargebee.
+Alright? Exactly. Exactly.
+Yes. And,
+somebody mentioned on the chat that,
+you know, the session resources and the workbooks have free
+tools mentioned inside of them. Yes.
+Inside the workbooks, we deliberately and consciously gave you free
+options to tools as well so that you are not
+restricted.
+You don't have to make any payment whatsoever to go
+ahead and practice.
+But as you practice, you will understand more use cases
+of these tools and that is when you understand whether
+there is return on investment, ROI. If there is ROI
+that you are getting from any tool, it's absolutely fine
+to go ahead and, you know, take the credits of
+the tools as well. But,
+now I see questions about coupon codes, etcetera, coming up.
+I will take those questions very, very soon, But people
+who are asking for the link to all the resources
+that I'm showing, I will just go ahead and drop
+it in once again, and I'll explain to all of
+you what these resources are. And,
+somebody just mentioned,
+Melissa, you could write an email to funny at the
+rate not Melissa.
+Yeah. Melissa, you are asking about the coupons. I will
+answer that shortly. Tushar, if you wanna share feedback, you
+could just write an email to funny at the rate
+Outskill dot com, and I will be happy to read
+your email.
+And, yes, the tools that Dilip showed, we were using
+the paid versions. And we would be showing you a
+lot of paid versions tomorrow as well because we don't
+want to restrict you in terms of showing you what
+true outcomes AI models can really give you. Right? And,
+of course, while doing the demonstrations, we don't want to
+be running out of tokens as well. But it does
+not mean that everything that we are showing cannot be
+done on the free versions. It's just that when you're
+doing it on the free versions, you need to be
+conscious about the privacy.
+You need to be aware that the company is ultimately
+going to be using your data to train the model
+further, and you also need to be aware that the
+outputs that you're getting might not be the best
+if you're on the free tier. That is the only
+difference, but that is how all of us also got
+started. But, Dilip, thank you so much for being here
+today and helping us get started with,
+you know, the boot camp. I absolutely
+love the way people are already thinking.
+So thank you so much for being here. Any piece
+of advice that you might wanna share with everyone before
+you drop off?
+Yeah. I think,
+1 complaint we get is
+by the time day 2 starts,
+and we are midway, people say it is so intense,
+it is so overwhelming, this, that, and all. Okay? Please
+note the name of this program. It is generated to
+AI boot camp.
+Please look up boot camp, what it means, what does
+a military boot camp means, and do let us know
+if you have ever attended a boot camp which is
+relaxing.
+Okay? This is not meant to relax. This is meant
+to learn. This is meant to,
+you know, do this.
+I understand some amount of content overwhelm, etcetera, but that
+is what boot camp actually means.
+Yeah. Okay? That is what boot camp actually means to
+kind of, you know, do that.
+Alright? Yeah.
+Exactly. Exactly.
+Wonderful. Thank you so much, Dileep. I'll take it forward
+from here.
+Yeah.
+Zainab,
+you will be able to watch this later. Don't worry
+about it. All of the recap material will be provided
+to you. And, Hussain, yes.
+If you don't want to get emails from us, you
+could just write to us, and we will stop sending
+you all of the reminders. As well, the only reason
+why we are sending you reminders is because we want
+to make sure that you have the links, you have
+the calendar invites, and all of that in place.
+Wonderful. Should I just go ahead and walk you all
+through the notes and then the workbook and then the
+coupon codes?
+I will show you where the practice materials are. Are
+you all with me?
+And towards the end, we could take more questions as
+well.
+Vitaly is now comparing the boot camp to fitness. I
+really like that analogy.
+My question is about the coupons.
+Can you say we will get to the coupons, but
+Multi, you are going to have access to it? You
+don't have to worry about Multi saying that it's gonna
+get expired in about a month. That is what Multi
+shows,
+but it auto renews every single month. So you don't
+have to worry about it, and I'll show you that
+as well. Right? But, folks, once again dropping this link
+on the chat.
+Give me a quick 2nd. Yes. This is the Google
+Drive space that I'm going to use to populate all
+of the resources for you after every session of the
+boot camp. Right? We just had session 1. Inside of
+this, you have certain prereads,
+and you have session notes and you have hands on
+workbooks as of now. Now as we move forward, people
+have been asking for slides, people have been asking for
+transcripts and replays.
+All of that will also be provided. But let's get
+till the end of the boot camp because we need
+to get some of those things from Zoom directly.
+And slides is something that I will go ahead and
+provide to all of you. But the same slides have
+been converted into session notes as well. So if you
+go into the 2nd folder,
+you could either
+have,
+you know, a list view of this
+or you could have a tile view of this if
+you are aware of Google Drive and how it works.
+But let us say it looks like this for you.
+You could simply go into session notes and you could
+click on the file number 1 or document number 1
+that you have here.
+Of course, over the course of the next few sessions,
+I will be uploading more because I want you to
+1st attend and then provide you with the notes. And
+a lot of the content that is being covered this
+time in the boot camp is entirely new. And, you
+know, based on what has happened in the last few
+weeks of the generative AI world. Right? So here, everything
+that Dileep taught us right from, you know, how AI
+is different from Google, what contextual understanding is, how generative
+AI is different from traditional AI, what are the different
+pillars of generative AI, how do large language models work.
+We learned all of this in this particular session.
+All of that has been captured in this particular document
+right here. And then we also spoke about multiple different
+tools.
+All the links to the tools and even when should
+you use which model, we've gone ahead and provided you
+all of this in a detailed manner in this particular
+document for you to be able to go through. And,
+of course, we went ahead and used a lot of
+tools like Whisperflow, Fireflies, Cloud Connectors, NotebookLM, Superbro, Happenstance, there's
+an AI for that, and a bonus tool, Suno, which
+we did not demonstrate today because we are going to
+be adding it tomorrow any which ways, but we have
+gone ahead and added that as well for you to
+be able to generate music
+all by yourself with this incredible tool called Suno. So
+all of it has been captured right here. Now along
+with this, there is a workbook that I would want
+all of you to practice on. Now I'm gonna show
+you how you could do this workbook,
+and you could do it either
+right after this section
+or you could do it after we all drop off
+the call as well. But by the time you join
+back tomorrow, because I know that it's getting quite late
+for some of you who are from different parts of
+the world, This call is going to go on probably
+for the next 15 to 20 minutes. But if you
+have to drop off, remember that tomorrow, we get started
+again at 10 AM EST
+for day 2, wherein we are going to get started
+with level 2, which is AI workflows.
+Before you come back tomorrow, I would want you to
+practice on this workbook.
+What is this workbook?
+It's about building cloud artifacts,
+nothing but web based applications.
+Applications that you can't directly deploy to a App Store
+or a Play Store, but you can always use on
+your browser. I'm gonna show you an example of that,
+but what you could really do to build this application
+is you can just write a single prompt today
+to build out such applications.
+And there are multiple
+versions or kinds of these applications that you could go
+ahead and build. Right? You could go ahead and, you
+know, build out dashboards. You could go ahead and build
+live trackers. You could build up up
+finance
+finance tracking application as well.
+Depending on who you are, we have gone ahead and
+given you some thought starters in terms of what you
+could build. I'll give you an example as well. But
+the way these workbooks have been designed is that you
+have step by step instructions
+written down in very, very simple keywords or simple terminologies.
+We have really tried to break it down. Like, you
+step 1, you go to clod dot a I.
+Once you go to clod dot a I, you go
+into settings, go into capabilities.
+After you go into capabilities, step number 3 is turn
+on this option called visual toggles.
+Then you start a new chat, then you give Claude
+a prompt. And inside these workbooks, you will also find
+these screen colored boxes.
+What do they have? They have prompts that you could
+go ahead and use.
+Now these are example prompts, of course, because we want
+you to read these prompts, understand how these prompts are
+working out, and be able
+to skill up in terms of being able to write
+these prompts or craft such prompts all by yourself.
+But as a guiding tool or a for a direction,
+we are going ahead and giving you prompts as well.
+You will be able to find such prompts in every
+workbook that you will be getting in the entire boot
+camp. Right? So shall we all go ahead and try
+to build an artifact right now? Shall I go ahead
+and quickly show you what an artifact is and how
+you could be building it? Give me a yes on
+the chat if I could quickly go ahead and show
+this to you.
+Wonderful. Let's do this. I love that energy. Let's do
+this.
+Perfect. So to keep it simple for everyone, I'm gonna
+follow the exact same instructions that are given in your
+workbook, which will also then give you the confidence that
+you could do it all by yourself.
+The 1st step as the workbook says, it asks us
+to go to cloud dot ai. And you could actually
+go to Chargegpt also
+because like Dilip mentioned, all of these tools have similar
+capabilities.
+But let's go ahead and use cloud dot ai right
+Now give me a quick 2nd. I think I just
+got logged out. Let me see if I can log
+back in. Perfect.
+There you go. Now once you go into cloud dot
+a I and log in just the way I did,
+you will come to a blank page like this. And
+on the top left corner, you will have this toggle.
+When you click on that, your side panel opens up.
+Now inside your side panel,
+the 1st thing that I would want you to do
+is if you're creating a new account, I would 1st
+want you to look at the bottom left corner
+because here you will often find your name.
+Click on that and you should be able to see
+something called as settings.
+The 1st thing that you should do always when you
+create an account on cloud, it is to go to
+settings.
+And inside of settings,
+you, of course,
+you know, have all of these things that you can
+change. We are not gonna get into this right now,
+but the section that you need to check out is
+Claude is, of course, an application
+which has multiple capabilities. But what Anthropic does by default
+is Anthropic is the company that,
+you know, launched Claude as an application.
+What Anthropic does by default is it turns off certain
+capabilities
+of cloud. So it makes your cloud not so powerful.
+So you need to go to capabilities and you need
+to turn on all of these capabilities. So wherever you
+see the blue toggle, that means that the capability is
+turned on. And if I turn it off, it becomes
+gray like this. So I'm making sure that all of
+these are turned on inside of my cloud account, and
+it's completely safe to go ahead and do that. You're
+just basically telling cloud that, hey. You have all these
+capabilities right now. Nothing happens to your data or anything
+because of turning on these capabilities. Right? Are you all
+clear with the step 1? This
+is probably not for everyone because if you have been
+using Claude and at any point of time, if you
+have already turned these settings on, then you are always
+good to go. But once you have turned this on,
+you will then find in your side panel itself,
+you will find something called as artifacts.
+Right? You can go into that section.
+Now for you to be able to find this section
+called artifacts, you should be on a paid account. But
+even if you are not on a paid account, I'll
+still tell you how you can build these artifacts. Right?
+But if you are on a paid account, you should
+be able to find the section called artifacts.
+Now in this section,
+you will be able to see all the different artifacts
+that you have gone ahead and built out. So this
+is where all of the artifacts that you have built
+out get saved. For example, I'll open 1 of these
+artifacts to give you a sense, and then we will
+build a real live 1. Right? Because what I'm showing
+you by the way, I'm just trusting all of you.
+So some of this is our internal data, yet I'll
+go ahead and show you how we use these artifacts
+as well. Right?
+Shall I do that so that all of you get
+practical sense as well?
+Because what I'm showing you currently is also our team
+account. So I'm just trusting all of you that this
+stays within us. But what you could actually do inside
+of Claude is basically that,
+you know, I mean,
+because we are, you know, an an educational
+firm,
+we conduct a lot of workshops to teach people AI.
+Right? So every time a workshop sort of goes ahead
+and happens,
+what we do is we go ahead and analyze every
+metric, not even a workshop, any session inside of our
+programs,
+we go ahead and analyze every metric of it using
+cloud by building something called as an artifact. And to
+be able to do this, what we basically do is
+that we go ahead and we conduct all of this
+on Zoom. Right?
+Even this today's session is also happening on Zoom, and
+and I'm gonna do a similar analysis on today's session
+as well, wherein I'm gonna download all of the data
+and dump that to cloud. And I'm gonna go ahead
+and ask it to build me an artifact report like
+this. So what it will then do is it will
+read through all of the Zoom attendance data.
+It will give me
+everything that I need to know. Right? At every point
+of the session,
+how have audiences
+behaved? Did they retain? Did they drop off? Did does
+dropping off mean that, you know, is there anything related
+to the content which is making people drop off? Basically,
+an in-depth analysis
+like you can see right here.
+Right? So I could I could basically toggle I mean,
+I'll have to open it in the external link. Give
+me a quick 2nd to do that.
+1 2nd.
+I'm not sure why it's not allowing me to go
+ahead and toggle, But, you could be okay. It's throwing
+an error. Now I'm gonna, you know, I'll have to
+go ahead and debug it. But, basically,
+what we generally do is we create such artifacts and
+any artifact that you're going ahead and creating,
+you can go ahead and publish it. Now when you
+publish it, you have the option of publishing it to
+public
+or you have the option of publishing it only to
+your team.
+You could simply publish it to your team and then
+you're going to get a URL
+using and that URL you can essentially share it with
+your entire team members who are also supposed to look
+at similar data. So this is 1 of the use
+case of an artifact that really helps us,
+as an education firm, but you could also use artifacts
+to build the user interface of any landing page or
+a website that you might want to build. You could
+go ahead and build out a quiz as well. This
+is something that,
+you know, I had done,
+previously,
+wherein,
+you know, you could go ahead and build out quizzes
+and all of that using artifacts. Now what I'll quickly
+go ahead and do is to
+show you all how you could build an artifact.
+1 way is you could go ahead and click on
+this new artifact toggle right here.
+Once you click on new artifact toggle, it will show
+you multiple different options. It'll say, do you want to
+build apps or websites? Do you want to build documents
+or templates? Do you want to probably go ahead and
+build a game or a productivity tool or a quiz
+or a survey? Or do you want to just start
+from scratch, like a empty blank slate? I'm gonna say
+productivity tool. Right? So if I say productivity tool, it
+will automatically
+open up this chat window and it'll start giving me
+it'll now think what are the different productivity tools that
+I could build and it'll start giving me certain
+questions
+that I could answer and it will build out the
+entire artifact.
+Now this is if you have a paid version.
+In case you don't have a paid version, what you
+could simply do is you could simply open up your
+cloud.
+You will still come to a page like this, wherein
+you will see the chat window. You can simply type
+in a prompt saying build me an artifact.
+Okay. I I'm gonna speak my prompt out. It's been
+quite many days since I typed things out, so I'm
+very bad at typing these days. So I'm just gonna
+speak my prompt out.
+Build me an artifact,
+a simple application that will allow me to track my
+daily finances.
+You know you know, how much money is coming into
+me into my account, how much money is going out
+of my account. I should also be able to go
+ahead and add manual logs,
+you know, logs
+through which I'm able to, you know, save where all
+am I going ahead and spending my money. And as
+I do this over a period of time, this application
+should be able to give me a 7 day summary,
+a 15 day summary, a 30 day summary, and I
+should be able to truly understand
+where my expenses are going and where I'm getting my
+income from as well. Please build me this in the
+form of an artifact.
+So I give a prompt like this.
+Now what you would see in this prompt is a
+lot of context. Like what Dilip mentioned,
+you need to ensure that you're going ahead and giving
+complete context. Now if you have a free account, you
+could simply go into Claude, and you could just put
+this kind of a prompt inside the chat window. Or
+if you have a paid account, you could come into
+the artifacts section, click on new artifact,
+allow it to go ahead and, you know, give you
+a window like this and paste the same prompt. Now
+here, I'm not going to be using the Opus 5
+model. I will go ahead and probably use an Opus
+4.8,
+and I'll not even put it on.
+Yeah. High effort is fine. Right? So I'm gonna go
+ahead and do this. But even a SONNET model will
+be able to build artifacts for you. So you could
+do this
+either in inside of the artifact section or you could
+do it
+normally in the regular chat section as well. And Claude
+is smart enough to go ahead and build it. Now
+how is it going to build it?
+Let me show that to you once it starts building
+Claude has something called as skills inside of it. We're
+gonna be learning about skills tomorrow,
+but you see it loaded something called as the front
+end design skill.
+We didn't ask it to. It did it on its
+own.
+It is what it's doing is it already has a
+lot of details inside of it in the form of
+a dot m d file. Tomorrow, we are going to
+go deeper into what a dot m d file is,
+but all that it means is it's a markdown file.
+What all of these AI models essentially do is they
+save certain skills within them in the form of markdown
+files.
+Nothing but a text file. Right? Imagine that, you know,
+you have to remember something. What would you generally do?
+You would take a notebook. You would write down those
+details. Let's say it's someone's address or someone's phone number,
+and you would keep that notebook in a safe place.
+Whenever you want to recollect that address or that particular
+phone number, what would you do? You would go to
+that notebook and you would check. And then you would
+say, oh, yes. This is the phone number or this
+is the address.
+In the same way,
+Claude
+or even Chargee Pity, they have a lot of saved
+files inside of their memory, which are in the form
+of skill dot m d files.
+We will learn how we can build these skilled skilled
+dot m d files as well. We should all essentially
+be able to write these kind of documents for AI
+ourselves, and we are gonna be teaching you that. But
+now that we have asked it to build an application,
+any application needs to have a front end design.
+To get that front end design right, what did Claude
+do? It loaded this skill up all by itself and
+it understood
+that it needs to follow certain design principles,
+it needs to follow certain kind of process,
+and all of that. Now if you truly don't want
+to dig so deep into all of this, you can
+just ignore whatever it is doing and let it do
+its job. But whenever we are using AI, as we
+are learning especially,
+what I will recommend a pro tip to all of
+us, all of you, is that you should truly try
+and understand. Click on these things and understand what AI
+is doing, how it is thinking.
+That will help you
+get better
+with using these AI models.
+So we asked it to build an artifact. What it's
+doing is it's thinking about building a personal finance tracking
+application with categorized expenses and income summaries,
+loaded the front end design skill, and then it's saying
+architecting
+architecting persistent storage solution for expense tracker, architecting ledger layout
+with time window summaries and local storage persistence,
+and all of that. I'm not a developer. I won't
+even understand what local storage and all of that would
+technically mean, but I will let it go ahead and
+do its job. So it's creating some file right here.
+And if I click on it
+if I click on it, what it's essentially doing is
+it's writing an HTML
+code for us.
+Once it gets built up, it's gonna take, like, a
+couple of minutes.
+But once it gets built up, I will then be
+able to explain to you what an HTML code code
+is and why this is so cool. And there is
+a follow-up to this as well that we will be
+learning tomorrow,
+which is
+HTML you know, when you whatever Claude is building right
+now, you see all of these lines of code has
+just appeared right here. We didn't do anything. We just
+gave it a prompt in English. We just said, hey.
+I want an application to track my daily finances, and
+it went ahead and wrote all of this code.
+Now what Claude does is
+it does not
+have a back end or a memory attached to this
+entire application that it's building out. So if you were
+to go ahead and actually
+use it for a continuous period of time deployed somewhere,
+you will not be able to deploy it directly. Now
+if you don't know what deployment means,
+we will cover it tomorrow any which ways, but let
+us say you want to have an application
+that people can access
+by going to the Internet.
+They should be able to type something like Outskill dot
+com, and they should be able to access your application.
+That is not something that you will be able to
+do directly with cloud.
+all the things that you're building inside of Claude, you
+could always use it with your Claude account.
+Right? So here,
+we asked it to build a finance application for us
+finance tracking application for us. It went ahead and wrote
+all of this HTML code. And when you go into
+the preview option, you have the application
+built out right here.
+Now if I try it out if I try it
+out, give me a give me a heart if you
+like what you're seeing and if you're seeing something like
+this for the 1st time. Right? Very simple. In 2
+to 3 minutes, we went ahead and built this out.
+Now you could go ahead and build a note taker
+for your team. You could build up, you know, sort
+of a CRM
+or a to do list tracking app for your team.
+That is something that I use because I manage a
+team of 18 people as of today directly and a
+lot of others indirectly, and it becomes very difficult for
+me to track the progress of each of these people.
+So I just went ahead and built out a cloud
+artifact,
+shared it internally with our team, and we use it
+every single day right now. And this is how this
+tracker would work. Right? I can go ahead and put
+in any,
+amount that I've earned. Let's say 505000,
+rupees,
+and let's say, you know, how did this money come
+in? Freelance.
+What for? I could add a note.
+It was a consulting call that I did.
+And what is the date? I could go ahead and
+add the date, and I could add it to the
+ledger. And there you go. In the book, it got
+added right here, and all of the calculation got happened
+I mean, yeah, all of the calculation happened automatically. Now
+I could say money out, and let me say 2000
+rupees is what I went ahead and spent on food.
+And, you know, what, for, obviously, to eat, and I'm
+going ahead and adding it to my lecture. Now I
+have this record saved in right here. I could simply
+toggle.
+And if I continue to use this particular tool, how
+do I use it? I can simply go ahead and
+publish this particular artifact.
+Either I can publish it to the web. When I
+publish it to the web, what happens is people will
+be able to search for this artifact and use this
+artifact without the data
+all by themselves as well. Or if I want to
+internally use it, I can go ahead and share it
+with my team. Or if I personally want to use
+it, I don't have to publish it. It gets saved
+in my artifact section right here. So when I go
+back to artifacts
+much later, I I will be able to find this
+particular artifact that we have created. Where is it?
+I don't know why it didn't get
+okay. I think Claude is being buggy right now, but
+I'm not it should ideally come in here, and you
+should be able to always go ahead and access your
+artifact from here. Are you all clear about how we
+went about building this entire artifact?
+It should be coming up here. Let me actually
+publish
+it. Give me a 2nd.
+Alright. It's only giving me the option to publish it
+to the web, and it's asking me to upgrade. I
+think the plan has gotten downgraded. I'm gonna check this
+out. But, yes, if I go ahead and publish it
+to the web, then I will have the option to
+go ahead and share it with others, and they will
+be then able to open it inside of their cloud
+account directly and use it. So this is 1 use
+case or this is something that you could do inside
+of cloud directly. But the same models that we have
+used
+can also
+write code in other languages, which we will be exploring
+tomorrow. But will you all be able to build cloud
+artifacts all by yourself? Drop in a yes if you
+understood the process of building cloud artifacts all by yourself.
+And the workbook
+for doing that is right here.
+What about data? Can you pull it from sheets? Yes.
+You can give the link of your sheet, and Outskill
+be able to pull out the data,
+from the sheets directly. Artifacts is under the option code
+on Cloud Pro. Is that the same as under yes.
+It is the same. It is the same.
+Your screen was hazy sometimes, Raghuendran Rao. I don't think
+it was hazy for anybody else. You might wanna check
+it on your end.
+Oh, is my screen getting blurred? I'm gonna check that.
+I'm just turning the chat off sometimes just so that,
+you know, we don't get distracted with the messages that
+are coming in.
+Wonderful. I can't even find capabilities in my settings. You
+should be able to find capabilities in your settings, Mikkel.
+But the workbook to be able to do that is
+right here.
+Will we be taught how to deploy as well this
+weekend? Yes. In fact, tomorrow when we come back, we
+are gonna be talking about deployment as well.
+It's okay now. The screen is fine now.
+Got it.
+Okay. So what I'm gonna do very quickly is I'm
+gonna show you all 2 more things.
+Quickly, I'm gonna show you all 2 more things. 1
+is that you're going to get access
+to or in fact, all of the resources that I'm
+sharing,
+you could also access them on platform dot Outskill dot
+com. Right? This is our LMS. You will have access
+continuously
+to this particular LMS.
+Is my screen blurred out right now, or can you
+all see this access?
+I mean, can you all see the dashboard right now?
+Can see? It's clear?
+Perfect. Perfect. Perfect. Perfect. Now
+inside of this, dashboard, right, all of these resources that
+I'm putting out on the Google Drive to make it
+easier for all of you to go ahead and access,
+We also are putting it up inside of this LMS.
+This is the official LMS that you have all gotten
+access to. All that you need to do is go
+into platform dot Outskill dot com, the this particular URL,
+and you should be able to log in with your
+registered email ID. Once you log in, you will be
+able to go into resources and recordings,
+and this is where all of these documents are already
+available.
+Session notes will also be uploaded and recordings will also
+be uploaded right here. Access to LMS does not expire
+after the boot camp is over. After the boot camp
+is over also, you will have access to this LMS.
+And in fact,
+once we complete the boot camp, we are also going
+to be giving you all access to an open space
+so that you can all continue to talk to each
+other, continue to build on projects, continue to learn from
+each other. That is how our community thrives. You will
+all have access to it.
+Brenda
+or anybody, if you don't have access to this platform,
+how to log in? Let me quickly show that as
+Give me a quick 2nd.
+Okay. I just wanted to open incognito,
+and my Zoom
+bin video got closed. Okay. Now you'll all be able
+to see me, but let me quickly open an incognito
+window.
+And the 1st thing that you will have to do
+is to go to platform dot Outskill dot com.
+When you go to platform dot outskill dot com, you
+will be able to you will come to a page
+like this. Now
+it just says welcome to Outscale LMS. It does not
+say anything else.
+You need to 1st log in. You click on this
+log in button at the top right corner.
+Once you click on the log in button, you will
+have 2 options to go ahead and log in. You
+could either log in with your Google account or you
+could simply go ahead
+and sign in with your email. But if you have
+to sign in with your email, you need a password.
+For that, you have to generate a password 1st by
+clicking on forgot your password. So if you click on
+forgot your password, it will ask for your email address.
+You can simply go ahead and give your email address
+And once you give your email address, you can click
+on reset my password, and it'll trigger an automated email
+to your inbox.
+Once you and inside of that, you're going to have
+the password as well. And once you have that, you
+simply can go ahead and sign in with your email.
+Otherwise, if you have used your Gmail account to register,
+you can simply continue with Google and you will be
+able to access your entire dashboard like what I'm showing
+you. And access to this dashboard will remain with you
+completely
+for 1 entire year or beyond of that as well.
+Anybody who has questions about this, you can just write
+an email to hide rate Outskill dot com. That's our
+official email ID, and our team will respond back to
+you.
+Parvin, you could just write an email to hide rate
+Outskill dot com.
+And, Johnson, thank you so much for those kind words.
+Now for those of you who are asking about coupon
+codes,
+I mean, when I checked with my with my team,
+I could see that 96 to 97 percent of you
+have already gone ahead and claimed your coupon codes, and
+you have gone ahead and redeemed them as well. But
+the few of you who have questions around the coupon
+codes, you need to go into this platform called coupons.
+Outskill dot com. In fact, on your LMS as well,
+we have added this section called tools and platform access
+where we have given you all of the instructions to
+access these tools. And we have given you a video
+walk through as well. But, you know, the same thing
+I will go ahead and show you.
+You need to go to coupons dot Outskill dot com.
+Once you log in, you will be able to find
+boxes like these. Now
+depending on which workshop you had attended before and when
+you had attended a workshop before, the tool that you
+could have gotten could be different from the tool that
+somebody else could have gotten. Right? But whatever tool has
+been assigned to you, you will be able to find
+the coupon code right here. So let us say I
+want to go ahead and redeem the coupon code of
+AutomateIQ.
+Now, of course, we only have gone ahead and given
+access
+access to 2 coupon codes to everybody
+to keep that very, very fair. I, of course, have
+access to a lot of other coupon codes because of
+having the admin access. You will all get to know
+about all of these tools much later as well. But
+let's say AutomateIQ
+is 1 tool that you want to go ahead and
+redeem it for, you just click on that and you
+will find this coupon code. You can take that coupon
+code and then click on visit site to redeem.
+When you visit site to redeem, you will be taken
+to that particular tool
+or tools page.
+There, you will have to go ahead and create an
+account 1st,
+log in, and once you log in, you will be
+able to go ahead and apply that coupon code. So
+let me quickly show this to you. I think my,
+I think my
+account give me a 2nd.
+Just give me a 2nd. I'm gonna quickly log in.
+I'm pulling up my password that I had forgotten.
+Just quickly sharing my screen once again. And, folks, I
+don't have access,
+I'm I don't have my eyes on the chat box
+right now. So if you're typing something on the chat,
+I'm gonna take a look at it.
+Yeah. It could be Emily AI. It could be Multi.
+Ricky, if you are not able to see coupon codes,
+then please write an email to hire the rate Outskill
+dot com. I'm gonna have our team check it. Or
+people who are saying that you cannot find a coupon
+code, Just fill out this form, and our team will
+help you out with it.
+There's a form that I've logged in. You could go
+ahead and fill that out.
+Get multi is lifetime access.
+Amanda,
+I'm gonna have our team check that, and I will
+get back to you.
+Nadia, I'm done. Almost done. Give me 5 more minutes.
+Perfect. So now let's say I'm inside of automate IQ.
+I could simply go ahead and figure out how do
+I upgrade because every tool is going to have a
+different upgrade path. But here, I see free returns. So
+I'm just gonna click on that, and that automatically takes
+me to, you know, this page of pro plan. And
+there I find the space called have a gift card,
+redeem it here to unlock pro instantly. So I'm gonna
+go ahead and paste the same coupon code from my
+platform. Now I'm not sure if this is redeemed or
+not, if this is going to work or not, but
+there you go. I click on redeem
+and it got redeemed and I've become a pro user.
+So that is how it is going to work out.
+There you go. I have the pro plan right here
+until the next 1 here.
+this is the same way in which you can go
+ahead and access any of the tools that you have
+already gotten access to. But in case you can't find
+coupon codes, then just fill out this form, and I'm
+going to have our team check this, give you access,
+and make sure that you have it in the next
+12 hours from now.
+Anish,
+I'm gonna have that checked. All of you would be
+getting access to this.
+Yes. It does not have access to whisper.
+Access for how long? 1 entire year. 1 entire year.
+And do you have to apply the coupon code right
+away? No. You don't have to. You are going to
+have access to the platform for 1 entire year as
+well, so you don't have to you don't have the
+urgency to apply the coupon codes right away.
+Yes, Sohail. It was 2 tools itself.
+Shiv, no. I'm not in the USA right now.
+Where can I see the coupon codes? You can go
+to coupons dot Outskill dot com, and, you will be
+able to find it there. Coupons dot outskill dot com.
+1 year from activation, that is right.
+What about,
+okay. Okay. Okay.
+Shubhankar, just write an email to hide the rate Outskill
+dot com, and our team will check, verify, and help
+you out.
+Fred, that's for that's an add on that I think
+you have taken, and that will give you access to
+many more future such boot camps as well. All the
+boot camps that we would be conducting in the future,
+you have gotten priority access to those also.
+Ramesh Copilot is something that we could try and cover.
+And, folks, we are pretty much done with the entire
+session right now. You could feel free to drop off
+and join back in by 10 AM
+EST. I'm just taking a look at the questions and
+trying to wrap up as many questions as possible. But,
+yes, I will not be able to take all of
+the questions because there are many coming in, but I
+will give you all
+a shocker or a surprise.
+There's an AI agent that is listening
+to all of it that we are talking about. An
+AI agent is looking at the chat as well,
+and that AI agent will be given to all of
+you. So you're all going to be having an AI
+mentor that will assist you post the boot camp as
+well because we cannot possibly be there all throughout.
+AI can always be there with you. So we are
+gonna be giving you a free AI mentor
+based on everything that we are teaching you inside of
+this boot camp. So do not have this fear that
+any of your questions are getting missed.
+If my eyes are missing any of the questions,
+my AI agent is still observing, so you will get
+your answer.
+I have Google Pro. Is Gemini just as capable? Yes.
+Gemini is also equally good.
+Please also cover subscription, requires you to provide credit card
+info. It does not require you to provide any credit
+card info, Paul.
+If 1 doesn't want to renew but the AI subscription
+keeps trying to bill and charge you, do you need
+to terminate formally?
+Yes. But if at any point of time you're taking
+any paid subscription on any AI tool and you're putting
+in your card credit card details,
+you should remove your credit card details. Otherwise, you will
+get charged
+automatically. Right? I'm not talking about the ones that we
+have given you coupon codes for, but the same happens
+on OpenAI and Anthropic as well. So wherever you're putting
+your credit card, be very, very careful and be very,
+very
+vigilant.
+In fact, you should write down.
+Folks, about the tools, please write an email to hide
+rate Outskill dot com, and our team will help you
+out. Sonja, if you can't make it tomorrow as well,
+you could fill out the batch different form,
+and probably have your batch shifted completely.
+How do I copy some relevant info in the chat
+window? It seems to be disabled. You should be able
+to copy or click on the link, but I'm going
+to go ahead and check this on the back end.
+And by tomorrow, we will have that enabled.
+I think with this, we come to the end of
+day 1 of the boot camp, everyone. I see all
+the lovely messages that people are putting in.
+I hope today was incredible.
+Today's recording will come to you in the next 8
+to 10 hours from now because Zoom takes quite a
+lot of time to,
+process all of these recordings.
+But, yes, my team has also dropped in all of
+the important links on the chat in 1 message. You
+could go ahead and take a note of that. Any
+coupon code related issues, just write an email to us,
+and we will help you out with it. But I'm
+looking forward to seeing all of you tomorrow exactly at
+10 AM EST.
+Until then, take good rest. Build your cloud artifacts. I'm
+gonna ask you what artifacts you built out, and I'm
+looking forward to seeing some incredible work by all of
+you. But thank you so much, everyone. See you all
+tomorrow.
+Bye. Take care, and
+good night.
