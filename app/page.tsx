@@ -98,7 +98,7 @@ export default function Home() {
         <button className="new-chat" onClick={newChat}><span>＋</span> New conversation <kbd>⌘ K</kbd></button>
         <div className="side-section"><p>YOUR MENTOR</p><div className="mentor-card"><div className="mentor-icon"><SparkIcon /></div><div><strong>Bootcamp Mentor</strong><span><i /> Knowledge ready</span></div></div></div>
         <div className="side-section recent"><p>YOUR CONVERSATIONS</p>{messages.length ? <button>Current bootcamp conversation <small>Today</small></button> : <span>Your conversations will appear here.</span>}</div>
-        <div className="source-card"><div className="source-top"><span>●</span><div><strong>Bootcamp knowledge</strong><p>3 sessions connected</p></div></div></div>
+        <div className="source-card"><div className="source-top"><span>●</span><div><strong>Bootcamp knowledge</strong><p>6 transcripts connected</p></div></div></div>
         <div className="profile"><span>SM</span><div><strong>Sasikala M.</strong><small>AI learner</small></div><button aria-label="More options">•••</button></div>
       </aside>
 
